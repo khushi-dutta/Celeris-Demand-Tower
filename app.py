@@ -267,18 +267,18 @@ if selected_view.startswith("1."):
 
     add_forecast_divider(fig)
     fig.update_layout(height=430, hovermode="x unified", margin=dict(l=10, r=10, t=35, b=10))
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     col_a, col_b, col_c = st.columns(3)
     with col_a:
         fam_mix = fc_f.groupby("Product_Family", as_index=False)["P50_Forecast"].sum().sort_values("P50_Forecast", ascending=True)
-        st.plotly_chart(px.bar(fam_mix, x="P50_Forecast", y="Product_Family", orientation="h", title="19M Forecast Mix by Family", color_discrete_sequence=["#0ea5e9"]), use_container_width=True)
+        st.plotly_chart(px.bar(fam_mix, x="P50_Forecast", y="Product_Family", orientation="h", title="19M Forecast Mix by Family", color_discrete_sequence=["#0ea5e9"]), width="stretch")
     with col_b:
         reg_mix = fc_f.groupby("Region", as_index=False)["P50_Forecast"].sum().sort_values("P50_Forecast", ascending=True)
-        st.plotly_chart(px.bar(reg_mix, x="P50_Forecast", y="Region", orientation="h", title="19M Forecast Mix by Region", color_discrete_sequence=["#10b981"]), use_container_width=True)
+        st.plotly_chart(px.bar(reg_mix, x="P50_Forecast", y="Region", orientation="h", title="19M Forecast Mix by Region", color_discrete_sequence=["#10b981"]), width="stretch")
     with col_c:
         ch_mix = fc_f.groupby("Sales_Channel", as_index=False)["P50_Forecast"].sum()
-        st.plotly_chart(px.pie(ch_mix, names="Sales_Channel", values="P50_Forecast", hole=0.45, title="19M Forecast Mix by Channel"), use_container_width=True)
+        st.plotly_chart(px.pie(ch_mix, names="Sales_Channel", values="P50_Forecast", hole=0.45, title="19M Forecast Mix by Channel"), width="stretch")
 
 # ---------------- VIEW 2: Data Health ----------------
 elif selected_view.startswith("2."):
@@ -313,7 +313,7 @@ elif selected_view.startswith("2."):
     issue_df = pd.DataFrame(issue_rows)
     col_l, col_r = st.columns([1.4, 1])
     with col_l:
-        st.plotly_chart(px.bar(issue_df.sort_values("Rows_Affected"), x="Rows_Affected", y="Issue_Type", color="File", orientation="h", title="Data Quality Issues Detected & Resolved"), use_container_width=True)
+        st.plotly_chart(px.bar(issue_df.sort_values("Rows_Affected"), x="Rows_Affected", y="Issue_Type", color="File", orientation="h", title="Data Quality Issues Detected & Resolved"), width="stretch")
     with col_r:
         comp_df = pd.DataFrame([
             {"Metric": "Schema / Label Nulls (train)", "Before": sum(tr["raw_nulls"].values()), "After": tr["remaining_null_regions"]},
@@ -322,8 +322,8 @@ elif selected_view.startswith("2."):
             {"Metric": "Macro Missing/Dup Cells", "Before": len(mac["raw_nulls"]) + mac["duplicate_dates"] + 13, "After": mac["clean_nulls"]},
         ])
         st.markdown("#### Before vs After Cleaning Scorecard")
-        st.dataframe(comp_df, use_container_width=True, hide_index=True)
-    st.dataframe(issue_df, use_container_width=True, hide_index=True)
+        st.dataframe(comp_df, width="stretch", hide_index=True)
+    st.dataframe(issue_df, width="stretch", hide_index=True)
 
 # ---------------- VIEW 3: Demand Explorer ----------------
 elif selected_view.startswith("3."):
@@ -336,14 +336,14 @@ elif selected_view.startswith("3."):
         Active_Months=("Date", "count"),
     )
     drill["Zero_Pct"] = (drill["Zero_Months"] / drill["Active_Months"] * 100.0).round(1)
-    st.dataframe(drill.sort_values("Total_Unconstrained", ascending=False).head(250), use_container_width=True, hide_index=True)
+    st.dataframe(drill.sort_values("Total_Unconstrained", ascending=False).head(250), width="stretch", hide_index=True)
 
     c1, c2 = st.columns(2)
     with c1:
         seas = tr_f.groupby(["Product_Family", "Month"], as_index=False)["Unconstrained_Demand"].mean()
         seas_piv = seas.pivot(index="Product_Family", columns="Month", values="Unconstrained_Demand")
         seas_norm = seas_piv.div(seas_piv.mean(axis=1), axis=0)
-        st.plotly_chart(px.imshow(seas_norm, text_auto=".2f", color_continuous_scale="RdYlBu_r", title="Seasonality Index (Mean = 1.0) by Family & Month"), use_container_width=True)
+        st.plotly_chart(px.imshow(seas_norm, text_auto=".2f", color_continuous_scale="RdYlBu_r", title="Seasonality Index (Mean = 1.0) by Family & Month"), width="stretch")
     with c2:
         int_f = apply_shared_filters(data["interm"], sel_fams, sel_skus, sel_regs, [], [])
         if not int_f.empty:
@@ -354,7 +354,7 @@ elif selected_view.startswith("3."):
                     title="Syntetos-Boylan Intermittency Classification (ADI vs CV²)",
                     log_x=True,
                 ),
-                use_container_width=True,
+                width="stretch",
             )
 
 # ---------------- VIEW 4: Anomaly Monitor ----------------
@@ -382,16 +382,16 @@ elif selected_view.startswith("4."):
         ev_m = tot_ts.merge(ev_dates, on="Date", how="inner")
         fig.add_trace(go.Scatter(x=ev_m["Date"], y=ev_m["Unconstrained"], mode="markers", text=ev_m["Anomaly_Type"], name="Months with Major Events/Stockouts", marker=dict(size=8, color="#ef4444")))
     fig.update_layout(height=380, title="Time Series with Flagged Anomalies & Stockout Reconstruction", hovermode="x unified")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     tab1, tab2 = st.tabs(["Anomaly Register", "Behavioral Shifts (Ordering Cycles, Customer Switches, Lost Accounts)"])
     with tab1:
         cat_sel = st.multiselect("Filter Anomaly Category", sorted(anom_f["Category"].unique()) if not anom_f.empty else [], default=[])
         show_anom = anom_f[anom_f["Category"].isin(cat_sel)] if cat_sel else anom_f
-        st.dataframe(show_anom.head(500), use_container_width=True, hide_index=True)
+        st.dataframe(show_anom.head(500), width="stretch", hide_index=True)
     with tab2:
         beh_f = apply_shared_filters(data["beh"], [], sel_skus, sel_regs, [], [])
-        st.dataframe(beh_f, use_container_width=True, hide_index=True)
+        st.dataframe(beh_f, width="stretch", hide_index=True)
 
 # ---------------- VIEW 5: Forecast & Accuracy ----------------
 elif selected_view.startswith("5."):
@@ -421,7 +421,7 @@ elif selected_view.startswith("5."):
 
         col_a, col_b = st.columns(2)
         with col_a:
-            st.plotly_chart(px.bar(m_df.sort_values("WAPE_Pct"), x="Model", y="WAPE_Pct", text="WAPE_Pct", title="19-Month Rolling Backtest WAPE (%) by Model", color="WAPE_Pct", color_continuous_scale="Tealgrn"), use_container_width=True)
+            st.plotly_chart(px.bar(m_df.sort_values("WAPE_Pct"), x="Model", y="WAPE_Pct", text="WAPE_Pct", title="19-Month Rolling Backtest WAPE (%) by Model", color="WAPE_Pct", color_continuous_scale="Tealgrn"), width="stretch")
         with col_b:
             h_rows = []
             for h, g in bt_f.groupby("Horizon"):
@@ -430,7 +430,32 @@ elif selected_view.startswith("5."):
                 h_rows.append({"Horizon": int(h), "Global_LGBM_WAPE": w_ml, "SeasonalNaive_WAPE": w_sn, "Global_LGBM_Bias": b_ml})
             h_df = pd.DataFrame(h_rows).sort_values("Horizon")
             fig_h = px.line(h_df, x="Horizon", y=["Global_LGBM_WAPE", "SeasonalNaive_WAPE"], markers=True, title="WAPE (%) by Forecast Horizon (Months 1–19)")
-            st.plotly_chart(fig_h, use_container_width=True)
+            st.plotly_chart(fig_h, width="stretch")
+
+        # Multi-level Hierarchy Accuracy Ladder
+        st.markdown("#### Forecast Accuracy Across Hierarchy Levels (19-Month Rolling Backtest)")
+        ladder_specs = [
+            ("SKU × Region × Month (Row Grain)", ["Fold", "Date", "SKU_ID", "Region"]),
+            ("SKU × Month (Global SKU)", ["Fold", "Date", "SKU_ID"]),
+            ("Product Family × Region × Month", ["Fold", "Date", "Product_Family", "Region"]),
+            ("Region × Month", ["Fold", "Date", "Region"]),
+            ("Product Family × Month", ["Fold", "Date", "Product_Family"]),
+            ("Global Total × Month", ["Fold", "Date"]),
+        ]
+        ladder_rows = []
+        for lvl_name, grp_cols in ladder_specs:
+            if all(c in bt_f.columns for c in grp_cols):
+                g_lvl = bt_f.groupby(grp_cols, as_index=False)[["Actual", "Pred_ML", "Pred_Seasonal_Naive"]].sum()
+                w_ml, b_ml = compute_wape_bias(g_lvl["Actual"].values, g_lvl["Pred_ML"].values)
+                w_sn, _ = compute_wape_bias(g_lvl["Actual"].values, g_lvl["Pred_Seasonal_Naive"].values)
+                ladder_rows.append({
+                    "Aggregation Level": lvl_name,
+                    "Global LightGBM WAPE (%)": round(w_ml, 2),
+                    "Accuracy (1 - WAPE)": f"{100 - w_ml:.2f}%",
+                    "Bias (%)": round(b_ml, 2),
+                    "Seasonal Naive WAPE (%)": round(w_sn, 2),
+                })
+        st.dataframe(pd.DataFrame(ladder_rows), width="stretch", hide_index=True)
 
         # WAPE & Bias by Family and Region
         col_c, col_d = st.columns(2)
@@ -439,13 +464,13 @@ elif selected_view.startswith("5."):
                 {"Product_Family": fam, **dict(zip(["WAPE_Pct", "Bias_Pct"], compute_wape_bias(g["Actual"].values, g["Pred_ML"].values)))}
                 for fam, g in bt_f.groupby("Product_Family")
             ]
-            st.dataframe(pd.DataFrame(fam_acc).sort_values("WAPE_Pct").round(2), use_container_width=True, hide_index=True)
+            st.dataframe(pd.DataFrame(fam_acc).sort_values("WAPE_Pct").round(2), width="stretch", hide_index=True)
         with col_d:
             reg_acc = [
                 {"Region": reg, **dict(zip(["WAPE_Pct", "Bias_Pct"], compute_wape_bias(g["Actual"].values, g["Pred_ML"].values)))}
                 for reg, g in bt_f.groupby("Region")
             ]
-            st.dataframe(pd.DataFrame(reg_acc).sort_values("WAPE_Pct").round(2), use_container_width=True, hide_index=True)
+            st.dataframe(pd.DataFrame(reg_acc).sort_values("WAPE_Pct").round(2), width="stretch", hide_index=True)
 
     # Continuous History + Backtest Fold 2 + Forecast Timeline
     hist_tot = tr_f.groupby("Date", as_index=False)["Unconstrained_Demand"].sum()
@@ -460,7 +485,7 @@ elif selected_view.startswith("5."):
     fig_fc.add_trace(go.Scatter(x=fc_tot["Date"], y=fc_tot["P50_Forecast"], name="Forecast P50", line=dict(color="#10b981", width=3)))
     add_forecast_divider(fig_fc)
     fig_fc.update_layout(height=400, title="Actuals vs Backtest vs Future Forecast (P10/P50/P90)", hovermode="x unified")
-    st.plotly_chart(fig_fc, use_container_width=True)
+    st.plotly_chart(fig_fc, width="stretch")
 
 # ---------------- VIEW 6: Macro Lead/Lag & EV Shift ----------------
 elif selected_view.startswith("6."):
@@ -472,18 +497,18 @@ elif selected_view.startswith("6."):
     with c1:
         fam_sel = st.selectbox("Select Product Family for Lag Profile", sorted(ll_df["Product_Family"].unique()))
         sub_ll = ll_df[ll_df["Product_Family"] == fam_sel].pivot(index="Indicator", columns="Lag_Months", values="Level_Corr")
-        st.plotly_chart(px.imshow(sub_ll, text_auto=".2f", color_continuous_scale="RdBu", zmin=-1, zmax=1, title=f"Lead/Lag Correlation Heatmap — {fam_sel}"), use_container_width=True)
+        st.plotly_chart(px.imshow(sub_ll, text_auto=".2f", color_continuous_scale="RdBu", zmin=-1, zmax=1, title=f"Lead/Lag Correlation Heatmap — {fam_sel}"), width="stretch")
     with c2:
         best_lag_piv = stab_df.pivot(index="Product_Family", columns="Indicator", values="Overall_Best_Lag")
-        st.plotly_chart(px.imshow(best_lag_piv, text_auto=True, color_continuous_scale="Viridis", title="Optimal Macro Lead Time (Months) by Family & Indicator"), use_container_width=True)
+        st.plotly_chart(px.imshow(best_lag_piv, text_auto=True, color_continuous_scale="Viridis", title="Optimal Macro Lead Time (Months) by Family & Indicator"), width="stretch")
 
     st.markdown("#### Temporal Stability of Lag Structure (2019–2022 vs 2023–2026)")
-    st.dataframe(stab_df, use_container_width=True, hide_index=True)
+    st.dataframe(stab_df, width="stretch", hide_index=True)
 
     # EV vs ICE Structural Shift
     pt_df = pd.DataFrame(data["ev_sum"]["powertrain_monthly_totals"])
     fig_ev = px.line(pt_df, x="Date", y=[c for c in ["EV", "ICE", "Universal"] if c in pt_df.columns], title="Structural Powertrain Transition: EV Surge vs ICE Decline")
-    st.plotly_chart(fig_ev, use_container_width=True)
+    st.plotly_chart(fig_ev, width="stretch")
 
 # ---------------- VIEW 7: What-If Scenario Simulator ----------------
 elif selected_view.startswith("7."):
@@ -530,7 +555,7 @@ elif selected_view.startswith("7."):
 
     comp_m = sim_df.groupby("Date", as_index=False)[["P50_Forecast", "Scenario_Units"]].sum()
     fig_s = px.line(comp_m, x="Date", y=["P50_Forecast", "Scenario_Units"], markers=True, title="Baseline P50 vs What-If Scenario Monthly Trajectory")
-    st.plotly_chart(fig_s, use_container_width=True)
+    st.plotly_chart(fig_s, width="stretch")
 
 # ---------------- VIEW 8: Procurement Plan (P90) ----------------
 elif selected_view.startswith("8."):
@@ -548,7 +573,7 @@ elif selected_view.startswith("8."):
     c2.metric("19M Risk-Buffered (P90)", f"{int(proc_m['P90_Units'].sum()):,}")
     c3.metric("Total Safety Buffer Units", f"{int(proc_m['Safety_Buffer_Units'].sum()):,}")
 
-    st.plotly_chart(px.bar(proc_m, x="Date", y=["P50_Units", "Safety_Buffer_Units"], title="Monthly Procurement Schedule: Base P50 + P90 Buffer"), use_container_width=True)
+    st.plotly_chart(px.bar(proc_m, x="Date", y=["P50_Units", "Safety_Buffer_Units"], title="Monthly Procurement Schedule: Base P50 + P90 Buffer"), width="stretch")
 
     sku_proc = fc_f.groupby(["SKU_ID", "Product_Family", "Region"], as_index=False).agg(
         P50_Total=("P50_Forecast", "sum"),
@@ -556,14 +581,14 @@ elif selected_view.startswith("8."):
         Peak_Month_P90=("P90_Forecast", "max"),
     )
     sku_proc["Buffer_Units"] = sku_proc["P90_Total"] - sku_proc["P50_Total"]
-    st.dataframe(sku_proc.sort_values("Buffer_Units", ascending=False).head(200), use_container_width=True, hide_index=True)
+    st.dataframe(sku_proc.sort_values("Buffer_Units", ascending=False).head(200), width="stretch", hide_index=True)
 
 # ---------------- VIEW 9: Lifecycle & Launches ----------------
 elif selected_view.startswith("9."):
     st.subheader("Product Lifecycle, EOL Sunset & New Launch Transitions (Replaces_SKU)")
     sku_m = data["sku"]
     repl_skus = sku_m[sku_m["Replaces_SKU"].notna() | (sku_m["Lifecycle_Status"] != "Active")]
-    st.dataframe(repl_skus, use_container_width=True, hide_index=True)
+    st.dataframe(repl_skus, width="stretch", hide_index=True)
 
     pairs = [("PMP-003", "PMP-020"), ("PTC-005", "PTC-029"), ("THM-001", "THM-012")]
     pair_choice = st.selectbox("Inspect Forecast-Window Replacement Pair", [f"{a} (EOL) → {b} (New Launch)" for a, b in pairs])
@@ -574,7 +599,7 @@ elif selected_view.startswith("9."):
     comb = pd.concat([h_sub, f_sub], ignore_index=True).sort_values("Date")
     fig_lc = px.line(comb, x="Date", y="Units", color="SKU_ID", markers=True, title=f"Lifecycle Transition: {old_s} → {new_s}")
     add_forecast_divider(fig_lc)
-    st.plotly_chart(fig_lc, use_container_width=True)
+    st.plotly_chart(fig_lc, width="stretch")
 
 # ---------------- VIEW 10: Stockouts & Lost Sales ----------------
 elif selected_view.startswith("10."):
@@ -589,10 +614,10 @@ elif selected_view.startswith("10."):
     col_a, col_b = st.columns(2)
     with col_a:
         rsn = st_f.groupby("Reason", as_index=False)["Lost_Units"].sum().sort_values("Lost_Units", ascending=True)
-        st.plotly_chart(px.bar(rsn, x="Lost_Units", y="Reason", orientation="h", title="Lost Units by Stockout Root Cause", color_discrete_sequence=["#ef4444"]), use_container_width=True)
+        st.plotly_chart(px.bar(rsn, x="Lost_Units", y="Reason", orientation="h", title="Lost Units by Stockout Root Cause", color_discrete_sequence=["#ef4444"]), width="stretch")
     with col_b:
         unmet_m = tr_f.groupby("Date", as_index=False)["Estimated_Lost_Or_Unmet_Units"].sum()
-        st.plotly_chart(px.area(unmet_m, x="Date", y="Estimated_Lost_Or_Unmet_Units", title="Monthly Reconstructed Unmet Demand (Known + Unlisted)", color_discrete_sequence=["#f97316"]), use_container_width=True)
+        st.plotly_chart(px.area(unmet_m, x="Date", y="Estimated_Lost_Or_Unmet_Units", title="Monthly Reconstructed Unmet Demand (Known + Unlisted)", color_discrete_sequence=["#f97316"]), width="stretch")
 
 # ---------------- VIEW 11: Planner Exception List ----------------
 elif selected_view.startswith("11."):
@@ -601,11 +626,11 @@ elif selected_view.startswith("11."):
     with col_a:
         st.markdown("#### Behavioral Shifts (Lost Accounts, Cycle Changes, Customer Switches)")
         beh_f = apply_shared_filters(data["beh"], [], sel_skus, sel_regs, [], [])
-        st.dataframe(beh_f, use_container_width=True, hide_index=True)
+        st.dataframe(beh_f, width="stretch", hide_index=True)
     with col_b:
         st.markdown("#### Upcoming Forecast-Window Business Events")
         ev_fut = data["events"][data["events"]["End_YM_Filled"] >= "2026-11"]
-        st.dataframe(ev_fut[["Event_ID", "Start_Date", "End_Date", "Scope_Type", "Scope_Value", "Event_Type", "Description"]], use_container_width=True, hide_index=True)
+        st.dataframe(ev_fut[["Event_ID", "Start_Date", "End_Date", "Scope_Type", "Scope_Value", "Event_Type", "Description"]], width="stretch", hide_index=True)
 
     st.markdown("#### High-Uncertainty Forecast SKUs (Widest P90 – P10 Spread)")
     unc = fc_f.groupby(["SKU_ID", "Product_Family", "Region"], as_index=False).agg(
@@ -613,7 +638,7 @@ elif selected_view.startswith("11."):
     )
     unc["Spread_Units"] = unc["P90"] - unc["P10"]
     unc["Rel_Uncertainty_Pct"] = (unc["Spread_Units"] / unc["P50"].replace(0, np.nan) * 100.0).round(1)
-    st.dataframe(unc.sort_values("Spread_Units", ascending=False).head(100), use_container_width=True, hide_index=True)
+    st.dataframe(unc.sort_values("Spread_Units", ascending=False).head(100), width="stretch", hide_index=True)
 
 # ---------------- VIEW 12: Data & Report Download ----------------
 elif selected_view.startswith("12."):
