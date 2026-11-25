@@ -1,0 +1,116 @@
+{
+  "train": {
+    "raw_rows": 248248,
+    "raw_nulls": {
+      "Product_Family": 1252,
+      "SKU_Description": 996,
+      "Region": 952,
+      "Units_Sold": 3362,
+      "Revenue_USD": 383
+    },
+    "bad_date_formats_fixed": 9967,
+    "transposed_year_2062_to_2026_fixed": 30,
+    "year_month_disagreements_fixed": 246,
+    "sku_id_format_fixed": 3741,
+    "product_family_backfilled": 1252,
+    "sku_description_backfilled": 996,
+    "sales_channel_standardized": 3745,
+    "customer_name_standardized": 2490,
+    "region_standardized": 5992,
+    "duplicate_record_ids_removed": 3682,
+    "missing_regions_imputed": 942,
+    "remaining_null_regions": 0,
+    "duplicate_date_sku_region_removed": 0,
+    "comma_formatted_units": 44,
+    "dash_placeholder_units": 217,
+    "negative_units": 491,
+    "price_fixes": {
+      "zero_price_on_positive_units": 295,
+      "cents_100x_error": 614,
+      "decimal_10x_error": 385,
+      "eur_currency_089x_error": 498,
+      "other_price_outliers": 0
+    },
+    "reconciliation": {
+      "recovered_na_units_from_revenue": 2545,
+      "recovered_na_units_zero_revenue": 619,
+      "fixed_units_10x_100x_errors": 358,
+      "fixed_revenue_10x_100x_errors": 820,
+      "fixed_revenue_digit_typos": 1105,
+      "remaining_missing_units_erp_migration": 380
+    },
+    "missing_internal_rows_inserted": 972,
+    "pre_launch_contradictions": 16,
+    "post_eol_contradictions": 0,
+    "clean_rows": 245538,
+    "unique_date_sku_region": 245538,
+    "clean_canonical_regions_only": true,
+    "clean_canonical_channels_only": true,
+    "clean_canonical_customers_only": true
+  },
+  "macro_indicators": {
+    "raw_rows": 114,
+    "raw_nulls": {
+      "Vehicle_Inventory_Days": 1,
+      "New_Vehicle_Orders_Index": 1,
+      "Industrial_Util_Rate_Pct": 1,
+      "Fuel_Price_Index": 1,
+      "EV_Adoption_Index": 1
+    },
+    "duplicate_dates": 1,
+    "scale_errors_fixed": {
+      "Auto_Production_YoY_Pct_2019_x100": 12
+    },
+    "decimal_shift_errors_fixed": {
+      "ISM_Manufacturing_PMI_x10": [
+        {
+          "Date": "2023-05",
+          "ISM_Manufacturing_PMI": 4.79
+        }
+      ]
+    },
+    "duplicate_date_values": [
+      "2022-06"
+    ],
+    "interpolated_cells": 5,
+    "clean_rows": 113,
+    "clean_nulls": 0
+  },
+  "sku_master": {
+    "raw_rows": 601,
+    "clean_rows": 601,
+    "unique_skus": 601,
+    "lifecycle_counts": {
+      "Active": 589,
+      "Discontinued": 6,
+      "EOL Announced": 3,
+      "Planned Launch": 3
+    },
+    "replacement_links": 9
+  },
+  "events_calendar": {
+    "raw_rows": 68,
+    "clean_rows": 68,
+    "open_ended_events": 1,
+    "events_in_forecast_window": 11
+  },
+  "inventory_stockouts": {
+    "raw_rows": 5830,
+    "clean_rows": 5830,
+    "balance_equation_max_error": 0.0,
+    "total_lost_units": 81827,
+    "total_backordered_units": 16886,
+    "reasons": {
+      "Semiconductor allocation": 4314,
+      "Logistics delay": 391,
+      "Supplier quality hold": 381,
+      "Capacity constraint": 377,
+      "Tooling breakdown": 367
+    }
+  },
+  "test": {
+    "raw_rows": 58219,
+    "clean_rows": 58219,
+    "unique_sku_region": 3068
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "train_enriched_rows": 245538,
+  "known_stockouts": 5830,
+  "unlisted_stockouts_detected": 15656,
+  "total_unmet_units_reconstructed": 870853,
+  "anomaly_register_rows": 40482,
+  "anomaly_counts_by_type": {
+    "Unlisted Stockout (Inferred)": 15656,
+    "One-Off Demand Spike": 6316,
+    "Known Stockout": 5830,
+    "COVID-19 Lockdown": 5723,
+    "Post-Price Hike Trough": 1666,
+    "Early Buying (Pre-Price Hike)": 1595,
+    "Logistics Disruption": 1321,
+    "Missing Record Row": 972,
+    "Negative Units Sign-Flip": 491,
+    "Missing Units (ERP Migration)": 380,
+    "Unit Scale Error (10x/100x)": 358,
+    "Customer Labour Strike": 93,
+    "Capacity Step-Up": 65,
+    "Pre-Launch Transactions": 16
+  },
+  "behavioral_shifts_rows": 110,
+  "behavioral_shifts_by_type": {
+    "Ordering-Cycle Change": 57,
+    "Customer Switch": 37,
+    "Lost / Dormant Account": 16
+  }
+}

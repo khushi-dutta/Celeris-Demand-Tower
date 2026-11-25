@@ -1,0 +1,11 @@
+Fold,Cutoff,Model,WAPE_Pct,Bias_Pct
+1,2023-09,Seasonal Naive,41.97,-9.43
+1,2023-09,Moving Average (6M),44.98,-7.103
+1,2023-09,SBA Intermittent,44.264,-16.112
+1,2023-09,Global LightGBM,32.039,-11.786
+1,2023-09,Hybrid (LGBM + SBA),32.785,-11.882
+2,2025-03,Seasonal Naive,40.519,4.557
+2,2025-03,Moving Average (6M),44.988,5.484
+2,2025-03,SBA Intermittent,42.403,-5.267
+2,2025-03,Global LightGBM,32.553,4.364
+2,2025-03,Hybrid (LGBM + SBA),33.154,4.149

@@ -1,0 +1,3084 @@
+SKU_ID,Region,History_Months,NonZero_Months,Zero_Month_Pct,ADI,CV2,Intermittency_Class,Trailing_12M_Mean,Trailing_12M_Zero_Pct
+BSS-001,Asia Pacific,94,91,0.0319,1.033,0.211,Smooth,66.83,0.0
+BSS-001,Europe,94,89,0.0532,1.056,0.127,Smooth,56.42,0.0
+BSS-001,India,94,94,0.0,1.0,0.149,Smooth,68.33,0.0
+BSS-001,Latin America,94,89,0.0532,1.056,0.209,Smooth,10.0,0.0833
+BSS-001,Middle East & Africa,58,55,0.0517,1.055,0.17,Smooth,32.42,0.0833
+BSS-001,North America,94,94,0.0,1.0,0.11,Smooth,93.17,0.0
+BSS-002,Asia Pacific,94,94,0.0,1.0,0.08,Smooth,89.67,0.0
+BSS-002,Europe,94,90,0.0426,1.044,0.08,Smooth,52.83,0.0
+BSS-002,India,94,93,0.0106,1.011,0.368,Smooth,77.83,0.0
+BSS-002,Latin America,94,90,0.0426,1.044,0.17,Smooth,71.17,0.0833
+BSS-002,Middle East & Africa,58,58,0.0,1.0,0.274,Smooth,23.17,0.0
+BSS-002,North America,94,93,0.0106,1.011,0.084,Smooth,43.92,0.0833
+BSS-003,Asia Pacific,94,94,0.0,1.0,0.147,Smooth,199.92,0.0
+BSS-003,Europe,94,94,0.0,1.0,0.136,Smooth,193.08,0.0
+BSS-003,India,94,94,0.0,1.0,0.136,Smooth,96.75,0.0
+BSS-003,Latin America,94,89,0.0532,1.056,0.265,Smooth,78.17,0.0833
+BSS-003,Middle East & Africa,58,58,0.0,1.0,0.194,Smooth,57.42,0.0
+BSS-003,North America,94,91,0.0319,1.033,0.098,Smooth,113.33,0.0
+BSS-004,Asia Pacific,94,90,0.0426,1.044,0.083,Smooth,72.42,0.0833
+BSS-004,Europe,94,92,0.0213,1.022,0.277,Smooth,174.08,0.0
+BSS-004,India,94,90,0.0426,1.044,0.114,Smooth,106.25,0.0833
+BSS-004,Latin America,94,91,0.0319,1.033,0.321,Smooth,34.58,0.0833
+BSS-004,Middle East & Africa,58,58,0.0,1.0,0.193,Smooth,31.0,0.0
+BSS-004,North America,94,91,0.0319,1.033,0.088,Smooth,86.33,0.0833
+BSS-005,Asia Pacific,94,91,0.0319,1.033,0.111,Smooth,124.0,0.0
+BSS-005,Europe,94,94,0.0,1.0,0.088,Smooth,48.33,0.0
+BSS-005,India,94,90,0.0426,1.044,0.139,Smooth,47.75,0.0833
+BSS-005,Latin America,94,92,0.0213,1.022,0.098,Smooth,34.42,0.0
+BSS-005,Middle East & Africa,58,58,0.0,1.0,0.237,Smooth,24.25,0.0
+BSS-005,North America,94,91,0.0319,1.033,0.076,Smooth,127.0,0.0
+BSS-006,Asia Pacific,94,33,0.6489,2.848,0.122,Intermittent,43.17,0.6667
+BSS-006,Europe,94,94,0.0,1.0,0.119,Smooth,68.75,0.0
+BSS-006,India,94,94,0.0,1.0,0.113,Smooth,40.83,0.0
+BSS-006,Latin America,94,66,0.2979,1.424,0.146,Intermittent,17.17,0.25
+BSS-006,Middle East & Africa,58,58,0.0,1.0,0.191,Smooth,14.08,0.0
+BSS-006,North America,94,89,0.0532,1.056,0.232,Smooth,77.58,0.0
+BSS-007,Asia Pacific,94,91,0.0319,1.033,0.095,Smooth,122.58,0.0
+BSS-007,Europe,94,94,0.0,1.0,0.075,Smooth,122.5,0.0
+BSS-007,India,94,91,0.0319,1.033,0.199,Smooth,71.33,0.0833
+BSS-007,Latin America,94,71,0.2447,1.324,0.158,Intermittent,81.5,0.25
+BSS-007,Middle East & Africa,58,58,0.0,1.0,0.134,Smooth,65.08,0.0
+BSS-007,North America,94,90,0.0426,1.044,0.068,Smooth,200.75,0.0833
+BSS-008,Asia Pacific,94,90,0.0426,1.044,0.213,Smooth,93.08,0.0833
+BSS-008,Europe,94,93,0.0106,1.011,0.111,Smooth,128.67,0.0
+BSS-008,India,94,89,0.0532,1.056,0.284,Smooth,215.33,0.0833
+BSS-008,Latin America,94,34,0.6383,2.765,0.137,Intermittent,58.83,0.6667
+BSS-008,Middle East & Africa,58,58,0.0,1.0,0.176,Smooth,41.08,0.0
+BSS-008,North America,94,66,0.2979,1.424,0.607,Lumpy,346.25,0.4167
+BSS-009,Asia Pacific,94,33,0.6489,2.848,0.106,Intermittent,78.42,0.5833
+BSS-009,Europe,94,92,0.0213,1.022,0.331,Smooth,61.92,0.0
+BSS-009,India,94,72,0.234,1.306,0.158,Smooth,145.33,0.25
+BSS-009,Latin America,94,91,0.0319,1.033,0.149,Smooth,22.83,0.0
+BSS-009,Middle East & Africa,58,58,0.0,1.0,0.135,Smooth,27.42,0.0
+BSS-009,North America,94,92,0.0213,1.022,0.095,Smooth,55.17,0.0
+BSS-010,Asia Pacific,94,94,0.0,1.0,0.127,Smooth,41.92,0.0
+BSS-010,Europe,94,90,0.0426,1.044,0.108,Smooth,54.42,0.0833
+BSS-010,India,94,89,0.0532,1.056,0.44,Smooth,42.25,0.0
+BSS-010,Latin America,94,89,0.0532,1.056,0.284,Smooth,7.5,0.0833
+BSS-010,Middle East & Africa,58,43,0.2586,1.349,0.362,Intermittent,10.75,0.25
+BSS-010,North America,94,93,0.0106,1.011,0.143,Smooth,19.42,0.0
+BSS-011,Asia Pacific,94,90,0.0426,1.044,0.11,Smooth,83.67,0.0833
+BSS-011,Europe,94,91,0.0319,1.033,0.164,Smooth,99.0,0.0
+BSS-011,India,94,92,0.0213,1.022,0.192,Smooth,53.42,0.0
+BSS-011,Latin America,94,75,0.2021,1.253,0.174,Smooth,62.33,0.1667
+BSS-011,Middle East & Africa,58,58,0.0,1.0,0.199,Smooth,25.75,0.0
+BSS-011,North America,94,92,0.0213,1.022,0.126,Smooth,105.0,0.0
+BSS-012,Asia Pacific,3,3,0.0,1.0,0.066,Smooth,28.0,0.0
+BSS-012,Europe,4,4,0.0,1.0,0.216,Smooth,29.25,0.0
+BSS-012,Latin America,4,4,0.0,1.0,0.14,Smooth,32.75,0.0
+BSS-012,North America,4,4,0.0,1.0,0.117,Smooth,48.5,0.0
+BSS-013,Asia Pacific,94,94,0.0,1.0,0.143,Smooth,129.0,0.0
+BSS-013,Europe,94,92,0.0213,1.022,0.097,Smooth,67.67,0.0833
+BSS-013,India,94,90,0.0426,1.044,0.217,Smooth,69.5,0.0833
+BSS-013,Middle East & Africa,58,20,0.6552,2.9,0.227,Intermittent,69.0,0.6667
+BSS-013,North America,94,94,0.0,1.0,0.091,Smooth,39.08,0.0
+BSS-014,Asia Pacific,94,94,0.0,1.0,0.146,Smooth,30.75,0.0
+BSS-014,Europe,94,69,0.266,1.362,0.352,Intermittent,71.25,0.0
+BSS-014,Middle East & Africa,58,58,0.0,1.0,0.204,Smooth,43.92,0.0
+BSS-014,North America,94,94,0.0,1.0,0.126,Smooth,80.25,0.0
+BSS-015,Europe,94,92,0.0213,1.022,0.117,Smooth,28.67,0.0833
+BSS-015,India,94,92,0.0213,1.022,0.12,Smooth,107.75,0.0
+BSS-015,Middle East & Africa,58,56,0.0345,1.036,0.179,Smooth,32.08,0.0
+BSS-015,North America,94,94,0.0,1.0,0.087,Smooth,128.83,0.0
+BSS-016,Asia Pacific,94,92,0.0213,1.022,0.188,Smooth,60.25,0.0
+BSS-016,Europe,94,91,0.0319,1.033,0.125,Smooth,45.0,0.0833
+BSS-016,India,94,94,0.0,1.0,0.146,Smooth,28.83,0.0
+BSS-016,Latin America,94,94,0.0,1.0,0.167,Smooth,100.67,0.0
+BSS-016,Middle East & Africa,58,58,0.0,1.0,0.167,Smooth,25.0,0.0
+BSS-016,North America,94,94,0.0,1.0,0.333,Smooth,87.42,0.0
+BSS-017,Asia Pacific,94,94,0.0,1.0,0.103,Smooth,52.17,0.0
+BSS-017,Europe,94,94,0.0,1.0,0.153,Smooth,38.5,0.0
+BSS-017,India,94,92,0.0213,1.022,0.195,Smooth,182.17,0.0
+BSS-017,Latin America,94,35,0.6277,2.686,0.192,Intermittent,38.75,0.6667
+BSS-017,Middle East & Africa,58,19,0.6724,3.053,0.222,Intermittent,44.5,0.6667
+BSS-017,North America,94,94,0.0,1.0,0.102,Smooth,65.0,0.0
+BSS-018,Asia Pacific,21,20,0.0476,1.05,0.164,Smooth,92.17,0.0833
+BSS-018,Latin America,21,21,0.0,1.0,0.316,Smooth,83.83,0.0
+BSS-018,Middle East & Africa,21,20,0.0476,1.05,0.22,Smooth,39.0,0.0833
+BSS-018,North America,21,21,0.0,1.0,0.171,Smooth,50.25,0.0
+BSS-019,Asia Pacific,65,65,0.0,1.0,0.167,Smooth,48.92,0.0
+BSS-019,Europe,65,65,0.0,1.0,0.098,Smooth,68.92,0.0
+BSS-019,India,65,50,0.2308,1.3,0.181,Smooth,75.33,0.0
+BSS-019,Middle East & Africa,58,58,0.0,1.0,0.268,Smooth,47.75,0.0
+BSS-019,North America,65,65,0.0,1.0,0.072,Smooth,92.83,0.0
+BSS-020,Asia Pacific,94,94,0.0,1.0,0.257,Smooth,19.67,0.0
+BSS-020,Europe,94,32,0.6596,2.938,0.102,Intermittent,56.42,0.6667
+BSS-020,India,94,91,0.0319,1.033,0.159,Smooth,100.58,0.0833
+BSS-020,Latin America,94,88,0.0638,1.068,0.468,Smooth,99.33,0.0833
+BSS-020,Middle East & Africa,58,56,0.0345,1.036,0.199,Smooth,25.33,0.0
+BSS-020,North America,94,93,0.0106,1.011,0.16,Smooth,32.75,0.0
+BSS-021,Asia Pacific,64,64,0.0,1.0,0.125,Smooth,50.0,0.0
+BSS-021,India,64,64,0.0,1.0,0.168,Smooth,60.75,0.0
+BSS-021,Latin America,64,64,0.0,1.0,0.183,Smooth,45.58,0.0
+BSS-021,Middle East & Africa,58,57,0.0172,1.018,0.243,Smooth,27.75,0.0833
+BSS-022,Asia Pacific,94,94,0.0,1.0,0.123,Smooth,42.0,0.0
+BSS-022,Europe,94,94,0.0,1.0,0.184,Smooth,24.17,0.0
+BSS-022,India,94,94,0.0,1.0,0.166,Smooth,56.67,0.0
+BSS-022,Middle East & Africa,58,58,0.0,1.0,0.203,Smooth,14.58,0.0
+BSS-022,North America,94,91,0.0319,1.033,0.252,Smooth,40.67,0.0833
+BSS-023,Asia Pacific,94,94,0.0,1.0,0.102,Smooth,91.0,0.0
+BSS-023,India,94,94,0.0,1.0,0.209,Smooth,51.92,0.0
+BSS-023,Latin America,94,94,0.0,1.0,0.177,Smooth,148.67,0.0
+BSS-023,Middle East & Africa,58,58,0.0,1.0,0.219,Smooth,55.0,0.0
+BSS-024,Asia Pacific,94,94,0.0,1.0,0.179,Smooth,82.83,0.0
+BSS-024,Europe,94,94,0.0,1.0,0.156,Smooth,74.0,0.0
+BSS-024,Middle East & Africa,58,58,0.0,1.0,0.219,Smooth,39.75,0.0
+BSS-024,North America,94,90,0.0426,1.044,0.144,Smooth,60.67,0.0833
+BSS-025,Asia Pacific,59,59,0.0,1.0,0.141,Smooth,44.17,0.0
+BSS-025,Europe,59,58,0.0169,1.017,0.358,Smooth,75.08,0.0833
+BSS-025,India,59,56,0.0508,1.054,0.099,Smooth,82.0,0.0833
+BSS-025,Latin America,59,59,0.0,1.0,0.157,Smooth,36.08,0.0
+BSS-025,Middle East & Africa,58,58,0.0,1.0,0.278,Smooth,32.5,0.0
+BSS-025,North America,59,59,0.0,1.0,0.102,Smooth,59.5,0.0
+BSS-026,Asia Pacific,94,94,0.0,1.0,0.232,Smooth,59.58,0.0
+BSS-026,Europe,94,93,0.0106,1.011,0.274,Smooth,49.58,0.0833
+BSS-026,India,94,86,0.0851,1.093,0.291,Smooth,50.83,0.25
+BSS-026,Latin America,94,94,0.0,1.0,0.628,Erratic,48.42,0.0
+BSS-026,Middle East & Africa,58,58,0.0,1.0,0.246,Smooth,24.67,0.0
+BSS-026,North America,94,94,0.0,1.0,0.071,Smooth,80.25,0.0
+BSS-027,Europe,94,32,0.6596,2.938,0.108,Intermittent,81.08,0.6667
+BSS-027,India,94,90,0.0426,1.044,0.274,Smooth,110.42,0.0
+BSS-027,Latin America,94,94,0.0,1.0,0.171,Smooth,104.67,0.0
+BSS-027,North America,94,94,0.0,1.0,0.114,Smooth,85.42,0.0
+BSS-028,Asia Pacific,94,92,0.0213,1.022,0.165,Smooth,51.33,0.0833
+BSS-028,Europe,94,32,0.6596,2.938,0.063,Intermittent,87.0,0.6667
+BSS-028,India,94,93,0.0106,1.011,0.341,Smooth,108.0,0.0
+BSS-028,Latin America,94,87,0.0745,1.08,0.275,Smooth,45.92,0.1667
+BSS-028,Middle East & Africa,58,58,0.0,1.0,0.36,Smooth,34.25,0.0
+BSS-028,North America,94,94,0.0,1.0,0.119,Smooth,44.17,0.0
+BSS-029,India,94,92,0.0213,1.022,0.257,Smooth,90.92,0.0
+BSS-029,Latin America,94,66,0.2979,1.424,0.139,Intermittent,163.0,0.25
+BSS-029,Middle East & Africa,58,58,0.0,1.0,0.24,Smooth,42.33,0.0
+BSS-029,North America,94,94,0.0,1.0,0.154,Smooth,136.0,0.0
+BSS-030,Asia Pacific,94,89,0.0532,1.056,0.07,Smooth,74.42,0.0833
+BSS-030,Europe,94,94,0.0,1.0,0.092,Smooth,60.42,0.0
+BSS-030,Middle East & Africa,58,54,0.069,1.074,0.143,Smooth,22.08,0.0833
+BSS-030,North America,94,94,0.0,1.0,0.092,Smooth,63.17,0.0
+BSS-031,Asia Pacific,73,71,0.0274,1.028,0.135,Smooth,41.17,0.0
+BSS-031,Europe,73,73,0.0,1.0,0.107,Smooth,78.33,0.0
+BSS-031,India,73,73,0.0,1.0,0.108,Smooth,61.58,0.0
+BSS-031,Latin America,73,68,0.0685,1.074,0.104,Smooth,133.58,0.0833
+BSS-031,Middle East & Africa,58,58,0.0,1.0,0.204,Smooth,26.42,0.0
+BSS-031,North America,73,73,0.0,1.0,0.09,Smooth,202.83,0.0
+BSS-032,Asia Pacific,94,91,0.0319,1.033,0.104,Smooth,55.25,0.0833
+BSS-032,Europe,94,93,0.0106,1.011,0.299,Smooth,112.08,0.0
+BSS-032,India,94,89,0.0532,1.056,0.122,Smooth,75.83,0.0833
+BSS-032,Latin America,94,70,0.2553,1.343,0.125,Intermittent,94.67,0.25
+BSS-032,Middle East & Africa,58,58,0.0,1.0,0.185,Smooth,19.75,0.0
+BSS-032,North America,94,94,0.0,1.0,0.071,Smooth,41.67,0.0
+BSS-033,Asia Pacific,94,94,0.0,1.0,0.082,Smooth,60.42,0.0
+BSS-033,Europe,94,94,0.0,1.0,0.11,Smooth,105.58,0.0
+BSS-033,Latin America,94,94,0.0,1.0,0.178,Smooth,67.42,0.0
+BSS-033,Middle East & Africa,58,58,0.0,1.0,0.232,Smooth,45.67,0.0
+BSS-033,North America,94,94,0.0,1.0,0.098,Smooth,109.58,0.0
+BSS-034,Europe,94,94,0.0,1.0,0.115,Smooth,40.5,0.0
+BSS-034,Latin America,94,94,0.0,1.0,0.164,Smooth,93.67,0.0
+BSS-034,Middle East & Africa,58,54,0.069,1.074,0.45,Smooth,37.5,0.0833
+BSS-034,North America,94,82,0.1277,1.146,0.121,Smooth,8.5,0.8333
+BSS-035,Asia Pacific,94,69,0.266,1.362,0.176,Intermittent,98.17,0.25
+BSS-035,Europe,94,94,0.0,1.0,0.138,Smooth,83.42,0.0
+BSS-035,India,94,94,0.0,1.0,0.149,Smooth,68.25,0.0
+BSS-035,Latin America,94,94,0.0,1.0,0.13,Smooth,73.17,0.0
+BSS-035,North America,94,94,0.0,1.0,0.133,Smooth,24.25,0.0
+BSS-036,Asia Pacific,94,94,0.0,1.0,0.088,Smooth,73.67,0.0
+BSS-036,Europe,94,94,0.0,1.0,0.238,Smooth,58.92,0.0
+BSS-036,India,94,31,0.6702,3.032,0.105,Intermittent,57.5,0.6667
+BSS-036,Latin America,94,92,0.0213,1.022,0.195,Smooth,47.33,0.0833
+BSS-036,Middle East & Africa,58,20,0.6552,2.9,0.234,Intermittent,18.08,0.6667
+BSS-036,North America,94,94,0.0,1.0,0.106,Smooth,84.25,0.0
+BSS-037,Europe,21,21,0.0,1.0,0.158,Smooth,52.0,0.0
+BSS-037,India,21,20,0.0476,1.05,0.24,Smooth,39.92,0.0833
+BSS-037,Middle East & Africa,21,21,0.0,1.0,0.999,Erratic,27.42,0.0
+BSS-037,North America,21,21,0.0,1.0,0.146,Smooth,35.67,0.0
+BSS-038,Asia Pacific,94,94,0.0,1.0,0.12,Smooth,48.92,0.0
+BSS-038,Europe,94,94,0.0,1.0,0.11,Smooth,62.83,0.0
+BSS-038,Latin America,94,94,0.0,1.0,0.2,Smooth,62.83,0.0
+BSS-038,Middle East & Africa,58,58,0.0,1.0,0.214,Smooth,29.67,0.0
+BSS-038,North America,94,94,0.0,1.0,0.148,Smooth,48.17,0.0
+BSS-039,Europe,94,94,0.0,1.0,0.136,Smooth,31.25,0.0
+BSS-039,India,94,90,0.0426,1.044,0.217,Smooth,58.92,0.0
+BSS-039,Latin America,94,91,0.0319,1.033,0.152,Smooth,57.67,0.0
+BSS-039,Middle East & Africa,58,58,0.0,1.0,0.252,Smooth,41.25,0.0
+BSS-039,North America,94,94,0.0,1.0,0.087,Smooth,40.67,0.0
+BSS-040,Asia Pacific,94,89,0.0532,1.056,0.091,Smooth,100.33,0.0
+BSS-040,Europe,94,94,0.0,1.0,0.452,Smooth,87.25,0.0
+BSS-040,India,94,94,0.0,1.0,0.089,Smooth,63.75,0.0
+BSS-040,Latin America,94,94,0.0,1.0,0.175,Smooth,67.5,0.0
+BSS-040,Middle East & Africa,58,56,0.0345,1.036,0.185,Smooth,35.25,0.0
+BSS-040,North America,94,94,0.0,1.0,0.082,Smooth,41.92,0.0
+BSS-041,Asia Pacific,94,94,0.0,1.0,0.116,Smooth,43.33,0.0
+BSS-041,India,94,94,0.0,1.0,0.18,Smooth,97.58,0.0
+BSS-041,Latin America,94,92,0.0213,1.022,0.142,Smooth,69.83,0.0833
+BSS-041,Middle East & Africa,58,58,0.0,1.0,0.161,Smooth,31.83,0.0
+BSS-042,Asia Pacific,94,34,0.6383,2.765,0.099,Intermittent,45.5,0.5833
+BSS-042,India,94,94,0.0,1.0,0.299,Smooth,54.08,0.0
+BSS-042,Latin America,94,90,0.0426,1.044,0.187,Smooth,34.17,0.0833
+BSS-042,Middle East & Africa,58,46,0.2069,1.261,0.332,Smooth,10.0,0.25
+BSS-043,Asia Pacific,46,46,0.0,1.0,0.068,Smooth,77.5,0.0
+BSS-043,Europe,46,46,0.0,1.0,0.11,Smooth,93.5,0.0
+BSS-043,Middle East & Africa,46,46,0.0,1.0,0.181,Smooth,18.67,0.0
+BSS-043,North America,46,43,0.0652,1.07,0.144,Smooth,79.58,0.0833
+BSS-044,Asia Pacific,94,32,0.6596,2.938,0.083,Intermittent,44.92,0.6667
+BSS-044,Europe,94,90,0.0426,1.044,0.084,Smooth,64.08,0.0
+BSS-044,Latin America,94,31,0.6702,3.032,0.096,Intermittent,39.58,0.6667
+BSS-044,North America,94,32,0.6596,2.938,0.102,Intermittent,39.17,0.6667
+BSS-045,Asia Pacific,94,71,0.2447,1.324,0.162,Intermittent,131.75,0.3333
+BSS-045,Europe,94,92,0.0213,1.022,0.195,Smooth,46.5,0.0
+BSS-045,India,94,91,0.0319,1.033,1.403,Erratic,56.33,0.0
+BSS-045,Latin America,94,89,0.0532,1.056,0.165,Smooth,113.0,0.0
+BSS-045,North America,94,94,0.0,1.0,0.155,Smooth,39.33,0.0
+BSS-046,Asia Pacific,94,93,0.0106,1.011,0.27,Smooth,52.75,0.0
+BSS-046,Europe,94,94,0.0,1.0,0.228,Smooth,121.5,0.0
+BSS-046,Middle East & Africa,58,56,0.0345,1.036,0.19,Smooth,26.92,0.0
+BSS-046,North America,94,67,0.2872,1.403,0.081,Intermittent,57.5,0.3333
+BSS-047,Asia Pacific,94,94,0.0,1.0,0.117,Smooth,43.5,0.0
+BSS-047,India,94,94,0.0,1.0,0.14,Smooth,77.42,0.0
+BSS-047,Latin America,94,33,0.6489,2.848,0.19,Intermittent,94.58,0.6667
+BSS-047,Middle East & Africa,58,56,0.0345,1.036,0.2,Smooth,32.08,0.0
+BSS-047,North America,94,94,0.0,1.0,0.079,Smooth,38.0,0.0
+BSS-048,Asia Pacific,94,94,0.0,1.0,0.09,Smooth,45.42,0.0
+BSS-048,Europe,94,94,0.0,1.0,0.134,Smooth,42.42,0.0
+BSS-048,India,94,33,0.6489,2.848,0.136,Intermittent,73.25,0.6667
+BSS-048,Latin America,94,94,0.0,1.0,0.122,Smooth,42.75,0.0
+BSS-048,Middle East & Africa,58,19,0.6724,3.053,0.166,Intermittent,25.75,0.6667
+BSS-048,North America,94,31,0.6702,3.032,0.064,Intermittent,86.75,0.6667
+BSS-049,India,94,92,0.0213,1.022,0.169,Smooth,81.58,0.0
+BSS-049,Latin America,94,93,0.0106,1.011,0.166,Smooth,70.92,0.0
+BSS-049,Middle East & Africa,58,58,0.0,1.0,0.354,Smooth,40.5,0.0
+BSS-049,North America,94,89,0.0532,1.056,0.338,Smooth,55.17,0.1667
+BSS-050,Asia Pacific,94,94,0.0,1.0,0.094,Smooth,74.92,0.0
+BSS-050,India,94,92,0.0213,1.022,0.305,Smooth,74.92,0.0
+BSS-050,Middle East & Africa,58,58,0.0,1.0,0.23,Smooth,55.0,0.0
+BSS-050,North America,94,69,0.266,1.362,0.28,Intermittent,61.92,0.0
+BSS-051,Asia Pacific,94,94,0.0,1.0,0.118,Smooth,35.0,0.0
+BSS-051,Europe,94,94,0.0,1.0,0.117,Smooth,67.58,0.0
+BSS-051,India,94,31,0.6702,3.032,0.225,Intermittent,48.33,0.6667
+BSS-051,Latin America,94,90,0.0426,1.044,0.15,Smooth,147.33,0.0833
+BSS-051,North America,94,94,0.0,1.0,0.07,Smooth,70.58,0.0
+BSS-052,Asia Pacific,94,92,0.0213,1.022,0.191,Smooth,18.33,0.0
+BSS-052,Latin America,94,92,0.0213,1.022,0.218,Smooth,38.67,0.0
+BSS-052,Middle East & Africa,58,58,0.0,1.0,0.244,Smooth,33.08,0.0
+BSS-052,North America,94,92,0.0213,1.022,0.128,Smooth,46.92,0.0
+BSS-053,Asia Pacific,94,90,0.0426,1.044,0.115,Smooth,46.58,0.0833
+BSS-053,Europe,94,94,0.0,1.0,0.166,Smooth,77.25,0.0
+BSS-053,Latin America,94,94,0.0,1.0,0.185,Smooth,85.17,0.0
+BSS-053,Middle East & Africa,58,56,0.0345,1.036,0.211,Smooth,20.75,0.0833
+BSS-053,North America,94,94,0.0,1.0,0.128,Smooth,63.83,0.0
+BSS-054,India,63,63,0.0,1.0,0.157,Smooth,63.08,0.0
+BSS-054,Latin America,63,63,0.0,1.0,0.177,Smooth,33.92,0.0
+BSS-054,Middle East & Africa,58,42,0.2759,1.381,0.23,Intermittent,17.92,0.25
+BSS-054,North America,63,63,0.0,1.0,0.098,Smooth,96.25,0.0
+BSS-055,Asia Pacific,65,62,0.0462,1.048,0.12,Smooth,43.75,0.0833
+BSS-055,Europe,65,61,0.0615,1.066,0.102,Smooth,54.0,0.0833
+BSS-055,India,65,63,0.0308,1.032,0.358,Smooth,101.33,0.0
+BSS-055,Latin America,65,65,0.0,1.0,0.538,Erratic,60.08,0.0
+BSS-055,Middle East & Africa,58,58,0.0,1.0,0.218,Smooth,27.92,0.0
+BSS-055,North America,65,64,0.0154,1.016,0.274,Smooth,140.17,0.0
+BSS-056,Asia Pacific,94,94,0.0,1.0,0.315,Smooth,63.83,0.0
+BSS-056,Europe,94,32,0.6596,2.938,0.106,Intermittent,30.25,0.6667
+BSS-056,India,94,94,0.0,1.0,0.487,Smooth,40.0,0.0
+BSS-056,Latin America,94,94,0.0,1.0,0.122,Smooth,71.17,0.0
+BSS-056,Middle East & Africa,58,49,0.1552,1.184,0.242,Smooth,104.58,0.1667
+BSS-056,North America,94,94,0.0,1.0,0.377,Smooth,87.42,0.0
+BSS-057,Europe,94,68,0.2766,1.382,0.453,Intermittent,39.42,0.1667
+BSS-057,India,94,91,0.0319,1.033,0.182,Smooth,75.08,0.0
+BSS-057,Latin America,94,34,0.6383,2.765,0.21,Intermittent,63.83,0.75
+BSS-057,Middle East & Africa,58,58,0.0,1.0,0.102,Smooth,60.75,0.0
+BSS-057,North America,94,94,0.0,1.0,0.139,Smooth,45.42,0.0
+BSS-058,Asia Pacific,94,94,0.0,1.0,0.152,Smooth,92.75,0.0
+BSS-058,Europe,94,94,0.0,1.0,0.142,Smooth,56.75,0.0
+BSS-058,India,94,94,0.0,1.0,0.127,Smooth,151.17,0.0
+BSS-058,Latin America,94,94,0.0,1.0,0.219,Smooth,46.42,0.0
+BSS-058,Middle East & Africa,58,58,0.0,1.0,0.148,Smooth,21.92,0.0
+BSS-058,North America,94,94,0.0,1.0,0.432,Smooth,46.0,0.0
+BSS-059,Asia Pacific,94,75,0.2021,1.253,0.163,Smooth,102.58,0.25
+BSS-059,Europe,94,94,0.0,1.0,0.164,Smooth,52.83,0.0
+BSS-059,India,94,76,0.1915,1.237,0.309,Smooth,133.0,0.25
+BSS-059,Latin America,94,94,0.0,1.0,0.183,Smooth,76.5,0.0
+BSS-059,Middle East & Africa,58,56,0.0345,1.036,0.188,Smooth,37.67,0.0833
+BSS-059,North America,94,91,0.0319,1.033,0.123,Smooth,85.42,0.0833
+BSS-060,Asia Pacific,38,38,0.0,1.0,0.09,Smooth,48.08,0.0
+BSS-060,Europe,38,38,0.0,1.0,0.149,Smooth,59.67,0.0
+BSS-060,India,38,30,0.2105,1.267,0.22,Smooth,126.58,0.3333
+BSS-060,Latin America,38,34,0.1053,1.118,0.189,Smooth,32.67,0.25
+BSS-060,Middle East & Africa,38,13,0.6579,2.923,0.168,Intermittent,14.58,0.6667
+BSS-060,North America,38,38,0.0,1.0,0.112,Smooth,73.17,0.0
+BSS-061,Asia Pacific,94,92,0.0213,1.022,0.179,Smooth,184.42,0.0
+BSS-061,India,94,94,0.0,1.0,0.12,Smooth,42.67,0.0
+BSS-061,Latin America,94,33,0.6489,2.848,0.177,Intermittent,125.67,0.6667
+BSS-061,Middle East & Africa,58,58,0.0,1.0,0.226,Smooth,39.17,0.0
+BSS-061,North America,94,94,0.0,1.0,0.096,Smooth,40.67,0.0
+BSS-062,Europe,82,28,0.6585,2.929,0.158,Intermittent,68.08,0.6667
+BSS-062,India,82,82,0.0,1.0,0.188,Smooth,139.92,0.0
+BSS-062,Latin America,82,64,0.2195,1.281,0.242,Smooth,80.58,0.1667
+BSS-062,Middle East & Africa,58,58,0.0,1.0,0.193,Smooth,63.25,0.0
+BSS-062,North America,82,82,0.0,1.0,0.092,Smooth,73.0,0.0
+BSS-063,Asia Pacific,63,63,0.0,1.0,0.274,Smooth,62.67,0.0
+BSS-063,Europe,63,63,0.0,1.0,0.115,Smooth,145.58,0.0
+BSS-063,Latin America,63,63,0.0,1.0,0.163,Smooth,56.25,0.0
+BSS-063,Middle East & Africa,58,58,0.0,1.0,0.581,Erratic,34.5,0.0
+BSS-064,Europe,94,94,0.0,1.0,0.115,Smooth,55.75,0.0
+BSS-064,India,94,94,0.0,1.0,0.116,Smooth,33.25,0.0
+BSS-064,Middle East & Africa,58,58,0.0,1.0,0.161,Smooth,23.5,0.0
+BSS-064,North America,94,92,0.0213,1.022,0.092,Smooth,46.17,0.0
+BSS-065,Asia Pacific,94,94,0.0,1.0,0.17,Smooth,113.5,0.0
+BSS-065,Europe,94,94,0.0,1.0,0.156,Smooth,39.67,0.0
+BSS-065,India,94,94,0.0,1.0,0.175,Smooth,75.83,0.0
+BSS-065,Latin America,94,32,0.6596,2.938,0.171,Intermittent,83.33,0.6667
+BSS-065,Middle East & Africa,58,19,0.6724,3.053,0.246,Intermittent,47.58,0.6667
+BSS-066,Europe,94,94,0.0,1.0,0.321,Smooth,96.92,0.0
+BSS-066,India,94,94,0.0,1.0,0.267,Smooth,107.75,0.0
+BSS-066,Latin America,94,94,0.0,1.0,0.3,Smooth,64.25,0.0
+BSS-066,North America,94,93,0.0106,1.011,0.076,Smooth,91.25,0.0
+BSS-067,Asia Pacific,94,92,0.0213,1.022,0.098,Smooth,91.92,0.0
+BSS-067,India,94,33,0.6489,2.848,0.169,Intermittent,74.92,0.6667
+BSS-067,Latin America,94,94,0.0,1.0,0.144,Smooth,74.5,0.0
+BSS-067,Middle East & Africa,58,20,0.6552,2.9,0.453,Intermittent,38.5,0.6667
+BSS-068,Asia Pacific,67,65,0.0299,1.031,0.298,Smooth,96.33,0.0833
+BSS-068,India,67,67,0.0,1.0,0.466,Smooth,45.25,0.0
+BSS-068,Latin America,67,66,0.0149,1.015,0.409,Smooth,76.17,0.0
+BSS-068,Middle East & Africa,58,56,0.0345,1.036,0.329,Smooth,48.5,0.0
+BSS-068,North America,67,65,0.0299,1.031,0.388,Smooth,42.83,0.0
+BSS-069,Asia Pacific,78,55,0.2949,1.418,0.246,Intermittent,65.08,0.0
+BSS-069,Europe,78,27,0.6538,2.889,0.255,Intermittent,111.83,0.6667
+BSS-069,India,78,78,0.0,1.0,0.343,Smooth,159.42,0.0
+BSS-069,Latin America,78,78,0.0,1.0,0.36,Smooth,94.5,0.0
+BSS-069,Middle East & Africa,58,58,0.0,1.0,0.303,Smooth,43.58,0.0
+BSS-070,Europe,76,76,0.0,1.0,0.375,Smooth,78.0,0.0
+BSS-070,Latin America,76,75,0.0132,1.013,0.362,Smooth,62.42,0.0
+BSS-070,Middle East & Africa,58,56,0.0345,1.036,0.361,Smooth,25.5,0.0
+BSS-070,North America,76,76,0.0,1.0,0.478,Smooth,69.25,0.0
+BSS-071,Europe,45,45,0.0,1.0,0.198,Smooth,68.83,0.0
+BSS-071,India,45,29,0.3556,1.552,0.214,Intermittent,49.75,0.4167
+BSS-071,Latin America,45,45,0.0,1.0,0.22,Smooth,80.0,0.0
+BSS-071,Middle East & Africa,45,45,0.0,1.0,0.267,Smooth,52.58,0.0
+BSS-071,North America,45,45,0.0,1.0,0.362,Smooth,63.92,0.0
+BSS-072,Asia Pacific,94,92,0.0213,1.022,0.142,Smooth,52.5,0.0833
+BSS-072,Europe,94,94,0.0,1.0,0.11,Smooth,51.42,0.0
+BSS-072,India,94,93,0.0106,1.011,0.134,Smooth,20.75,0.0
+BSS-072,Latin America,94,91,0.0319,1.033,0.188,Smooth,51.67,0.0833
+BSS-072,Middle East & Africa,58,53,0.0862,1.094,0.724,Erratic,26.92,0.0833
+BSS-072,North America,94,94,0.0,1.0,0.105,Smooth,61.25,0.0
+BSS-073,Asia Pacific,94,88,0.0638,1.068,0.286,Smooth,85.58,0.0833
+BSS-073,Latin America,94,73,0.2234,1.288,0.137,Smooth,72.17,0.1667
+BSS-073,Middle East & Africa,58,58,0.0,1.0,0.189,Smooth,41.17,0.0
+BSS-073,North America,94,85,0.0957,1.106,0.224,Smooth,129.92,0.25
+BSS-074,Asia Pacific,94,74,0.2128,1.27,0.128,Smooth,63.92,0.25
+BSS-074,Europe,94,94,0.0,1.0,0.355,Smooth,61.58,0.0
+BSS-074,India,94,87,0.0745,1.08,0.313,Smooth,62.58,0.1667
+BSS-074,Latin America,94,91,0.0319,1.033,0.132,Smooth,36.42,0.0
+BSS-074,Middle East & Africa,58,56,0.0345,1.036,0.477,Smooth,54.42,0.0
+BSS-074,North America,94,91,0.0319,1.033,0.241,Smooth,144.5,0.0
+BSS-075,Asia Pacific,94,94,0.0,1.0,0.242,Smooth,93.17,0.0
+BSS-075,Europe,94,94,0.0,1.0,0.094,Smooth,86.83,0.0
+BSS-075,India,94,72,0.234,1.306,0.157,Smooth,130.5,0.1667
+BSS-075,Middle East & Africa,58,58,0.0,1.0,0.354,Smooth,38.33,0.0
+BSS-075,North America,94,94,0.0,1.0,0.127,Smooth,48.92,0.0
+BSS-076,Asia Pacific,94,94,0.0,1.0,0.158,Smooth,68.58,0.0
+BSS-076,Europe,94,78,0.1702,1.205,0.142,Smooth,70.0,0.1667
+BSS-076,India,94,94,0.0,1.0,0.174,Smooth,44.33,0.0
+BSS-076,Latin America,94,94,0.0,1.0,0.122,Smooth,44.25,0.0
+BSS-076,Middle East & Africa,58,46,0.2069,1.261,0.23,Smooth,57.75,0.1667
+BSS-076,North America,94,94,0.0,1.0,0.118,Smooth,33.58,0.0
+BSS-077,Asia Pacific,94,33,0.6489,2.848,0.109,Intermittent,20.0,0.6667
+BSS-077,Europe,94,93,0.0106,1.011,0.232,Smooth,73.33,0.0
+BSS-077,India,94,89,0.0532,1.056,0.154,Smooth,43.92,0.0
+BSS-077,Latin America,94,94,0.0,1.0,0.116,Smooth,80.5,0.0
+BSS-077,Middle East & Africa,58,56,0.0345,1.036,0.446,Smooth,33.33,0.0833
+BSS-077,North America,93,91,0.0215,1.022,0.135,Smooth,37.0,0.0
+BSS-078,Asia Pacific,94,72,0.234,1.306,0.375,Smooth,53.58,0.3333
+BSS-078,Europe,94,94,0.0,1.0,0.152,Smooth,31.92,0.0
+BSS-078,India,94,92,0.0213,1.022,0.292,Smooth,50.92,0.0
+BSS-078,Latin America,94,91,0.0319,1.033,0.171,Smooth,33.42,0.0
+BSS-078,Middle East & Africa,58,58,0.0,1.0,0.116,Smooth,44.0,0.0
+BSS-079,Asia Pacific,94,94,0.0,1.0,0.104,Smooth,52.5,0.0
+BSS-079,Europe,94,91,0.0319,1.033,0.133,Smooth,69.75,0.0833
+BSS-079,India,94,90,0.0426,1.044,0.39,Smooth,43.33,0.0
+BSS-079,Latin America,94,74,0.2128,1.27,0.215,Smooth,77.33,0.25
+BSS-079,Middle East & Africa,58,58,0.0,1.0,0.306,Smooth,23.83,0.0
+BSS-079,North America,94,32,0.6596,2.938,0.145,Intermittent,63.83,0.6667
+BSS-080,Asia Pacific,94,74,0.2128,1.27,0.116,Smooth,80.0,0.1667
+BSS-080,Europe,94,94,0.0,1.0,0.104,Smooth,66.75,0.0
+BSS-080,Latin America,94,91,0.0319,1.033,0.128,Smooth,88.67,0.0833
+BSS-080,Middle East & Africa,58,58,0.0,1.0,0.177,Smooth,29.42,0.0
+BSS-080,North America,94,94,0.0,1.0,0.099,Smooth,67.0,0.0
+BSS-081,Asia Pacific,94,94,0.0,1.0,0.103,Smooth,59.75,0.0
+BSS-081,Europe,94,32,0.6596,2.938,0.094,Intermittent,26.25,0.6667
+BSS-081,India,94,32,0.6596,2.938,0.143,Intermittent,100.58,0.6667
+BSS-081,Latin America,94,94,0.0,1.0,0.114,Smooth,45.08,0.0
+BSS-081,Middle East & Africa,58,58,0.0,1.0,0.195,Smooth,29.08,0.0
+BSS-081,North America,94,94,0.0,1.0,0.151,Smooth,30.42,0.0
+BSS-082,Asia Pacific,94,59,0.3723,1.593,0.566,Lumpy,83.75,0.6667
+BSS-082,Europe,94,94,0.0,1.0,0.129,Smooth,81.17,0.0
+BSS-082,India,94,83,0.117,1.133,0.132,Smooth,13.33,0.8333
+BSS-082,Latin America,94,94,0.0,1.0,0.134,Smooth,69.0,0.0
+BSS-082,Middle East & Africa,58,21,0.6379,2.762,0.358,Intermittent,40.92,0.5
+BSS-082,North America,94,93,0.0106,1.011,0.096,Smooth,82.92,0.0
+BSS-083,Asia Pacific,94,94,0.0,1.0,0.12,Smooth,145.42,0.0
+BSS-083,Europe,94,94,0.0,1.0,0.236,Smooth,142.67,0.0
+BSS-083,India,94,94,0.0,1.0,0.147,Smooth,78.08,0.0
+BSS-083,Middle East & Africa,58,58,0.0,1.0,0.177,Smooth,35.58,0.0
+BSS-083,North America,94,94,0.0,1.0,0.12,Smooth,108.75,0.0
+BSS-084,Asia Pacific,94,33,0.6489,2.848,0.082,Intermittent,180.75,0.6667
+BSS-084,Europe,94,94,0.0,1.0,0.112,Smooth,61.17,0.0
+BSS-084,India,94,92,0.0213,1.022,0.249,Smooth,90.08,0.0
+BSS-084,Latin America,94,90,0.0426,1.044,0.165,Smooth,57.67,0.0833
+BSS-084,Middle East & Africa,58,58,0.0,1.0,0.214,Smooth,20.25,0.0
+BSS-084,North America,94,90,0.0426,1.044,0.19,Smooth,71.17,0.0
+CSS-001,Asia Pacific,94,90,0.0426,1.044,0.165,Smooth,80.58,0.0
+CSS-001,Europe,94,91,0.0319,1.033,0.112,Smooth,170.33,0.0833
+CSS-001,India,94,91,0.0319,1.033,0.142,Smooth,110.83,0.0
+CSS-001,Latin America,94,93,0.0106,1.011,0.185,Smooth,59.92,0.0
+CSS-001,Middle East & Africa,58,58,0.0,1.0,0.411,Smooth,52.33,0.0
+CSS-001,North America,94,91,0.0319,1.033,0.157,Smooth,145.0,0.0
+CSS-002,Asia Pacific,94,89,0.0532,1.056,0.085,Smooth,70.58,0.0
+CSS-002,Europe,94,68,0.2766,1.382,0.398,Intermittent,53.25,0.25
+CSS-002,India,94,94,0.0,1.0,0.173,Smooth,34.25,0.0
+CSS-002,Latin America,94,91,0.0319,1.033,0.15,Smooth,22.92,0.0
+CSS-002,Middle East & Africa,58,58,0.0,1.0,0.187,Smooth,20.42,0.0
+CSS-002,North America,94,94,0.0,1.0,0.072,Smooth,99.83,0.0
+CSS-003,Asia Pacific,94,76,0.1915,1.237,0.203,Smooth,27.5,0.1667
+CSS-003,Europe,94,69,0.266,1.362,0.139,Intermittent,82.42,0.25
+CSS-003,India,94,36,0.617,2.611,0.145,Intermittent,52.25,0.6667
+CSS-003,Latin America,94,73,0.2234,1.288,0.176,Smooth,72.58,0.1667
+CSS-003,Middle East & Africa,58,58,0.0,1.0,0.199,Smooth,30.5,0.0
+CSS-003,North America,94,91,0.0319,1.033,0.107,Smooth,51.83,0.0
+CSS-004,Asia Pacific,94,75,0.2021,1.253,0.176,Smooth,71.67,0.25
+CSS-004,Europe,94,91,0.0319,1.033,0.22,Smooth,40.83,0.0
+CSS-004,India,94,73,0.2234,1.288,0.189,Smooth,56.83,0.25
+CSS-004,Latin America,94,62,0.3404,1.516,0.195,Intermittent,8.75,0.3333
+CSS-004,Middle East & Africa,58,58,0.0,1.0,0.201,Smooth,18.0,0.0
+CSS-004,North America,94,94,0.0,1.0,0.13,Smooth,34.08,0.0
+CSS-005,Asia Pacific,94,94,0.0,1.0,0.143,Smooth,59.42,0.0
+CSS-005,Europe,94,72,0.234,1.306,0.12,Smooth,82.67,0.1667
+CSS-005,India,94,90,0.0426,1.044,0.21,Smooth,22.0,0.0833
+CSS-005,Latin America,94,91,0.0319,1.033,0.198,Smooth,22.17,0.0
+CSS-005,Middle East & Africa,58,58,0.0,1.0,0.273,Smooth,22.25,0.0
+CSS-005,North America,94,92,0.0213,1.022,0.115,Smooth,35.08,0.0
+CSS-006,Asia Pacific,94,92,0.0213,1.022,0.103,Smooth,239.42,0.0
+CSS-006,Europe,94,94,0.0,1.0,0.087,Smooth,191.75,0.0
+CSS-006,India,94,94,0.0,1.0,0.19,Smooth,120.67,0.0
+CSS-006,Latin America,94,91,0.0319,1.033,0.134,Smooth,121.92,0.0
+CSS-006,Middle East & Africa,58,57,0.0172,1.018,0.19,Smooth,96.67,0.0833
+CSS-006,North America,94,90,0.0426,1.044,0.103,Smooth,339.75,0.0
+CSS-007,Asia Pacific,94,88,0.0638,1.068,0.118,Smooth,49.83,0.0833
+CSS-007,Europe,94,93,0.0106,1.011,0.23,Smooth,223.33,0.0
+CSS-007,India,94,93,0.0106,1.011,0.544,Erratic,75.75,0.0
+CSS-007,Latin America,94,32,0.6596,2.938,0.136,Intermittent,27.42,0.6667
+CSS-007,Middle East & Africa,58,57,0.0172,1.018,0.199,Smooth,74.08,0.0
+CSS-007,North America,94,94,0.0,1.0,0.108,Smooth,125.17,0.0
+CSS-008,Asia Pacific,78,78,0.0,1.0,0.314,Smooth,57.17,0.0
+CSS-008,Europe,78,71,0.0897,1.099,0.429,Smooth,48.58,0.0833
+CSS-008,India,78,77,0.0128,1.013,0.453,Smooth,27.67,0.0
+CSS-008,Latin America,78,26,0.6667,3.0,0.526,Lumpy,53.92,0.6667
+CSS-008,Middle East & Africa,58,56,0.0345,1.036,0.31,Smooth,19.75,0.0
+CSS-008,North America,78,74,0.0513,1.054,0.355,Smooth,30.08,0.0
+CSS-009,Asia Pacific,94,91,0.0319,1.033,0.289,Smooth,38.75,0.0
+CSS-009,Europe,94,70,0.2553,1.343,0.102,Intermittent,33.5,0.3333
+CSS-009,India,94,94,0.0,1.0,0.149,Smooth,33.08,0.0
+CSS-009,Latin America,94,62,0.3404,1.516,0.182,Intermittent,12.33,0.25
+CSS-009,Middle East & Africa,58,57,0.0172,1.018,0.19,Smooth,21.0,0.0
+CSS-009,North America,94,94,0.0,1.0,0.151,Smooth,24.75,0.0
+CSS-010,Asia Pacific,19,19,0.0,1.0,0.18,Smooth,42.92,0.0
+CSS-010,Europe,19,19,0.0,1.0,0.197,Smooth,23.17,0.0
+CSS-010,India,19,6,0.6842,3.167,0.443,Intermittent,42.42,0.6667
+CSS-010,Latin America,19,18,0.0526,1.056,0.184,Smooth,35.0,0.0833
+CSS-010,Middle East & Africa,19,19,0.0,1.0,0.278,Smooth,70.42,0.0
+CSS-010,North America,19,19,0.0,1.0,0.152,Smooth,31.42,0.0
+CSS-011,Europe,74,25,0.6622,2.96,0.336,Intermittent,93.5,0.6667
+CSS-011,India,74,25,0.6622,2.96,0.335,Intermittent,34.75,0.6667
+CSS-011,Latin America,74,74,0.0,1.0,0.368,Smooth,42.58,0.0
+CSS-011,Middle East & Africa,58,46,0.2069,1.261,0.473,Smooth,34.75,0.0833
+CSS-011,North America,74,54,0.2703,1.37,0.732,Lumpy,51.0,0.25
+CSS-012,Asia Pacific,56,18,0.6786,3.111,0.176,Intermittent,37.5,0.6667
+CSS-012,Europe,56,56,0.0,1.0,0.223,Smooth,75.92,0.0
+CSS-012,India,56,56,0.0,1.0,0.241,Smooth,41.67,0.0
+CSS-012,Latin America,56,56,0.0,1.0,0.283,Smooth,32.67,0.0
+CSS-012,Middle East & Africa,56,56,0.0,1.0,0.328,Smooth,25.67,0.0
+CSS-012,North America,56,56,0.0,1.0,0.273,Smooth,34.25,0.0
+CSS-013,Europe,77,73,0.0519,1.055,0.274,Smooth,89.58,0.0
+CSS-013,India,77,76,0.013,1.013,0.446,Smooth,45.92,0.0
+CSS-013,Latin America,77,77,0.0,1.0,0.391,Smooth,69.42,0.0
+CSS-013,Middle East & Africa,58,20,0.6552,2.9,0.285,Intermittent,30.33,0.5833
+CSS-013,North America,77,76,0.013,1.013,0.336,Smooth,106.67,0.0
+CSS-014,Europe,59,59,0.0,1.0,0.511,Erratic,57.83,0.0
+CSS-014,India,59,48,0.1864,1.229,0.34,Smooth,99.25,0.1667
+CSS-014,Latin America,59,56,0.0508,1.054,0.159,Smooth,44.17,0.0833
+CSS-014,North America,59,59,0.0,1.0,0.244,Smooth,50.33,0.0
+CSS-015,Asia Pacific,94,34,0.6383,2.765,0.104,Intermittent,45.83,0.6667
+CSS-015,Europe,94,94,0.0,1.0,0.137,Smooth,29.17,0.0
+CSS-015,India,94,94,0.0,1.0,0.525,Erratic,62.75,0.0
+CSS-015,Latin America,94,94,0.0,1.0,0.138,Smooth,45.5,0.0
+CSS-015,Middle East & Africa,58,58,0.0,1.0,0.194,Smooth,29.08,0.0
+CSS-015,North America,94,34,0.6383,2.765,0.14,Intermittent,75.67,0.6667
+CSS-016,Asia Pacific,94,94,0.0,1.0,0.138,Smooth,18.92,0.0
+CSS-016,Europe,94,92,0.0213,1.022,0.275,Smooth,44.5,0.0
+CSS-016,India,94,93,0.0106,1.011,0.136,Smooth,55.92,0.0
+CSS-016,Middle East & Africa,58,49,0.1552,1.184,0.294,Smooth,41.58,0.0833
+CSS-016,North America,94,94,0.0,1.0,0.095,Smooth,67.75,0.0
+CSS-017,Asia Pacific,94,93,0.0106,1.011,0.231,Smooth,64.42,0.0
+CSS-017,Europe,94,87,0.0745,1.08,0.231,Smooth,68.08,0.1667
+CSS-017,India,94,94,0.0,1.0,0.177,Smooth,100.25,0.0
+CSS-017,Latin America,94,91,0.0319,1.033,0.14,Smooth,39.75,0.0833
+CSS-017,Middle East & Africa,58,53,0.0862,1.094,0.441,Smooth,38.92,0.0833
+CSS-017,North America,94,94,0.0,1.0,0.114,Smooth,49.08,0.0
+CSS-018,Asia Pacific,94,94,0.0,1.0,0.122,Smooth,69.0,0.0
+CSS-018,India,94,94,0.0,1.0,0.143,Smooth,33.58,0.0
+CSS-018,Latin America,94,91,0.0319,1.033,0.292,Smooth,28.17,0.0
+CSS-018,Middle East & Africa,58,58,0.0,1.0,0.958,Erratic,22.42,0.0
+CSS-019,Asia Pacific,94,90,0.0426,1.044,0.286,Smooth,30.75,0.0833
+CSS-019,India,94,93,0.0106,1.011,0.106,Smooth,51.92,0.0
+CSS-019,Latin America,94,94,0.0,1.0,0.121,Smooth,40.75,0.0
+CSS-019,Middle East & Africa,58,58,0.0,1.0,0.188,Smooth,24.08,0.0
+CSS-019,North America,94,92,0.0213,1.022,0.09,Smooth,31.83,0.0833
+CSS-020,Asia Pacific,94,94,0.0,1.0,0.086,Smooth,105.58,0.0
+CSS-020,Europe,94,92,0.0213,1.022,0.196,Smooth,60.25,0.0833
+CSS-020,Latin America,94,94,0.0,1.0,0.231,Smooth,23.33,0.0
+CSS-020,Middle East & Africa,58,57,0.0172,1.018,0.238,Smooth,10.25,0.0
+CSS-020,North America,94,79,0.1596,1.19,0.235,Smooth,55.0,0.25
+CSS-021,India,94,91,0.0319,1.033,0.111,Smooth,83.42,0.0833
+CSS-021,Latin America,94,94,0.0,1.0,0.22,Smooth,98.83,0.0
+CSS-021,Middle East & Africa,58,58,0.0,1.0,0.266,Smooth,21.33,0.0
+CSS-021,North America,94,94,0.0,1.0,0.094,Smooth,36.92,0.0
+CSS-022,Asia Pacific,94,91,0.0319,1.033,0.34,Smooth,40.17,0.0833
+CSS-022,Europe,94,89,0.0532,1.056,0.154,Smooth,28.67,0.0
+CSS-022,India,94,94,0.0,1.0,0.176,Smooth,77.08,0.0
+CSS-022,Latin America,94,94,0.0,1.0,0.186,Smooth,30.0,0.0
+CSS-022,Middle East & Africa,58,45,0.2241,1.289,0.381,Smooth,19.42,0.1667
+CSS-023,Asia Pacific,94,94,0.0,1.0,0.441,Smooth,49.08,0.0
+CSS-023,Europe,94,90,0.0426,1.044,0.382,Smooth,20.83,0.0833
+CSS-023,India,94,91,0.0319,1.033,0.318,Smooth,92.58,0.0
+CSS-023,Latin America,94,94,0.0,1.0,0.117,Smooth,67.75,0.0
+CSS-023,North America,94,94,0.0,1.0,0.641,Erratic,59.08,0.0
+CSS-024,Asia Pacific,30,30,0.0,1.0,0.122,Smooth,36.5,0.0
+CSS-024,India,30,30,0.0,1.0,0.246,Smooth,12.42,0.0
+CSS-024,Latin America,30,30,0.0,1.0,0.114,Smooth,37.25,0.0
+CSS-024,North America,30,29,0.0333,1.034,0.136,Smooth,42.0,0.0833
+CSS-025,Asia Pacific,94,90,0.0426,1.044,0.206,Smooth,40.67,0.0
+CSS-025,India,94,94,0.0,1.0,0.168,Smooth,35.67,0.0
+CSS-025,Latin America,94,94,0.0,1.0,0.112,Smooth,40.58,0.0
+CSS-025,North America,94,71,0.2447,1.324,0.199,Intermittent,54.33,0.1667
+CSS-026,Europe,94,94,0.0,1.0,0.233,Smooth,86.92,0.0
+CSS-026,India,94,68,0.2766,1.382,0.16,Intermittent,87.58,0.3333
+CSS-026,Latin America,94,94,0.0,1.0,0.126,Smooth,69.83,0.0
+CSS-026,Middle East & Africa,58,20,0.6552,2.9,0.376,Intermittent,42.75,0.6667
+CSS-026,North America,94,94,0.0,1.0,0.087,Smooth,55.92,0.0
+CSS-027,Europe,71,24,0.662,2.958,0.09,Intermittent,57.33,0.6667
+CSS-027,India,71,71,0.0,1.0,0.092,Smooth,82.58,0.0
+CSS-027,Latin America,71,71,0.0,1.0,0.14,Smooth,44.58,0.0
+CSS-027,Middle East & Africa,58,58,0.0,1.0,0.218,Smooth,37.25,0.0
+CSS-027,North America,71,23,0.6761,3.087,0.081,Intermittent,28.33,0.6667
+CSS-028,Asia Pacific,94,31,0.6702,3.032,0.115,Intermittent,47.0,0.6667
+CSS-028,Europe,94,94,0.0,1.0,0.138,Smooth,89.42,0.0
+CSS-028,India,94,88,0.0638,1.068,0.336,Smooth,46.75,0.0833
+CSS-028,Middle East & Africa,58,58,0.0,1.0,0.22,Smooth,29.08,0.0
+CSS-028,North America,94,69,0.266,1.362,0.196,Intermittent,29.75,0.1667
+CSS-029,Europe,32,32,0.0,1.0,0.177,Smooth,73.25,0.0
+CSS-029,India,32,31,0.0312,1.032,0.171,Smooth,47.42,0.0833
+CSS-029,Latin America,32,32,0.0,1.0,0.246,Smooth,33.25,0.0
+CSS-029,Middle East & Africa,32,24,0.25,1.333,0.189,Intermittent,26.08,0.25
+CSS-029,North America,32,11,0.6562,2.909,0.185,Intermittent,35.5,0.6667
+CSS-030,Asia Pacific,94,94,0.0,1.0,0.111,Smooth,71.75,0.0
+CSS-030,Europe,94,89,0.0532,1.056,0.277,Smooth,73.5,0.0833
+CSS-030,India,94,88,0.0638,1.068,0.154,Smooth,46.83,0.0833
+CSS-030,Middle East & Africa,58,53,0.0862,1.094,0.306,Smooth,27.42,0.0833
+CSS-030,North America,94,68,0.2766,1.382,0.094,Intermittent,75.33,0.25
+CSS-031,Asia Pacific,94,94,0.0,1.0,0.155,Smooth,22.5,0.0
+CSS-031,Europe,94,94,0.0,1.0,0.102,Smooth,45.92,0.0
+CSS-031,India,94,93,0.0106,1.011,0.185,Smooth,45.25,0.0
+CSS-031,Latin America,94,34,0.6383,2.765,0.161,Intermittent,52.92,0.6667
+CSS-031,Middle East & Africa,58,54,0.069,1.074,0.318,Smooth,26.67,0.1667
+CSS-032,Asia Pacific,67,23,0.6567,2.913,0.145,Intermittent,45.17,0.6667
+CSS-032,India,67,64,0.0448,1.047,0.074,Smooth,49.08,0.0
+CSS-032,Latin America,67,67,0.0,1.0,0.395,Smooth,93.92,0.0
+CSS-032,Middle East & Africa,58,57,0.0172,1.018,0.249,Smooth,21.0,0.0
+CSS-032,North America,67,67,0.0,1.0,0.124,Smooth,55.08,0.0
+CSS-033,Asia Pacific,36,12,0.6667,3.0,0.551,Lumpy,51.5,0.6667
+CSS-033,Europe,36,28,0.2222,1.286,0.218,Smooth,41.83,0.3333
+CSS-033,India,36,36,0.0,1.0,0.152,Smooth,44.58,0.0
+CSS-033,Latin America,36,34,0.0556,1.059,0.102,Smooth,218.83,0.0833
+CSS-033,Middle East & Africa,36,36,0.0,1.0,0.223,Smooth,28.17,0.0
+CSS-033,North America,36,12,0.6667,3.0,0.119,Intermittent,87.67,0.6667
+CSS-034,Asia Pacific,94,94,0.0,1.0,0.258,Smooth,21.17,0.0
+CSS-034,Europe,94,32,0.6596,2.938,0.132,Intermittent,50.83,0.6667
+CSS-034,India,94,94,0.0,1.0,0.186,Smooth,34.58,0.0
+CSS-034,Latin America,94,89,0.0532,1.056,0.131,Smooth,46.5,0.0833
+CSS-034,Middle East & Africa,58,58,0.0,1.0,0.179,Smooth,34.08,0.0
+CSS-035,Asia Pacific,94,90,0.0426,1.044,0.146,Smooth,57.83,0.0
+CSS-035,Europe,94,93,0.0106,1.011,0.129,Smooth,23.58,0.0
+CSS-035,India,94,94,0.0,1.0,0.174,Smooth,35.25,0.0
+CSS-035,Latin America,94,94,0.0,1.0,0.198,Smooth,39.0,0.0
+CSS-035,Middle East & Africa,58,58,0.0,1.0,0.246,Smooth,12.25,0.0
+CSS-035,North America,94,90,0.0426,1.044,0.085,Smooth,74.17,0.0
+CSS-036,Europe,94,92,0.0213,1.022,0.34,Smooth,98.08,0.0
+CSS-036,India,94,94,0.0,1.0,0.544,Erratic,18.83,0.0
+CSS-036,Middle East & Africa,58,54,0.069,1.074,0.41,Smooth,42.92,0.0833
+CSS-036,North America,94,93,0.0106,1.011,0.699,Erratic,45.58,0.0
+CSS-037,Asia Pacific,22,22,0.0,1.0,0.258,Smooth,44.67,0.0
+CSS-037,Europe,22,21,0.0455,1.048,0.147,Smooth,81.33,0.0833
+CSS-037,India,22,7,0.6818,3.143,0.242,Intermittent,50.5,0.6667
+CSS-037,Middle East & Africa,22,21,0.0455,1.048,0.12,Smooth,18.58,0.0
+CSS-038,Asia Pacific,71,71,0.0,1.0,0.152,Smooth,27.92,0.0
+CSS-038,Europe,71,55,0.2254,1.291,0.162,Smooth,63.83,0.4167
+CSS-038,India,71,71,0.0,1.0,0.285,Smooth,95.83,0.0
+CSS-038,Latin America,71,71,0.0,1.0,0.135,Smooth,21.17,0.0
+CSS-038,Middle East & Africa,58,58,0.0,1.0,0.217,Smooth,33.75,0.0
+CSS-039,Asia Pacific,94,94,0.0,1.0,0.155,Smooth,38.83,0.0
+CSS-039,Europe,94,33,0.6489,2.848,0.113,Intermittent,68.25,0.5833
+CSS-039,Latin America,94,94,0.0,1.0,0.152,Smooth,42.17,0.0
+CSS-039,Middle East & Africa,58,58,0.0,1.0,0.277,Smooth,20.0,0.0
+CSS-039,North America,94,94,0.0,1.0,0.141,Smooth,46.33,0.0
+CSS-040,Asia Pacific,94,94,0.0,1.0,0.093,Smooth,89.08,0.0
+CSS-040,Europe,93,89,0.043,1.045,0.105,Smooth,53.42,0.0833
+CSS-040,India,94,94,0.0,1.0,0.185,Smooth,28.92,0.0
+CSS-040,Latin America,94,94,0.0,1.0,0.236,Smooth,38.0,0.0
+CSS-040,Middle East & Africa,58,58,0.0,1.0,0.192,Smooth,32.58,0.0
+CSS-040,North America,94,94,0.0,1.0,0.083,Smooth,36.83,0.0
+CSS-041,Europe,94,91,0.0319,1.033,0.193,Smooth,58.92,0.0833
+CSS-041,India,94,92,0.0213,1.022,0.211,Smooth,46.67,0.0
+CSS-041,Middle East & Africa,58,50,0.1379,1.16,0.413,Smooth,14.5,0.0
+CSS-041,North America,94,90,0.0426,1.044,0.213,Smooth,78.33,0.0833
+CSS-042,Asia Pacific,59,49,0.1695,1.204,0.221,Smooth,146.08,0.25
+CSS-042,Europe,59,58,0.0169,1.017,0.349,Smooth,58.33,0.0833
+CSS-042,India,59,59,0.0,1.0,0.823,Erratic,43.83,0.0
+CSS-042,Latin America,59,55,0.0678,1.073,0.109,Smooth,61.92,0.0
+CSS-042,Middle East & Africa,58,54,0.069,1.074,0.416,Smooth,32.17,0.0
+CSS-042,North America,59,57,0.0339,1.035,0.136,Smooth,39.42,0.0
+CSS-043,Asia Pacific,94,94,0.0,1.0,0.557,Erratic,41.33,0.0
+CSS-043,Europe,94,94,0.0,1.0,0.375,Smooth,89.0,0.0
+CSS-043,India,94,91,0.0319,1.033,0.137,Smooth,83.08,0.0833
+CSS-043,Latin America,94,71,0.2447,1.324,0.194,Intermittent,46.17,0.1667
+CSS-043,North America,94,94,0.0,1.0,0.175,Smooth,101.0,0.0
+CSS-044,Asia Pacific,94,94,0.0,1.0,0.534,Erratic,42.25,0.0
+CSS-044,Europe,94,32,0.6596,2.938,0.257,Intermittent,40.17,0.6667
+CSS-044,India,94,94,0.0,1.0,0.296,Smooth,40.5,0.0
+CSS-044,Latin America,94,94,0.0,1.0,0.482,Smooth,18.67,0.0
+CSS-044,Middle East & Africa,58,58,0.0,1.0,0.273,Smooth,19.75,0.0
+CSS-044,North America,94,94,0.0,1.0,0.674,Erratic,12.0,0.0
+CSS-045,Asia Pacific,94,73,0.2234,1.288,0.49,Erratic,56.25,0.3333
+CSS-045,Europe,94,94,0.0,1.0,0.212,Smooth,30.17,0.0
+CSS-045,India,94,79,0.1596,1.19,0.132,Smooth,0.0,1.0
+CSS-045,Latin America,94,90,0.0426,1.044,0.151,Smooth,22.42,0.0833
+CSS-045,Middle East & Africa,58,58,0.0,1.0,0.235,Smooth,26.92,0.0
+CSS-045,North America,94,94,0.0,1.0,0.297,Smooth,42.0,0.0
+CSS-046,Asia Pacific,94,94,0.0,1.0,0.154,Smooth,30.08,0.0
+CSS-046,Europe,94,90,0.0426,1.044,0.123,Smooth,55.67,0.0
+CSS-046,India,94,94,0.0,1.0,0.263,Smooth,63.75,0.0
+CSS-046,Middle East & Africa,58,57,0.0172,1.018,0.18,Smooth,44.58,0.0
+CSS-046,North America,94,94,0.0,1.0,0.354,Smooth,39.92,0.0
+CSS-047,Asia Pacific,94,89,0.0532,1.056,0.193,Smooth,35.17,0.0833
+CSS-047,Europe,94,94,0.0,1.0,0.125,Smooth,47.83,0.0
+CSS-047,India,94,94,0.0,1.0,0.189,Smooth,78.42,0.0
+CSS-047,Latin America,94,94,0.0,1.0,0.315,Smooth,132.08,0.0
+CSS-047,Middle East & Africa,58,58,0.0,1.0,0.169,Smooth,32.42,0.0
+CSS-047,North America,94,94,0.0,1.0,0.139,Smooth,32.67,0.0
+CSS-048,Asia Pacific,94,94,0.0,1.0,0.13,Smooth,79.92,0.0
+CSS-048,Europe,94,94,0.0,1.0,0.163,Smooth,25.42,0.0
+CSS-048,India,94,94,0.0,1.0,0.247,Smooth,26.83,0.0
+CSS-048,Latin America,94,94,0.0,1.0,0.198,Smooth,32.83,0.0
+CSS-048,Middle East & Africa,58,58,0.0,1.0,0.175,Smooth,25.25,0.0
+CSS-048,North America,94,68,0.2766,1.382,0.148,Intermittent,17.58,0.4167
+CSS-049,Asia Pacific,94,90,0.0426,1.044,0.476,Smooth,20.5,0.0833
+CSS-049,Latin America,94,94,0.0,1.0,0.161,Smooth,35.75,0.0
+CSS-049,Middle East & Africa,58,20,0.6552,2.9,0.439,Intermittent,17.0,0.6667
+CSS-049,North America,94,94,0.0,1.0,0.237,Smooth,52.17,0.0
+CSS-050,Asia Pacific,94,92,0.0213,1.022,0.161,Smooth,48.42,0.0
+CSS-050,Europe,94,94,0.0,1.0,0.149,Smooth,42.17,0.0
+CSS-050,India,94,85,0.0957,1.106,0.283,Smooth,41.5,0.1667
+CSS-050,Latin America,94,89,0.0532,1.056,0.194,Smooth,72.75,0.0833
+CSS-050,Middle East & Africa,58,58,0.0,1.0,0.162,Smooth,35.75,0.0
+CSS-050,North America,94,94,0.0,1.0,0.074,Smooth,43.58,0.0
+CSS-051,Asia Pacific,94,75,0.2021,1.253,0.122,Smooth,62.58,0.1667
+CSS-051,Europe,94,92,0.0213,1.022,0.09,Smooth,93.58,0.0
+CSS-051,India,94,93,0.0106,1.011,0.131,Smooth,29.17,0.0
+CSS-051,Latin America,94,92,0.0213,1.022,0.168,Smooth,47.5,0.0
+CSS-051,Middle East & Africa,58,58,0.0,1.0,0.175,Smooth,28.67,0.0
+CSS-052,Asia Pacific,94,91,0.0319,1.033,0.109,Smooth,71.92,0.0
+CSS-052,Europe,94,94,0.0,1.0,0.211,Smooth,51.33,0.0
+CSS-052,India,94,32,0.6596,2.938,0.118,Intermittent,52.58,0.6667
+CSS-052,Latin America,94,90,0.0426,1.044,0.182,Smooth,32.5,0.0833
+CSS-052,Middle East & Africa,58,57,0.0172,1.018,0.186,Smooth,29.5,0.0833
+CSS-052,North America,94,94,0.0,1.0,0.388,Smooth,52.25,0.0
+CSS-053,Asia Pacific,94,94,0.0,1.0,0.089,Smooth,47.0,0.0
+CSS-053,Europe,94,94,0.0,1.0,0.11,Smooth,79.33,0.0
+CSS-053,India,94,94,0.0,1.0,0.127,Smooth,57.67,0.0
+CSS-053,Middle East & Africa,58,55,0.0517,1.055,0.339,Smooth,30.42,0.0
+CSS-054,Europe,24,24,0.0,1.0,0.12,Smooth,46.83,0.0
+CSS-054,India,24,18,0.25,1.333,0.435,Intermittent,31.67,0.4167
+CSS-054,Middle East & Africa,24,24,0.0,1.0,0.294,Smooth,22.25,0.0
+CSS-054,North America,24,24,0.0,1.0,0.115,Smooth,58.17,0.0
+CSS-055,Asia Pacific,94,94,0.0,1.0,0.298,Smooth,41.08,0.0
+CSS-055,Europe,94,94,0.0,1.0,0.147,Smooth,38.75,0.0
+CSS-055,India,94,94,0.0,1.0,0.795,Erratic,23.08,0.0
+CSS-055,Middle East & Africa,58,58,0.0,1.0,0.296,Smooth,33.67,0.0
+CSS-055,North America,94,91,0.0319,1.033,0.238,Smooth,59.75,0.0
+CSS-056,Asia Pacific,94,92,0.0213,1.022,0.281,Smooth,135.92,0.0
+CSS-056,Europe,94,94,0.0,1.0,0.139,Smooth,36.5,0.0
+CSS-056,India,94,93,0.0106,1.011,0.406,Smooth,33.0,0.0
+CSS-056,Middle East & Africa,58,57,0.0172,1.018,0.222,Smooth,30.33,0.0
+CSS-056,North America,94,92,0.0213,1.022,0.197,Smooth,74.42,0.0
+CSS-057,Asia Pacific,21,9,0.5714,2.333,0.949,Lumpy,63.75,0.5
+CSS-057,Europe,21,21,0.0,1.0,0.128,Smooth,18.5,0.0
+CSS-057,India,21,21,0.0,1.0,0.208,Smooth,37.08,0.0
+CSS-057,Latin America,21,21,0.0,1.0,0.117,Smooth,40.5,0.0
+CSS-057,Middle East & Africa,21,21,0.0,1.0,0.197,Smooth,20.5,0.0
+CSS-057,North America,21,21,0.0,1.0,0.123,Smooth,46.83,0.0
+CSS-058,Asia Pacific,94,32,0.6596,2.938,0.132,Intermittent,42.58,0.6667
+CSS-058,Europe,94,33,0.6489,2.848,0.085,Intermittent,59.92,0.6667
+CSS-058,Middle East & Africa,58,58,0.0,1.0,0.24,Smooth,27.33,0.0
+CSS-058,North America,94,94,0.0,1.0,0.122,Smooth,54.17,0.0
+CSS-059,Asia Pacific,94,60,0.3617,1.567,0.376,Intermittent,38.83,0.0
+CSS-059,Europe,94,92,0.0213,1.022,0.287,Smooth,61.92,0.0
+CSS-059,India,94,92,0.0213,1.022,0.35,Smooth,48.33,0.0
+CSS-059,Latin America,94,94,0.0,1.0,0.16,Smooth,45.25,0.0
+CSS-059,North America,94,94,0.0,1.0,0.112,Smooth,58.08,0.0
+CSS-060,Europe,76,75,0.0132,1.013,0.102,Smooth,141.92,0.0
+CSS-060,India,76,75,0.0132,1.013,0.14,Smooth,68.5,0.0
+CSS-060,Latin America,76,61,0.1974,1.246,0.422,Smooth,79.83,0.0
+CSS-060,Middle East & Africa,58,58,0.0,1.0,0.275,Smooth,15.42,0.0
+CSS-061,Asia Pacific,94,94,0.0,1.0,0.112,Smooth,26.42,0.0
+CSS-061,Europe,94,89,0.0532,1.056,0.122,Smooth,18.92,0.0833
+CSS-061,Latin America,94,72,0.234,1.306,0.18,Smooth,41.0,0.5
+CSS-061,North America,94,94,0.0,1.0,0.099,Smooth,65.17,0.0
+CSS-062,Asia Pacific,94,81,0.1383,1.16,0.154,Smooth,0.0,1.0
+CSS-062,Europe,94,93,0.0106,1.011,0.111,Smooth,88.75,0.0
+CSS-062,India,94,94,0.0,1.0,0.157,Smooth,71.58,0.0
+CSS-062,Latin America,94,93,0.0106,1.011,0.392,Smooth,38.42,0.0
+CSS-062,Middle East & Africa,58,58,0.0,1.0,0.237,Smooth,18.08,0.0
+CSS-062,North America,94,94,0.0,1.0,0.45,Smooth,47.92,0.0
+CSS-063,Asia Pacific,94,94,0.0,1.0,0.274,Smooth,40.92,0.0
+CSS-063,Europe,94,91,0.0319,1.033,0.098,Smooth,62.42,0.0
+CSS-063,India,94,90,0.0426,1.044,0.202,Smooth,60.33,0.0833
+CSS-063,Latin America,94,94,0.0,1.0,0.208,Smooth,61.42,0.0
+CSS-063,Middle East & Africa,58,53,0.0862,1.094,0.393,Smooth,25.08,0.0
+CSS-063,North America,94,94,0.0,1.0,0.081,Smooth,57.5,0.0
+CSS-064,Asia Pacific,94,94,0.0,1.0,0.384,Smooth,81.0,0.0
+CSS-064,Europe,94,33,0.6489,2.848,0.114,Intermittent,16.25,0.6667
+CSS-064,India,94,91,0.0319,1.033,0.166,Smooth,29.08,0.0833
+CSS-064,Latin America,94,94,0.0,1.0,0.18,Smooth,32.0,0.0
+CSS-064,Middle East & Africa,58,58,0.0,1.0,0.166,Smooth,34.25,0.0
+CSS-065,Asia Pacific,94,94,0.0,1.0,0.119,Smooth,66.83,0.0
+CSS-065,Europe,94,89,0.0532,1.056,0.105,Smooth,44.58,0.0833
+CSS-065,India,94,94,0.0,1.0,0.228,Smooth,49.83,0.0
+CSS-065,Latin America,94,94,0.0,1.0,0.162,Smooth,68.5,0.0
+CSS-065,North America,94,68,0.2766,1.382,0.08,Intermittent,29.17,0.4167
+CSS-066,Asia Pacific,94,70,0.2553,1.343,0.684,Lumpy,49.58,0.4167
+CSS-066,Europe,94,93,0.0106,1.011,0.36,Smooth,85.08,0.0
+CSS-066,India,94,93,0.0106,1.011,0.145,Smooth,47.25,0.0
+CSS-066,Latin America,94,74,0.2128,1.27,0.143,Smooth,67.33,0.1667
+CSS-067,Asia Pacific,94,94,0.0,1.0,0.2,Smooth,28.83,0.0
+CSS-067,Europe,94,94,0.0,1.0,0.19,Smooth,73.17,0.0
+CSS-067,India,94,94,0.0,1.0,0.347,Smooth,48.42,0.0
+CSS-067,Middle East & Africa,58,48,0.1724,1.208,0.215,Smooth,66.17,0.1667
+CSS-067,North America,94,94,0.0,1.0,0.232,Smooth,40.33,0.0
+CSS-068,Asia Pacific,94,94,0.0,1.0,0.099,Smooth,37.58,0.0
+CSS-068,Europe,94,93,0.0106,1.011,0.187,Smooth,29.33,0.0
+CSS-068,India,94,94,0.0,1.0,0.118,Smooth,100.33,0.0
+CSS-068,Latin America,94,91,0.0319,1.033,0.375,Smooth,75.83,0.0
+CSS-068,North America,94,94,0.0,1.0,0.094,Smooth,74.5,0.0
+CSS-069,Asia Pacific,59,57,0.0339,1.035,0.224,Smooth,23.08,0.0
+CSS-069,Latin America,59,59,0.0,1.0,0.257,Smooth,80.58,0.0
+CSS-069,Middle East & Africa,58,58,0.0,1.0,0.24,Smooth,21.58,0.0
+CSS-069,North America,59,56,0.0508,1.054,0.298,Smooth,20.17,0.0833
+CSS-070,Asia Pacific,70,70,0.0,1.0,0.275,Smooth,48.67,0.0
+CSS-070,Europe,70,70,0.0,1.0,0.296,Smooth,73.75,0.0
+CSS-070,India,70,70,0.0,1.0,0.409,Smooth,55.17,0.0
+CSS-070,Latin America,70,50,0.2857,1.4,0.454,Intermittent,101.92,0.25
+CSS-070,Middle East & Africa,58,44,0.2414,1.318,0.385,Smooth,48.42,0.25
+CSS-070,North America,70,70,0.0,1.0,0.266,Smooth,79.25,0.0
+CSS-071,Asia Pacific,60,60,0.0,1.0,0.185,Smooth,45.0,0.0
+CSS-071,Europe,60,60,0.0,1.0,0.46,Smooth,68.0,0.0
+CSS-071,India,60,60,0.0,1.0,0.224,Smooth,55.5,0.0
+CSS-071,Latin America,60,49,0.1833,1.224,0.431,Smooth,64.75,0.0833
+CSS-071,Middle East & Africa,58,57,0.0172,1.018,0.272,Smooth,14.5,0.0
+CSS-071,North America,60,59,0.0167,1.017,0.254,Smooth,27.75,0.0
+CSS-072,Asia Pacific,71,71,0.0,1.0,0.46,Smooth,63.08,0.0
+CSS-072,Europe,71,71,0.0,1.0,0.3,Smooth,124.25,0.0
+CSS-072,India,71,71,0.0,1.0,0.548,Erratic,63.92,0.0
+CSS-072,Latin America,71,23,0.6761,3.087,0.396,Intermittent,34.75,0.6667
+CSS-072,Middle East & Africa,58,43,0.2586,1.349,0.319,Intermittent,28.0,0.25
+CSS-072,North America,71,23,0.6761,3.087,0.309,Intermittent,19.83,0.6667
+CSS-073,Asia Pacific,41,40,0.0244,1.025,0.374,Smooth,54.92,0.0
+CSS-073,Europe,41,41,0.0,1.0,0.136,Smooth,33.58,0.0
+CSS-073,India,41,14,0.6585,2.929,0.236,Intermittent,53.25,0.6667
+CSS-073,Middle East & Africa,41,40,0.0244,1.025,0.211,Smooth,21.08,0.0
+CSS-074,Asia Pacific,94,94,0.0,1.0,0.132,Smooth,33.17,0.0
+CSS-074,Europe,94,94,0.0,1.0,0.129,Smooth,92.0,0.0
+CSS-074,India,94,94,0.0,1.0,0.179,Smooth,65.58,0.0
+CSS-074,Latin America,94,89,0.0532,1.056,0.19,Smooth,36.75,0.0833
+CSS-074,Middle East & Africa,58,57,0.0172,1.018,0.219,Smooth,20.08,0.0
+CSS-074,North America,94,94,0.0,1.0,0.25,Smooth,28.75,0.0
+CSS-075,Asia Pacific,94,94,0.0,1.0,0.178,Smooth,92.83,0.0
+CSS-075,Europe,94,32,0.6596,2.938,0.15,Intermittent,76.17,0.6667
+CSS-075,Latin America,94,34,0.6383,2.765,0.17,Intermittent,48.25,0.6667
+CSS-075,Middle East & Africa,58,47,0.1897,1.234,0.343,Smooth,19.67,0.1667
+CSS-075,North America,94,92,0.0213,1.022,0.406,Smooth,56.42,0.0
+CSS-076,Asia Pacific,94,68,0.2766,1.382,0.182,Intermittent,85.08,0.3333
+CSS-076,Europe,94,91,0.0319,1.033,0.344,Smooth,66.08,0.0833
+CSS-076,India,94,69,0.266,1.362,0.458,Intermittent,57.08,0.1667
+CSS-076,Latin America,94,93,0.0106,1.011,0.231,Smooth,49.92,0.0
+CSS-076,Middle East & Africa,58,58,0.0,1.0,0.284,Smooth,20.17,0.0
+CSS-076,North America,94,89,0.0532,1.056,0.375,Smooth,34.25,0.0833
+CSS-077,Asia Pacific,27,27,0.0,1.0,0.17,Smooth,41.0,0.0
+CSS-077,Europe,27,9,0.6667,3.0,0.138,Intermittent,35.0,0.6667
+CSS-077,India,27,9,0.6667,3.0,0.175,Intermittent,51.5,0.6667
+CSS-077,Latin America,27,27,0.0,1.0,0.221,Smooth,21.0,0.0
+CSS-077,Middle East & Africa,27,27,0.0,1.0,0.16,Smooth,18.83,0.0
+CSS-077,North America,27,27,0.0,1.0,0.143,Smooth,24.92,0.0
+CSS-078,Asia Pacific,94,91,0.0319,1.033,0.178,Smooth,18.83,0.0833
+CSS-078,Europe,94,94,0.0,1.0,0.11,Smooth,37.92,0.0
+CSS-078,India,94,94,0.0,1.0,0.146,Smooth,54.0,0.0
+CSS-078,Latin America,94,92,0.0213,1.022,0.228,Smooth,30.58,0.0833
+CSS-078,Middle East & Africa,58,19,0.6724,3.053,0.188,Intermittent,14.58,0.6667
+CSS-078,North America,94,90,0.0426,1.044,0.091,Smooth,81.58,0.0833
+CSS-079,Asia Pacific,94,91,0.0319,1.033,0.157,Smooth,41.75,0.0
+CSS-079,Europe,94,94,0.0,1.0,0.146,Smooth,27.25,0.0
+CSS-079,India,94,94,0.0,1.0,0.138,Smooth,86.5,0.0
+CSS-079,Latin America,94,94,0.0,1.0,0.201,Smooth,56.67,0.0
+CSS-079,Middle East & Africa,58,58,0.0,1.0,0.318,Smooth,32.58,0.0
+CSS-079,North America,94,94,0.0,1.0,0.25,Smooth,29.5,0.0
+CSS-080,Asia Pacific,94,90,0.0426,1.044,0.075,Smooth,51.5,0.0
+CSS-080,Europe,94,94,0.0,1.0,0.113,Smooth,43.25,0.0
+CSS-080,India,94,90,0.0426,1.044,0.15,Smooth,45.83,0.0833
+CSS-080,Latin America,94,94,0.0,1.0,0.15,Smooth,58.42,0.0
+CSS-080,North America,94,94,0.0,1.0,0.077,Smooth,93.67,0.0
+CSS-081,Asia Pacific,94,94,0.0,1.0,0.095,Smooth,49.58,0.0
+CSS-081,Europe,94,89,0.0532,1.056,0.252,Smooth,45.0,0.0833
+CSS-081,India,94,94,0.0,1.0,0.138,Smooth,54.0,0.0
+CSS-081,Middle East & Africa,58,58,0.0,1.0,1.002,Erratic,38.67,0.0
+CSS-082,Europe,94,94,0.0,1.0,0.167,Smooth,61.83,0.0
+CSS-082,India,94,32,0.6596,2.938,0.107,Intermittent,71.83,0.6667
+CSS-082,Latin America,94,94,0.0,1.0,0.169,Smooth,83.75,0.0
+CSS-082,Middle East & Africa,58,58,0.0,1.0,0.234,Smooth,17.0,0.0
+CSS-083,Asia Pacific,94,89,0.0532,1.056,0.074,Smooth,25.67,0.0
+CSS-083,Europe,94,94,0.0,1.0,0.189,Smooth,31.58,0.0
+CSS-083,Latin America,94,92,0.0213,1.022,0.15,Smooth,50.92,0.0833
+CSS-083,Middle East & Africa,58,19,0.6724,3.053,0.158,Intermittent,17.58,0.6667
+CSS-084,Asia Pacific,94,89,0.0532,1.056,0.618,Erratic,102.25,0.0
+CSS-084,Europe,94,94,0.0,1.0,0.33,Smooth,48.42,0.0
+CSS-084,India,94,94,0.0,1.0,0.126,Smooth,39.33,0.0
+CSS-084,North America,94,92,0.0213,1.022,0.107,Smooth,35.5,0.0
+CSS-085,Asia Pacific,94,91,0.0319,1.033,0.415,Smooth,74.0,0.0
+CSS-085,Europe,94,83,0.117,1.133,0.111,Smooth,5.0,0.9167
+CSS-085,India,94,92,0.0213,1.022,0.36,Smooth,27.58,0.0
+CSS-085,Latin America,94,90,0.0426,1.044,0.421,Smooth,112.67,0.0833
+CSS-085,Middle East & Africa,58,58,0.0,1.0,0.207,Smooth,26.5,0.0
+CSS-085,North America,94,94,0.0,1.0,0.121,Smooth,24.5,0.0
+CSS-086,Asia Pacific,94,94,0.0,1.0,0.108,Smooth,52.92,0.0
+CSS-086,Europe,94,94,0.0,1.0,0.114,Smooth,51.67,0.0
+CSS-086,India,94,94,0.0,1.0,0.11,Smooth,49.83,0.0
+CSS-086,Latin America,94,89,0.0532,1.056,0.113,Smooth,52.83,0.0833
+CSS-086,Middle East & Africa,58,58,0.0,1.0,0.366,Smooth,40.83,0.0
+CSS-086,North America,94,94,0.0,1.0,0.09,Smooth,41.83,0.0
+CSS-087,Asia Pacific,94,94,0.0,1.0,0.116,Smooth,39.42,0.0
+CSS-087,India,94,94,0.0,1.0,0.183,Smooth,59.08,0.0
+CSS-087,Latin America,94,94,0.0,1.0,0.219,Smooth,99.42,0.0
+CSS-087,Middle East & Africa,58,58,0.0,1.0,0.312,Smooth,35.5,0.0
+ELA-001,Asia Pacific,94,90,0.0426,1.044,0.177,Smooth,13.67,0.0833
+ELA-001,Europe,94,90,0.0426,1.044,0.127,Smooth,16.67,0.0
+ELA-001,India,94,94,0.0,1.0,0.235,Smooth,26.42,0.0
+ELA-001,Latin America,94,93,0.0106,1.011,0.132,Smooth,24.25,0.0833
+ELA-001,Middle East & Africa,58,57,0.0172,1.018,0.178,Smooth,7.83,0.0
+ELA-001,North America,94,94,0.0,1.0,0.276,Smooth,17.5,0.0
+ELA-002,Asia Pacific,94,94,0.0,1.0,0.119,Smooth,57.25,0.0
+ELA-002,Europe,94,33,0.6489,2.848,0.13,Intermittent,14.83,0.6667
+ELA-002,India,94,94,0.0,1.0,0.174,Smooth,32.58,0.0
+ELA-002,Latin America,94,77,0.1809,1.221,0.353,Smooth,21.67,0.0
+ELA-002,Middle East & Africa,58,19,0.6724,3.053,0.272,Intermittent,11.58,0.6667
+ELA-002,North America,94,90,0.0426,1.044,0.135,Smooth,51.75,0.0
+ELA-003,Asia Pacific,94,86,0.0851,1.093,0.32,Smooth,123.17,0.0833
+ELA-003,Europe,94,40,0.5745,2.35,0.263,Intermittent,137.0,0.6667
+ELA-003,India,94,92,0.0213,1.022,0.177,Smooth,104.0,0.0833
+ELA-003,Latin America,94,92,0.0213,1.022,0.155,Smooth,72.92,0.0
+ELA-003,Middle East & Africa,58,53,0.0862,1.094,0.455,Smooth,88.75,0.0
+ELA-003,North America,94,94,0.0,1.0,0.077,Smooth,165.17,0.0
+ELA-004,Asia Pacific,94,88,0.0638,1.068,0.17,Smooth,32.58,0.0
+ELA-004,Europe,94,92,0.0213,1.022,0.156,Smooth,72.58,0.0
+ELA-004,India,94,92,0.0213,1.022,0.18,Smooth,29.42,0.0
+ELA-004,Latin America,94,94,0.0,1.0,0.16,Smooth,33.58,0.0
+ELA-004,Middle East & Africa,58,58,0.0,1.0,0.214,Smooth,45.42,0.0
+ELA-004,North America,94,89,0.0532,1.056,0.207,Smooth,78.25,0.0
+ELA-005,Asia Pacific,64,21,0.6719,3.048,0.225,Intermittent,44.0,0.6667
+ELA-005,Europe,64,62,0.0312,1.032,0.241,Smooth,28.83,0.0833
+ELA-005,India,64,43,0.3281,1.488,0.331,Intermittent,36.5,0.1667
+ELA-005,Latin America,64,59,0.0781,1.085,0.182,Smooth,17.5,0.0833
+ELA-005,Middle East & Africa,58,57,0.0172,1.018,0.282,Smooth,17.92,0.0
+ELA-005,North America,64,55,0.1406,1.164,0.331,Smooth,46.0,0.1667
+ELA-006,Asia Pacific,94,94,0.0,1.0,0.109,Smooth,30.33,0.0
+ELA-006,Europe,94,94,0.0,1.0,0.19,Smooth,49.42,0.0
+ELA-006,India,94,33,0.6489,2.848,0.16,Intermittent,19.08,0.6667
+ELA-006,Latin America,94,94,0.0,1.0,0.466,Smooth,37.92,0.0
+ELA-006,Middle East & Africa,58,58,0.0,1.0,0.219,Smooth,20.33,0.0
+ELA-006,North America,94,94,0.0,1.0,0.123,Smooth,52.25,0.0
+ELA-007,Asia Pacific,85,80,0.0588,1.062,0.382,Smooth,15.75,0.0833
+ELA-007,Europe,85,80,0.0588,1.062,0.413,Smooth,21.17,0.0833
+ELA-007,India,85,82,0.0353,1.037,1.045,Erratic,21.92,0.0
+ELA-007,Latin America,85,84,0.0118,1.012,0.401,Smooth,19.17,0.0
+ELA-007,Middle East & Africa,58,57,0.0172,1.018,0.34,Smooth,14.58,0.0
+ELA-007,North America,85,80,0.0588,1.062,0.334,Smooth,23.58,0.0833
+ELA-008,Asia Pacific,94,67,0.2872,1.403,0.114,Intermittent,208.17,0.1667
+ELA-008,Europe,94,90,0.0426,1.044,0.317,Smooth,140.83,0.0
+ELA-008,India,94,94,0.0,1.0,0.157,Smooth,179.67,0.0
+ELA-008,Latin America,94,92,0.0213,1.022,0.128,Smooth,85.92,0.0833
+ELA-008,Middle East & Africa,58,54,0.069,1.074,0.179,Smooth,70.25,0.0833
+ELA-008,North America,94,90,0.0426,1.044,0.442,Smooth,139.58,0.0
+ELA-009,Asia Pacific,94,35,0.6277,2.686,0.135,Intermittent,16.08,0.6667
+ELA-009,Europe,94,90,0.0426,1.044,0.166,Smooth,26.67,0.0
+ELA-009,India,94,62,0.3404,1.516,0.214,Intermittent,33.25,0.1667
+ELA-009,Latin America,94,91,0.0319,1.033,0.178,Smooth,13.83,0.0833
+ELA-009,Middle East & Africa,58,58,0.0,1.0,0.696,Erratic,10.08,0.0
+ELA-009,North America,94,89,0.0532,1.056,0.514,Erratic,25.25,0.0
+ELA-010,Asia Pacific,94,91,0.0319,1.033,0.115,Smooth,67.25,0.0833
+ELA-010,Europe,94,91,0.0319,1.033,0.143,Smooth,66.83,0.0
+ELA-010,India,94,93,0.0106,1.011,0.218,Smooth,58.67,0.0
+ELA-010,Latin America,94,94,0.0,1.0,0.219,Smooth,35.17,0.0
+ELA-010,Middle East & Africa,58,58,0.0,1.0,0.243,Smooth,21.0,0.0
+ELA-010,North America,94,90,0.0426,1.044,0.316,Smooth,52.17,0.0
+ELA-011,Asia Pacific,94,88,0.0638,1.068,0.267,Smooth,33.25,0.0
+ELA-011,Europe,94,61,0.3511,1.541,0.12,Intermittent,51.42,0.1667
+ELA-011,India,94,92,0.0213,1.022,0.156,Smooth,34.83,0.0833
+ELA-011,Latin America,94,89,0.0532,1.056,0.247,Smooth,11.25,0.0
+ELA-011,Middle East & Africa,58,58,0.0,1.0,0.207,Smooth,10.17,0.0
+ELA-011,North America,94,32,0.6596,2.938,0.149,Intermittent,32.92,0.6667
+ELA-012,Asia Pacific,94,86,0.0851,1.093,0.189,Smooth,6.0,0.0833
+ELA-012,Europe,94,94,0.0,1.0,0.267,Smooth,7.42,0.0
+ELA-012,India,94,84,0.1064,1.119,0.287,Smooth,6.17,0.0833
+ELA-012,Latin America,94,48,0.4894,1.958,0.169,Intermittent,4.17,0.5
+ELA-012,Middle East & Africa,58,55,0.0517,1.055,2.978,Erratic,4.5,0.0
+ELA-012,North America,94,89,0.0532,1.056,0.151,Smooth,13.83,0.0833
+ELA-013,Asia Pacific,74,72,0.027,1.028,0.318,Smooth,97.75,0.0
+ELA-013,Europe,74,74,0.0,1.0,0.305,Smooth,88.42,0.0
+ELA-013,India,74,72,0.027,1.028,0.408,Smooth,42.5,0.0
+ELA-013,Latin America,74,71,0.0405,1.042,0.38,Smooth,31.67,0.0
+ELA-013,Middle East & Africa,58,58,0.0,1.0,0.34,Smooth,57.42,0.0
+ELA-013,North America,74,74,0.0,1.0,0.241,Smooth,93.83,0.0
+ELA-014,Asia Pacific,54,54,0.0,1.0,0.285,Smooth,10.0,0.0
+ELA-014,India,54,51,0.0556,1.059,0.372,Smooth,12.75,0.0833
+ELA-014,Latin America,54,24,0.5556,2.25,0.195,Intermittent,27.08,0.5833
+ELA-014,Middle East & Africa,18,18,0.0,1.0,0.369,Smooth,7.75,0.0
+ELA-015,Asia Pacific,44,43,0.0227,1.023,0.175,Smooth,36.0,0.0
+ELA-015,India,44,44,0.0,1.0,0.138,Smooth,34.42,0.0
+ELA-015,Latin America,44,44,0.0,1.0,0.228,Smooth,29.67,0.0
+ELA-015,Middle East & Africa,44,36,0.1818,1.222,0.355,Smooth,16.5,0.25
+ELA-015,North America,44,44,0.0,1.0,0.182,Smooth,39.83,0.0
+ELA-016,Asia Pacific,33,32,0.0303,1.031,0.167,Smooth,60.25,0.0
+ELA-016,Europe,33,27,0.1818,1.222,0.188,Smooth,33.83,0.25
+ELA-016,India,33,33,0.0,1.0,0.154,Smooth,37.33,0.0
+ELA-016,North America,33,33,0.0,1.0,0.169,Smooth,41.58,0.0
+ELA-017,Asia Pacific,7,7,0.0,1.0,0.56,Erratic,19.71,0.0
+ELA-017,Europe,7,5,0.2857,1.4,0.343,Intermittent,32.29,0.2857
+ELA-017,India,7,6,0.1429,1.167,0.338,Smooth,8.71,0.1429
+ELA-017,Latin America,7,6,0.1429,1.167,0.358,Smooth,15.71,0.1429
+ELA-017,Middle East & Africa,7,4,0.4286,1.75,0.721,Lumpy,7.0,0.4286
+ELA-017,North America,7,7,0.0,1.0,0.118,Smooth,19.71,0.0
+ELA-018,Asia Pacific,94,94,0.0,1.0,0.084,Smooth,34.83,0.0
+ELA-018,Europe,94,94,0.0,1.0,0.315,Smooth,32.17,0.0
+ELA-018,India,94,94,0.0,1.0,0.152,Smooth,20.17,0.0
+ELA-018,North America,94,94,0.0,1.0,0.329,Smooth,47.92,0.0
+ELA-019,Europe,94,73,0.2234,1.288,0.134,Smooth,101.0,0.1667
+ELA-019,India,94,94,0.0,1.0,0.143,Smooth,28.83,0.0
+ELA-019,Latin America,94,68,0.2766,1.382,0.189,Intermittent,73.33,0.25
+ELA-019,Middle East & Africa,58,56,0.0345,1.036,0.219,Smooth,15.0,0.0833
+ELA-020,Asia Pacific,94,94,0.0,1.0,0.193,Smooth,17.33,0.0
+ELA-020,Europe,94,36,0.617,2.611,0.108,Intermittent,23.92,0.6667
+ELA-020,Latin America,94,94,0.0,1.0,0.125,Smooth,36.5,0.0
+ELA-020,Middle East & Africa,58,58,0.0,1.0,0.198,Smooth,11.42,0.0
+ELA-020,North America,94,94,0.0,1.0,0.153,Smooth,38.67,0.0
+ELA-021,Asia Pacific,94,94,0.0,1.0,0.275,Smooth,24.67,0.0
+ELA-021,Latin America,94,69,0.266,1.362,0.169,Intermittent,54.25,0.0833
+ELA-021,Middle East & Africa,58,49,0.1552,1.184,0.316,Smooth,48.92,0.0833
+ELA-021,North America,94,88,0.0638,1.068,0.131,Smooth,18.42,0.0
+ELA-022,Asia Pacific,94,94,0.0,1.0,0.328,Smooth,17.58,0.0
+ELA-022,India,94,94,0.0,1.0,0.192,Smooth,37.5,0.0
+ELA-022,Latin America,94,94,0.0,1.0,0.278,Smooth,17.25,0.0
+ELA-022,North America,94,36,0.617,2.611,0.245,Intermittent,32.58,0.6667
+ELA-023,Asia Pacific,94,94,0.0,1.0,0.345,Smooth,17.08,0.0
+ELA-023,Europe,94,94,0.0,1.0,0.555,Erratic,39.83,0.0
+ELA-023,India,94,66,0.2979,1.424,0.158,Intermittent,59.67,0.3333
+ELA-023,Latin America,94,89,0.0532,1.056,0.236,Smooth,15.75,0.0833
+ELA-023,Middle East & Africa,58,58,0.0,1.0,0.262,Smooth,14.17,0.0
+ELA-023,North America,94,91,0.0319,1.033,0.231,Smooth,43.42,0.0
+ELA-024,Asia Pacific,94,68,0.2766,1.382,0.193,Intermittent,22.58,0.1667
+ELA-024,Europe,94,94,0.0,1.0,0.156,Smooth,31.5,0.0
+ELA-024,India,94,70,0.2553,1.343,0.208,Intermittent,43.83,0.1667
+ELA-024,Latin America,94,94,0.0,1.0,0.158,Smooth,45.67,0.0
+ELA-024,Middle East & Africa,58,58,0.0,1.0,0.201,Smooth,12.5,0.0
+ELA-024,North America,94,94,0.0,1.0,0.127,Smooth,24.67,0.0
+ELA-025,Asia Pacific,38,38,0.0,1.0,0.242,Smooth,22.67,0.0
+ELA-025,Europe,38,14,0.6316,2.714,0.292,Intermittent,32.67,0.6667
+ELA-025,India,38,38,0.0,1.0,0.216,Smooth,38.83,0.0
+ELA-025,Latin America,38,29,0.2368,1.31,0.174,Smooth,33.75,0.25
+ELA-025,Middle East & Africa,38,36,0.0526,1.056,0.208,Smooth,14.83,0.0833
+ELA-025,North America,38,38,0.0,1.0,0.283,Smooth,10.83,0.0
+ELA-026,Asia Pacific,69,69,0.0,1.0,0.298,Smooth,33.58,0.0
+ELA-026,Europe,69,69,0.0,1.0,0.301,Smooth,55.58,0.0
+ELA-026,India,69,69,0.0,1.0,0.376,Smooth,22.25,0.0
+ELA-026,Latin America,69,68,0.0145,1.015,0.287,Smooth,27.5,0.0
+ELA-026,Middle East & Africa,58,57,0.0172,1.018,0.284,Smooth,9.92,0.0
+ELA-026,North America,69,69,0.0,1.0,0.317,Smooth,42.67,0.0
+ELA-027,Asia Pacific,73,73,0.0,1.0,0.194,Smooth,44.58,0.0
+ELA-027,Europe,73,70,0.0411,1.043,0.273,Smooth,27.33,0.0833
+ELA-027,India,73,31,0.5753,2.355,0.368,Intermittent,99.42,0.6667
+ELA-027,Middle East & Africa,58,56,0.0345,1.036,0.436,Smooth,16.83,0.0833
+ELA-027,North America,73,28,0.6164,2.607,0.377,Intermittent,31.58,0.6667
+ELA-028,Asia Pacific,37,37,0.0,1.0,0.233,Smooth,29.83,0.0
+ELA-028,Europe,37,37,0.0,1.0,0.153,Smooth,32.08,0.0
+ELA-028,India,37,36,0.027,1.028,0.17,Smooth,30.67,0.0
+ELA-028,Latin America,37,37,0.0,1.0,0.143,Smooth,66.58,0.0
+ELA-028,Middle East & Africa,37,29,0.2162,1.276,0.286,Smooth,17.92,0.25
+ELA-028,North America,37,37,0.0,1.0,0.16,Smooth,27.5,0.0
+ELA-029,Asia Pacific,50,43,0.14,1.163,0.249,Smooth,25.58,0.1667
+ELA-029,Europe,50,49,0.02,1.02,0.21,Smooth,21.67,0.0
+ELA-029,India,50,50,0.0,1.0,0.244,Smooth,38.58,0.0
+ELA-029,Latin America,50,36,0.28,1.389,0.202,Intermittent,37.33,0.1667
+ELA-029,Middle East & Africa,50,46,0.08,1.087,0.295,Smooth,18.67,0.0833
+ELA-029,North America,50,50,0.0,1.0,0.617,Erratic,38.08,0.0
+ELA-030,Asia Pacific,47,47,0.0,1.0,0.962,Erratic,45.17,0.0
+ELA-030,Europe,47,18,0.617,2.611,0.472,Intermittent,29.25,0.6667
+ELA-030,India,47,47,0.0,1.0,0.256,Smooth,48.42,0.0
+ELA-030,Latin America,47,44,0.0638,1.068,0.38,Smooth,32.0,0.0833
+ELA-030,North America,47,47,0.0,1.0,0.169,Smooth,31.75,0.0
+ELA-031,Asia Pacific,94,88,0.0638,1.068,0.096,Smooth,47.67,0.0
+ELA-031,Europe,94,89,0.0532,1.056,0.295,Smooth,52.5,0.0833
+ELA-031,Latin America,94,86,0.0851,1.093,0.463,Smooth,28.5,0.0833
+ELA-031,Middle East & Africa,58,58,0.0,1.0,0.225,Smooth,18.25,0.0
+ELA-031,North America,94,89,0.0532,1.056,0.248,Smooth,35.5,0.0833
+ELA-032,Asia Pacific,94,86,0.0851,1.093,0.236,Smooth,52.33,0.0
+ELA-032,Europe,94,94,0.0,1.0,0.121,Smooth,42.5,0.0
+ELA-032,India,94,93,0.0106,1.011,0.158,Smooth,63.5,0.0
+ELA-032,Latin America,94,67,0.2872,1.403,0.194,Intermittent,34.83,0.1667
+ELA-033,Asia Pacific,94,34,0.6383,2.765,0.181,Intermittent,109.33,0.6667
+ELA-033,Europe,94,94,0.0,1.0,0.198,Smooth,45.83,0.0
+ELA-033,Middle East & Africa,58,52,0.1034,1.115,0.362,Smooth,20.75,0.0833
+ELA-033,North America,94,90,0.0426,1.044,0.139,Smooth,63.0,0.0
+ELA-034,Asia Pacific,94,94,0.0,1.0,0.131,Smooth,35.25,0.0
+ELA-034,Europe,94,94,0.0,1.0,0.146,Smooth,18.58,0.0
+ELA-034,India,94,94,0.0,1.0,0.174,Smooth,22.17,0.0
+ELA-034,Latin America,94,34,0.6383,2.765,0.228,Intermittent,28.0,0.6667
+ELA-034,Middle East & Africa,58,58,0.0,1.0,1.168,Erratic,10.42,0.0
+ELA-034,North America,94,94,0.0,1.0,0.11,Smooth,35.75,0.0
+ELA-035,Asia Pacific,94,94,0.0,1.0,0.153,Smooth,17.67,0.0
+ELA-035,Europe,94,60,0.3617,1.567,0.342,Intermittent,45.58,0.0
+ELA-035,India,94,67,0.2872,1.403,0.146,Intermittent,79.25,0.0833
+ELA-035,Latin America,94,94,0.0,1.0,0.155,Smooth,37.67,0.0
+ELA-035,Middle East & Africa,58,39,0.3276,1.487,0.395,Intermittent,6.0,0.3333
+ELA-035,North America,94,94,0.0,1.0,0.228,Smooth,36.75,0.0
+ELA-036,Asia Pacific,94,94,0.0,1.0,0.162,Smooth,39.67,0.0
+ELA-036,Europe,94,94,0.0,1.0,0.186,Smooth,36.0,0.0
+ELA-036,Latin America,94,94,0.0,1.0,0.185,Smooth,29.33,0.0
+ELA-036,Middle East & Africa,58,19,0.6724,3.053,0.143,Intermittent,19.83,0.6667
+ELA-036,North America,94,94,0.0,1.0,0.24,Smooth,20.75,0.0
+ELA-037,Asia Pacific,94,84,0.1064,1.119,0.259,Smooth,66.42,0.0
+ELA-037,Europe,94,90,0.0426,1.044,0.166,Smooth,29.33,0.0
+ELA-037,India,94,93,0.0106,1.011,0.182,Smooth,19.33,0.0
+ELA-037,Latin America,94,94,0.0,1.0,0.134,Smooth,36.5,0.0
+ELA-037,Middle East & Africa,58,58,0.0,1.0,0.292,Smooth,8.92,0.0
+ELA-037,North America,94,94,0.0,1.0,0.103,Smooth,32.42,0.0
+ELA-038,India,94,93,0.0106,1.011,0.113,Smooth,48.75,0.0
+ELA-038,Latin America,94,69,0.266,1.362,0.147,Intermittent,38.75,0.1667
+ELA-038,Middle East & Africa,58,56,0.0345,1.036,0.182,Smooth,9.67,0.0
+ELA-038,North America,94,94,0.0,1.0,0.119,Smooth,19.33,0.0
+ELA-039,Europe,94,94,0.0,1.0,0.193,Smooth,29.25,0.0
+ELA-039,Latin America,94,94,0.0,1.0,0.291,Smooth,52.5,0.0
+ELA-039,Middle East & Africa,58,54,0.069,1.074,0.347,Smooth,70.83,0.0
+ELA-039,North America,94,94,0.0,1.0,0.14,Smooth,30.08,0.0
+ELA-040,Asia Pacific,94,86,0.0851,1.093,0.401,Smooth,42.5,0.0833
+ELA-040,Europe,94,87,0.0745,1.08,0.103,Smooth,46.42,0.0833
+ELA-040,India,94,93,0.0106,1.011,0.405,Smooth,38.5,0.0
+ELA-040,Latin America,94,90,0.0426,1.044,0.131,Smooth,61.08,0.0833
+ELA-040,Middle East & Africa,58,58,0.0,1.0,0.171,Smooth,19.25,0.0
+ELA-040,North America,94,79,0.1596,1.19,0.236,Smooth,0.0,1.0
+ELA-041,Asia Pacific,94,84,0.1064,1.119,0.469,Smooth,30.58,0.1667
+ELA-041,Europe,94,94,0.0,1.0,0.11,Smooth,51.75,0.0
+ELA-041,India,94,94,0.0,1.0,0.167,Smooth,26.83,0.0
+ELA-041,Latin America,93,87,0.0645,1.069,0.191,Smooth,18.92,0.0
+ELA-041,North America,94,94,0.0,1.0,0.109,Smooth,23.0,0.0
+ELA-042,Asia Pacific,94,94,0.0,1.0,0.108,Smooth,35.83,0.0
+ELA-042,Europe,94,94,0.0,1.0,0.328,Smooth,50.92,0.0
+ELA-042,Latin America,94,94,0.0,1.0,0.128,Smooth,67.83,0.0
+ELA-042,Middle East & Africa,58,55,0.0517,1.055,0.306,Smooth,10.0,0.0833
+ELA-042,North America,94,36,0.617,2.611,0.119,Intermittent,20.0,0.6667
+ELA-043,Asia Pacific,48,47,0.0208,1.021,0.307,Smooth,44.5,0.0833
+ELA-043,Europe,48,45,0.0625,1.067,0.148,Smooth,21.25,0.0833
+ELA-043,India,48,48,0.0,1.0,0.139,Smooth,44.67,0.0
+ELA-043,Latin America,48,47,0.0208,1.021,0.14,Smooth,37.25,0.0
+ELA-044,Asia Pacific,94,90,0.0426,1.044,0.2,Smooth,18.92,0.0
+ELA-044,Europe,94,94,0.0,1.0,0.23,Smooth,30.5,0.0
+ELA-044,India,94,90,0.0426,1.044,0.263,Smooth,43.33,0.0
+ELA-044,Latin America,94,32,0.6596,2.938,0.266,Intermittent,10.67,0.6667
+ELA-044,Middle East & Africa,58,57,0.0172,1.018,0.242,Smooth,21.0,0.0
+ELA-044,North America,94,86,0.0851,1.093,0.255,Smooth,29.67,0.0833
+ELA-045,Asia Pacific,94,94,0.0,1.0,0.182,Smooth,18.42,0.0
+ELA-045,Europe,94,37,0.6064,2.541,0.365,Intermittent,11.25,0.6667
+ELA-045,India,94,94,0.0,1.0,0.246,Smooth,45.75,0.0
+ELA-045,Latin America,94,94,0.0,1.0,0.207,Smooth,17.58,0.0
+ELA-045,Middle East & Africa,58,52,0.1034,1.115,0.297,Smooth,12.17,0.25
+ELA-045,North America,94,94,0.0,1.0,0.28,Smooth,25.33,0.0
+ELA-046,Europe,94,94,0.0,1.0,0.269,Smooth,25.58,0.0
+ELA-046,India,94,85,0.0957,1.106,0.605,Erratic,26.0,0.0833
+ELA-046,Latin America,94,91,0.0319,1.033,0.307,Smooth,12.5,0.0833
+ELA-046,Middle East & Africa,58,38,0.3448,1.526,0.17,Intermittent,25.75,0.1667
+ELA-046,North America,94,64,0.3191,1.469,0.155,Intermittent,60.33,0.25
+ELA-047,Asia Pacific,94,87,0.0745,1.08,0.264,Smooth,40.75,0.0
+ELA-047,Europe,94,94,0.0,1.0,0.163,Smooth,25.0,0.0
+ELA-047,India,94,89,0.0532,1.056,0.262,Smooth,50.08,0.0833
+ELA-047,Middle East & Africa,58,58,0.0,1.0,0.231,Smooth,15.33,0.0
+ELA-048,Europe,78,78,0.0,1.0,0.209,Smooth,29.83,0.0
+ELA-048,India,78,77,0.0128,1.013,0.146,Smooth,19.75,0.0
+ELA-048,Latin America,78,77,0.0128,1.013,0.491,Erratic,12.08,0.0
+ELA-048,North America,78,78,0.0,1.0,0.384,Smooth,20.83,0.0
+ELA-049,Asia Pacific,94,87,0.0745,1.08,0.139,Smooth,31.42,0.0
+ELA-049,Europe,94,88,0.0638,1.068,0.51,Erratic,31.75,0.0833
+ELA-049,Middle East & Africa,58,56,0.0345,1.036,0.17,Smooth,12.58,0.0833
+ELA-049,North America,94,60,0.3617,1.567,0.115,Intermittent,18.25,0.5
+ELA-050,Asia Pacific,35,33,0.0571,1.061,0.078,Smooth,52.67,0.0833
+ELA-050,Europe,35,33,0.0571,1.061,0.157,Smooth,26.83,0.0833
+ELA-050,India,35,35,0.0,1.0,0.218,Smooth,32.92,0.0
+ELA-050,Latin America,35,29,0.1714,1.207,0.385,Smooth,66.67,0.3333
+ELA-050,Middle East & Africa,35,35,0.0,1.0,0.201,Smooth,20.0,0.0
+ELA-051,Asia Pacific,94,94,0.0,1.0,0.101,Smooth,27.33,0.0
+ELA-051,Europe,94,94,0.0,1.0,0.106,Smooth,38.25,0.0
+ELA-051,India,94,94,0.0,1.0,0.147,Smooth,31.42,0.0
+ELA-051,Latin America,94,89,0.0532,1.056,0.114,Smooth,47.58,0.0833
+ELA-051,Middle East & Africa,58,51,0.1207,1.137,0.373,Smooth,13.75,0.1667
+ELA-051,North America,94,94,0.0,1.0,0.098,Smooth,34.83,0.0
+ELA-052,Asia Pacific,94,94,0.0,1.0,0.068,Smooth,48.5,0.0
+ELA-052,India,94,36,0.617,2.611,0.112,Intermittent,17.0,0.6667
+ELA-052,Latin America,94,90,0.0426,1.044,0.133,Smooth,38.25,0.0
+ELA-052,Middle East & Africa,58,55,0.0517,1.055,0.266,Smooth,14.67,0.0
+ELA-052,North America,94,64,0.3191,1.469,0.064,Intermittent,85.58,0.25
+ELA-053,Asia Pacific,71,62,0.1268,1.145,0.382,Smooth,32.75,0.0833
+ELA-053,Europe,71,71,0.0,1.0,0.139,Smooth,33.67,0.0
+ELA-053,India,71,50,0.2958,1.42,0.586,Lumpy,45.33,0.0
+ELA-053,Middle East & Africa,58,58,0.0,1.0,0.207,Smooth,19.58,0.0
+ELA-054,Asia Pacific,94,67,0.2872,1.403,0.139,Intermittent,42.0,0.3333
+ELA-054,India,94,88,0.0638,1.068,0.136,Smooth,28.58,0.0833
+ELA-054,Latin America,94,94,0.0,1.0,0.128,Smooth,52.5,0.0
+ELA-054,Middle East & Africa,58,58,0.0,1.0,0.193,Smooth,7.83,0.0
+ELA-054,North America,94,94,0.0,1.0,0.091,Smooth,53.58,0.0
+ELA-055,Asia Pacific,94,94,0.0,1.0,0.135,Smooth,35.25,0.0
+ELA-055,Europe,94,42,0.5532,2.238,0.231,Intermittent,49.42,0.6667
+ELA-055,India,94,93,0.0106,1.011,0.273,Smooth,7.5,0.0
+ELA-055,Latin America,94,84,0.1064,1.119,0.162,Smooth,7.58,0.8333
+ELA-055,Middle East & Africa,58,58,0.0,1.0,0.255,Smooth,13.17,0.0
+ELA-056,Europe,94,94,0.0,1.0,0.163,Smooth,44.42,0.0
+ELA-056,India,94,91,0.0319,1.033,0.131,Smooth,52.67,0.0
+ELA-056,Latin America,94,90,0.0426,1.044,0.143,Smooth,38.67,0.0833
+ELA-056,Middle East & Africa,58,41,0.2931,1.415,0.203,Intermittent,23.83,0.25
+ELA-057,Asia Pacific,59,59,0.0,1.0,0.129,Smooth,53.67,0.0
+ELA-057,Europe,59,20,0.661,2.95,0.131,Intermittent,80.67,0.6667
+ELA-057,Middle East & Africa,58,58,0.0,1.0,0.675,Erratic,18.42,0.0
+ELA-057,North America,59,56,0.0508,1.054,0.138,Smooth,26.33,0.0833
+ELA-058,Asia Pacific,94,88,0.0638,1.068,0.084,Smooth,28.08,0.0833
+ELA-058,Europe,94,64,0.3191,1.469,0.402,Intermittent,39.75,0.0
+ELA-058,India,94,94,0.0,1.0,0.285,Smooth,24.0,0.0
+ELA-058,Latin America,94,34,0.6383,2.765,0.131,Intermittent,58.25,0.5
+ELA-058,Middle East & Africa,58,21,0.6379,2.762,0.118,Intermittent,13.67,0.6667
+ELA-059,Europe,94,89,0.0532,1.056,0.079,Smooth,39.58,0.0833
+ELA-059,Latin America,94,88,0.0638,1.068,0.127,Smooth,30.33,0.0833
+ELA-059,Middle East & Africa,58,55,0.0517,1.055,0.382,Smooth,25.33,0.0
+ELA-059,North America,94,94,0.0,1.0,0.138,Smooth,25.25,0.0
+ELA-060,Asia Pacific,94,90,0.0426,1.044,0.102,Smooth,41.75,0.0
+ELA-060,Europe,94,94,0.0,1.0,0.336,Smooth,39.17,0.0
+ELA-060,India,94,88,0.0638,1.068,0.15,Smooth,36.5,0.0833
+ELA-060,Latin America,94,94,0.0,1.0,0.148,Smooth,29.42,0.0
+ELA-060,North America,94,94,0.0,1.0,0.106,Smooth,44.25,0.0
+ELA-061,Asia Pacific,17,12,0.2941,1.417,0.652,Lumpy,12.83,0.25
+ELA-061,Europe,17,16,0.0588,1.062,0.196,Smooth,17.08,0.0833
+ELA-061,India,17,17,0.0,1.0,0.278,Smooth,32.17,0.0
+ELA-061,Latin America,17,12,0.2941,1.417,0.101,Intermittent,33.42,0.25
+ELA-061,Middle East & Africa,17,17,0.0,1.0,0.189,Smooth,14.17,0.0
+ELA-062,Asia Pacific,94,94,0.0,1.0,0.09,Smooth,57.67,0.0
+ELA-062,Europe,94,94,0.0,1.0,0.382,Smooth,37.25,0.0
+ELA-062,India,94,91,0.0319,1.033,0.164,Smooth,46.67,0.0
+ELA-062,Middle East & Africa,58,58,0.0,1.0,0.209,Smooth,28.33,0.0
+ELA-062,North America,94,32,0.6596,2.938,0.896,Lumpy,49.25,0.6667
+ELA-063,Europe,67,53,0.209,1.264,0.095,Smooth,41.33,0.25
+ELA-063,India,67,49,0.2687,1.367,0.247,Intermittent,12.33,0.25
+ELA-063,Latin America,67,67,0.0,1.0,0.11,Smooth,22.83,0.0
+ELA-063,Middle East & Africa,58,58,0.0,1.0,0.704,Erratic,20.67,0.0
+ELA-064,Asia Pacific,94,94,0.0,1.0,0.551,Erratic,18.5,0.0
+ELA-064,Europe,94,88,0.0638,1.068,0.112,Smooth,39.08,0.0
+ELA-064,India,94,88,0.0638,1.068,0.122,Smooth,40.75,0.0
+ELA-064,Latin America,94,94,0.0,1.0,0.148,Smooth,49.33,0.0
+ELA-064,Middle East & Africa,58,58,0.0,1.0,0.27,Smooth,9.75,0.0
+ELA-065,Asia Pacific,53,52,0.0189,1.019,0.224,Smooth,19.33,0.0
+ELA-065,India,53,17,0.6792,3.118,0.239,Intermittent,15.0,0.6667
+ELA-065,Middle East & Africa,53,53,0.0,1.0,0.22,Smooth,31.25,0.0
+ELA-065,North America,53,53,0.0,1.0,0.232,Smooth,18.75,0.0
+ELA-066,Asia Pacific,73,72,0.0137,1.014,0.25,Smooth,34.08,0.0
+ELA-066,Europe,73,71,0.0274,1.028,0.252,Smooth,32.42,0.0
+ELA-066,India,73,51,0.3014,1.431,0.181,Intermittent,30.75,0.25
+ELA-066,Latin America,73,27,0.6301,2.704,0.319,Intermittent,24.25,0.6667
+ELA-066,Middle East & Africa,58,58,0.0,1.0,0.263,Smooth,20.83,0.0
+ELA-066,North America,73,71,0.0274,1.028,0.274,Smooth,58.42,0.0
+ELA-067,Asia Pacific,68,67,0.0147,1.015,0.163,Smooth,46.25,0.0
+ELA-067,Europe,68,66,0.0294,1.03,0.311,Smooth,58.75,0.0
+ELA-067,India,68,65,0.0441,1.046,0.332,Smooth,15.83,0.0
+ELA-067,Latin America,68,68,0.0,1.0,0.353,Smooth,22.0,0.0
+ELA-067,Middle East & Africa,58,58,0.0,1.0,0.374,Smooth,7.33,0.0
+ELA-067,North America,68,68,0.0,1.0,0.203,Smooth,28.42,0.0
+ELA-068,Asia Pacific,71,59,0.169,1.203,0.535,Erratic,27.5,0.4167
+ELA-068,Europe,71,62,0.1268,1.145,0.537,Erratic,33.0,0.0
+ELA-068,Latin America,71,67,0.0563,1.06,0.337,Smooth,13.92,0.0
+ELA-068,Middle East & Africa,58,56,0.0345,1.036,0.319,Smooth,14.08,0.0
+ELA-069,Asia Pacific,81,80,0.0123,1.012,0.399,Smooth,67.67,0.0
+ELA-069,Europe,81,81,0.0,1.0,0.388,Smooth,63.58,0.0
+ELA-069,India,81,81,0.0,1.0,0.489,Smooth,57.67,0.0
+ELA-069,North America,81,77,0.0494,1.052,0.463,Smooth,34.08,0.0
+ELA-070,Asia Pacific,44,43,0.0227,1.023,0.262,Smooth,37.08,0.0
+ELA-070,Europe,44,33,0.25,1.333,0.201,Intermittent,27.75,0.25
+ELA-070,India,44,44,0.0,1.0,0.174,Smooth,29.83,0.0
+ELA-070,Latin America,44,44,0.0,1.0,0.245,Smooth,29.25,0.0
+ELA-070,Middle East & Africa,44,43,0.0227,1.023,0.282,Smooth,17.58,0.0833
+ELA-070,North America,44,15,0.6591,2.933,0.191,Intermittent,38.25,0.6667
+ELA-071,Europe,58,58,0.0,1.0,0.225,Smooth,42.5,0.0
+ELA-071,India,58,58,0.0,1.0,0.323,Smooth,38.33,0.0
+ELA-071,Latin America,58,57,0.0172,1.018,0.324,Smooth,21.67,0.0
+ELA-071,Middle East & Africa,58,57,0.0172,1.018,1.495,Erratic,38.42,0.0
+ELA-071,North America,58,58,0.0,1.0,0.312,Smooth,33.92,0.0
+ELA-072,Asia Pacific,71,71,0.0,1.0,0.365,Smooth,55.67,0.0
+ELA-072,Europe,71,54,0.2394,1.315,0.361,Smooth,86.75,0.25
+ELA-072,India,71,70,0.0141,1.014,0.371,Smooth,18.42,0.0
+ELA-072,Latin America,71,71,0.0,1.0,0.324,Smooth,40.33,0.0
+ELA-072,Middle East & Africa,57,54,0.0526,1.056,0.457,Smooth,11.0,0.0833
+ELA-073,Asia Pacific,39,13,0.6667,3.0,0.184,Intermittent,18.58,0.6667
+ELA-073,Europe,39,39,0.0,1.0,0.153,Smooth,27.67,0.0
+ELA-073,India,39,39,0.0,1.0,0.261,Smooth,50.08,0.0
+ELA-073,Latin America,39,39,0.0,1.0,0.152,Smooth,14.25,0.0
+ELA-073,Middle East & Africa,39,39,0.0,1.0,0.308,Smooth,13.58,0.0
+ELA-073,North America,39,39,0.0,1.0,0.156,Smooth,42.17,0.0
+ELA-074,Asia Pacific,35,31,0.1143,1.129,0.264,Smooth,16.92,0.1667
+ELA-074,Europe,35,27,0.2286,1.296,0.271,Smooth,22.17,0.25
+ELA-074,India,35,34,0.0286,1.029,0.215,Smooth,21.92,0.0
+ELA-074,Middle East & Africa,35,35,0.0,1.0,0.254,Smooth,18.58,0.0
+ELA-074,North America,35,35,0.0,1.0,0.169,Smooth,17.83,0.0
+ELA-075,Asia Pacific,80,52,0.35,1.538,0.164,Intermittent,87.17,0.1667
+ELA-075,Europe,80,34,0.575,2.353,0.213,Intermittent,48.42,0.6667
+ELA-075,India,80,79,0.0125,1.013,0.162,Smooth,20.25,0.0
+ELA-075,Latin America,80,77,0.0375,1.039,0.291,Smooth,54.67,0.0
+ELA-075,North America,80,49,0.3875,1.633,0.204,Intermittent,31.17,0.4167
+ELA-076,India,94,89,0.0532,1.056,0.199,Smooth,17.83,0.0833
+ELA-076,Latin America,94,88,0.0638,1.068,0.344,Smooth,6.33,0.0833
+ELA-076,Middle East & Africa,58,58,0.0,1.0,0.22,Smooth,21.83,0.0
+ELA-076,North America,94,94,0.0,1.0,0.155,Smooth,33.42,0.0
+ELA-077,Europe,94,94,0.0,1.0,0.181,Smooth,28.75,0.0
+ELA-077,India,94,92,0.0213,1.022,0.206,Smooth,26.08,0.0
+ELA-077,Latin America,94,94,0.0,1.0,0.186,Smooth,30.25,0.0
+ELA-077,Middle East & Africa,58,58,0.0,1.0,0.17,Smooth,25.08,0.0
+ELA-078,Asia Pacific,94,91,0.0319,1.033,1.109,Erratic,23.0,0.0
+ELA-078,Europe,94,89,0.0532,1.056,0.146,Smooth,21.58,0.0
+ELA-078,India,94,89,0.0532,1.056,0.513,Erratic,35.42,0.0
+ELA-078,Latin America,94,73,0.2234,1.288,1.338,Erratic,15.83,0.0
+ELA-079,Asia Pacific,94,94,0.0,1.0,0.112,Smooth,31.58,0.0
+ELA-079,Europe,94,94,0.0,1.0,0.27,Smooth,34.08,0.0
+ELA-079,India,94,94,0.0,1.0,0.126,Smooth,26.17,0.0
+ELA-079,Latin America,94,94,0.0,1.0,0.241,Smooth,30.75,0.0
+ELA-079,North America,94,90,0.0426,1.044,0.117,Smooth,23.25,0.0
+ELA-080,Asia Pacific,49,47,0.0408,1.043,0.246,Smooth,41.5,0.0833
+ELA-080,Europe,49,49,0.0,1.0,0.101,Smooth,28.42,0.0
+ELA-080,India,49,35,0.2857,1.4,0.201,Intermittent,33.0,0.25
+ELA-080,Latin America,49,49,0.0,1.0,0.155,Smooth,54.67,0.0
+ELA-080,Middle East & Africa,49,40,0.1837,1.225,0.267,Smooth,23.08,0.1667
+ELA-081,Europe,94,94,0.0,1.0,0.151,Smooth,11.92,0.0
+ELA-081,India,94,94,0.0,1.0,0.147,Smooth,39.33,0.0
+ELA-081,Latin America,94,88,0.0638,1.068,0.206,Smooth,18.92,0.0833
+ELA-081,Middle East & Africa,58,58,0.0,1.0,0.284,Smooth,11.5,0.0
+ELA-081,North America,94,87,0.0745,1.08,0.317,Smooth,56.0,0.0
+ELA-082,Asia Pacific,94,94,0.0,1.0,0.181,Smooth,16.33,0.0
+ELA-082,Europe,94,94,0.0,1.0,0.132,Smooth,19.0,0.0
+ELA-082,India,94,93,0.0106,1.011,0.465,Smooth,19.17,0.0
+ELA-082,Latin America,94,89,0.0532,1.056,0.162,Smooth,21.92,0.0
+ELA-082,Middle East & Africa,58,43,0.2586,1.349,0.334,Intermittent,15.58,0.25
+ELA-082,North America,94,91,0.0319,1.033,0.084,Smooth,66.33,0.0833
+ELA-083,Asia Pacific,70,46,0.3429,1.522,0.133,Intermittent,57.92,0.3333
+ELA-083,Europe,70,70,0.0,1.0,0.105,Smooth,30.5,0.0
+ELA-083,India,70,70,0.0,1.0,0.143,Smooth,21.83,0.0
+ELA-083,Middle East & Africa,58,56,0.0345,1.036,0.18,Smooth,10.92,0.0833
+ELA-084,Asia Pacific,94,94,0.0,1.0,0.091,Smooth,27.5,0.0
+ELA-084,Europe,94,94,0.0,1.0,0.132,Smooth,16.92,0.0
+ELA-084,India,94,81,0.1383,1.16,0.153,Smooth,0.0,1.0
+ELA-084,Latin America,94,90,0.0426,1.044,0.21,Smooth,28.83,0.0
+ELA-084,Middle East & Africa,58,58,0.0,1.0,0.176,Smooth,11.75,0.0
+ELA-085,Europe,94,94,0.0,1.0,0.14,Smooth,20.83,0.0
+ELA-085,India,94,94,0.0,1.0,0.136,Smooth,18.08,0.0
+ELA-085,Latin America,94,90,0.0426,1.044,0.285,Smooth,39.58,0.0
+ELA-085,Middle East & Africa,58,56,0.0345,1.036,0.282,Smooth,15.33,0.0
+ELA-085,North America,94,94,0.0,1.0,0.229,Smooth,34.33,0.0
+ELA-086,Asia Pacific,94,94,0.0,1.0,0.11,Smooth,22.75,0.0
+ELA-086,Europe,94,94,0.0,1.0,0.121,Smooth,49.5,0.0
+ELA-086,India,94,94,0.0,1.0,0.157,Smooth,29.33,0.0
+ELA-086,Latin America,94,68,0.2766,1.382,0.399,Intermittent,32.92,0.0
+ELA-086,Middle East & Africa,58,57,0.0172,1.018,0.212,Smooth,11.42,0.0
+ELA-086,North America,94,61,0.3511,1.541,0.227,Intermittent,46.42,0.25
+ELA-087,Asia Pacific,94,81,0.1383,1.16,0.307,Smooth,25.58,0.0833
+ELA-087,Europe,94,94,0.0,1.0,0.338,Smooth,42.75,0.0
+ELA-087,India,94,93,0.0106,1.011,0.18,Smooth,42.83,0.0
+ELA-087,Latin America,94,94,0.0,1.0,0.218,Smooth,23.83,0.0
+ELA-087,Middle East & Africa,58,56,0.0345,1.036,0.337,Smooth,20.58,0.0
+ELA-087,North America,94,65,0.3085,1.446,0.155,Intermittent,44.5,0.3333
+HYD-001,Asia Pacific,94,94,0.0,1.0,0.201,Smooth,27.92,0.0
+HYD-001,Europe,94,88,0.0638,1.068,0.943,Erratic,6.17,0.0833
+HYD-001,India,94,88,0.0638,1.068,0.25,Smooth,7.0,0.0833
+HYD-001,Latin America,94,94,0.0,1.0,1.214,Erratic,4.25,0.0
+HYD-001,Middle East & Africa,58,53,0.0862,1.094,0.303,Smooth,2.92,0.0
+HYD-001,North America,94,65,0.3085,1.446,0.103,Intermittent,9.92,0.4167
+HYD-002,Asia Pacific,94,91,0.0319,1.033,0.169,Smooth,21.58,0.0
+HYD-002,Europe,94,31,0.6702,3.032,0.06,Intermittent,34.17,0.75
+HYD-002,India,94,92,0.0213,1.022,0.179,Smooth,24.92,0.0
+HYD-002,Latin America,94,94,0.0,1.0,0.227,Smooth,22.25,0.0
+HYD-002,Middle East & Africa,58,58,0.0,1.0,0.238,Smooth,5.58,0.0
+HYD-002,North America,94,65,0.3085,1.446,0.108,Intermittent,23.92,0.5
+HYD-003,Asia Pacific,94,89,0.0532,1.056,0.088,Smooth,55.25,0.0
+HYD-003,Europe,94,93,0.0106,1.011,0.202,Smooth,64.08,0.0
+HYD-003,India,94,94,0.0,1.0,0.115,Smooth,33.25,0.0
+HYD-003,Latin America,94,90,0.0426,1.044,0.152,Smooth,25.92,0.0
+HYD-003,Middle East & Africa,58,43,0.2586,1.349,0.251,Intermittent,15.33,0.25
+HYD-003,North America,94,74,0.2128,1.27,0.134,Smooth,54.92,0.0833
+HYD-004,Asia Pacific,94,90,0.0426,1.044,0.203,Smooth,34.58,0.0
+HYD-004,Europe,94,93,0.0106,1.011,0.46,Smooth,32.25,0.0
+HYD-004,India,94,90,0.0426,1.044,0.243,Smooth,13.5,0.0
+HYD-004,Latin America,94,94,0.0,1.0,0.316,Smooth,25.17,0.0
+HYD-004,Middle East & Africa,58,58,0.0,1.0,0.293,Smooth,10.92,0.0
+HYD-004,North America,94,90,0.0426,1.044,0.137,Smooth,27.17,0.0833
+HYD-005,Asia Pacific,94,91,0.0319,1.033,0.148,Smooth,41.33,0.0833
+HYD-005,Europe,94,92,0.0213,1.022,0.429,Smooth,204.25,0.0
+HYD-005,India,94,34,0.6383,2.765,0.216,Intermittent,51.83,0.6667
+HYD-005,Latin America,94,91,0.0319,1.033,0.233,Smooth,35.08,0.0833
+HYD-005,Middle East & Africa,58,58,0.0,1.0,0.458,Smooth,46.67,0.0
+HYD-005,North America,94,92,0.0213,1.022,0.161,Smooth,97.83,0.0
+HYD-006,Asia Pacific,94,94,0.0,1.0,0.108,Smooth,86.08,0.0
+HYD-006,Europe,94,69,0.266,1.362,0.157,Intermittent,88.25,0.25
+HYD-006,India,94,92,0.0213,1.022,0.165,Smooth,33.92,0.0
+HYD-006,Latin America,94,92,0.0213,1.022,0.526,Erratic,58.25,0.0
+HYD-006,Middle East & Africa,58,58,0.0,1.0,0.27,Smooth,27.58,0.0
+HYD-006,North America,94,92,0.0213,1.022,0.148,Smooth,44.92,0.0
+HYD-007,Asia Pacific,94,92,0.0213,1.022,0.147,Smooth,65.08,0.0
+HYD-007,Europe,94,90,0.0426,1.044,0.157,Smooth,48.08,0.0833
+HYD-007,India,94,92,0.0213,1.022,0.141,Smooth,62.83,0.0
+HYD-007,Latin America,94,34,0.6383,2.765,0.193,Intermittent,20.5,0.5833
+HYD-007,Middle East & Africa,58,20,0.6552,2.9,0.201,Intermittent,26.33,0.6667
+HYD-007,North America,94,91,0.0319,1.033,0.105,Smooth,76.0,0.0
+HYD-008,Asia Pacific,94,91,0.0319,1.033,0.216,Smooth,32.67,0.0
+HYD-008,Europe,94,91,0.0319,1.033,0.199,Smooth,50.08,0.0
+HYD-008,India,94,91,0.0319,1.033,0.419,Smooth,23.5,0.0
+HYD-008,Latin America,94,94,0.0,1.0,0.209,Smooth,12.5,0.0
+HYD-008,Middle East & Africa,58,57,0.0172,1.018,0.24,Smooth,16.17,0.0
+HYD-008,North America,94,94,0.0,1.0,0.095,Smooth,66.33,0.0
+HYD-009,Asia Pacific,94,94,0.0,1.0,0.145,Smooth,17.17,0.0
+HYD-009,Europe,94,90,0.0426,1.044,0.536,Erratic,39.83,0.0
+HYD-009,India,94,92,0.0213,1.022,0.157,Smooth,16.67,0.0
+HYD-009,Latin America,94,86,0.0851,1.093,0.23,Smooth,6.5,0.0833
+HYD-009,Middle East & Africa,58,58,0.0,1.0,0.728,Erratic,8.17,0.0
+HYD-009,North America,94,90,0.0426,1.044,0.155,Smooth,19.75,0.0833
+HYD-010,Asia Pacific,94,94,0.0,1.0,0.109,Smooth,56.17,0.0
+HYD-010,Europe,94,70,0.2553,1.343,0.102,Intermittent,59.75,0.25
+HYD-010,India,94,92,0.0213,1.022,0.176,Smooth,121.92,0.0
+HYD-010,Latin America,94,70,0.2553,1.343,0.174,Intermittent,83.92,0.1667
+HYD-010,Middle East & Africa,58,58,0.0,1.0,0.229,Smooth,24.0,0.0
+HYD-010,North America,94,94,0.0,1.0,0.105,Smooth,159.75,0.0
+HYD-011,Asia Pacific,94,92,0.0213,1.022,0.116,Smooth,45.83,0.0833
+HYD-011,Europe,94,88,0.0638,1.068,0.088,Smooth,44.75,0.0833
+HYD-011,India,94,91,0.0319,1.033,0.166,Smooth,50.42,0.0833
+HYD-011,Latin America,94,91,0.0319,1.033,0.156,Smooth,44.92,0.0
+HYD-011,Middle East & Africa,58,58,0.0,1.0,0.359,Smooth,21.0,0.0
+HYD-011,North America,94,93,0.0106,1.011,0.101,Smooth,66.33,0.0
+HYD-012,Asia Pacific,94,91,0.0319,1.033,0.098,Smooth,53.08,0.0833
+HYD-012,Europe,94,69,0.266,1.362,0.123,Intermittent,64.33,0.25
+HYD-012,India,94,92,0.0213,1.022,0.185,Smooth,67.33,0.0
+HYD-012,Latin America,94,88,0.0638,1.068,0.245,Smooth,28.83,0.0833
+HYD-012,Middle East & Africa,58,58,0.0,1.0,0.233,Smooth,26.67,0.0
+HYD-012,North America,94,92,0.0213,1.022,0.237,Smooth,104.67,0.0
+HYD-013,Asia Pacific,94,89,0.0532,1.056,0.3,Smooth,30.08,0.0833
+HYD-013,Europe,94,89,0.0532,1.056,0.246,Smooth,18.17,0.0833
+HYD-013,India,94,66,0.2979,1.424,0.187,Intermittent,26.92,0.25
+HYD-013,Latin America,94,80,0.1489,1.175,0.367,Smooth,17.25,0.0833
+HYD-013,Middle East & Africa,58,57,0.0172,1.018,0.219,Smooth,16.42,0.0
+HYD-013,North America,94,92,0.0213,1.022,0.193,Smooth,25.42,0.0833
+HYD-014,Asia Pacific,94,94,0.0,1.0,0.185,Smooth,13.42,0.0
+HYD-014,Europe,94,79,0.1596,1.19,0.206,Smooth,9.58,0.3333
+HYD-014,India,94,90,0.0426,1.044,0.256,Smooth,10.67,0.0833
+HYD-014,Latin America,94,90,0.0426,1.044,0.461,Smooth,13.42,0.0833
+HYD-014,Middle East & Africa,58,52,0.1034,1.115,0.375,Smooth,6.08,0.1667
+HYD-014,North America,94,89,0.0532,1.056,0.292,Smooth,14.0,0.0833
+HYD-015,Asia Pacific,94,68,0.2766,1.382,0.087,Intermittent,139.67,0.3333
+HYD-015,Europe,94,63,0.3298,1.492,0.087,Intermittent,150.17,0.4167
+HYD-015,India,94,94,0.0,1.0,0.242,Smooth,114.08,0.0
+HYD-015,Latin America,94,90,0.0426,1.044,0.117,Smooth,48.75,0.0833
+HYD-015,Middle East & Africa,58,58,0.0,1.0,1.633,Erratic,40.75,0.0
+HYD-015,North America,94,92,0.0213,1.022,0.122,Smooth,84.92,0.0833
+HYD-016,Asia Pacific,94,31,0.6702,3.032,0.08,Intermittent,53.08,0.6667
+HYD-016,Europe,94,91,0.0319,1.033,0.088,Smooth,35.0,0.0
+HYD-016,India,94,34,0.6383,2.765,0.144,Intermittent,50.42,0.6667
+HYD-016,Latin America,94,63,0.3298,1.492,0.716,Lumpy,40.0,0.6667
+HYD-016,Middle East & Africa,58,58,0.0,1.0,0.191,Smooth,42.33,0.0
+HYD-016,North America,94,91,0.0319,1.033,0.051,Smooth,58.75,0.0
+HYD-017,Asia Pacific,94,94,0.0,1.0,0.115,Smooth,51.75,0.0
+HYD-017,Europe,94,94,0.0,1.0,0.117,Smooth,61.58,0.0
+HYD-017,India,94,94,0.0,1.0,0.124,Smooth,25.08,0.0
+HYD-017,Latin America,94,92,0.0213,1.022,0.128,Smooth,19.33,0.0
+HYD-017,Middle East & Africa,58,50,0.1379,1.16,0.38,Smooth,19.83,0.1667
+HYD-017,North America,94,71,0.2447,1.324,0.129,Intermittent,40.08,0.25
+HYD-018,Asia Pacific,94,89,0.0532,1.056,0.114,Smooth,52.42,0.0
+HYD-018,Europe,94,91,0.0319,1.033,0.108,Smooth,50.5,0.0
+HYD-018,India,94,92,0.0213,1.022,0.153,Smooth,84.08,0.0
+HYD-018,Latin America,94,90,0.0426,1.044,0.281,Smooth,18.92,0.0
+HYD-018,Middle East & Africa,58,58,0.0,1.0,0.198,Smooth,21.92,0.0
+HYD-018,North America,94,63,0.3298,1.492,0.087,Intermittent,49.17,0.4167
+HYD-019,Asia Pacific,94,91,0.0319,1.033,0.142,Smooth,28.42,0.0833
+HYD-019,Europe,94,92,0.0213,1.022,0.116,Smooth,27.67,0.0
+HYD-019,India,94,89,0.0532,1.056,0.257,Smooth,33.25,0.0833
+HYD-019,Latin America,94,82,0.1277,1.146,0.25,Smooth,10.92,0.25
+HYD-019,Middle East & Africa,58,58,0.0,1.0,0.559,Erratic,14.25,0.0
+HYD-019,North America,94,72,0.234,1.306,0.169,Smooth,28.67,0.1667
+HYD-020,Asia Pacific,69,69,0.0,1.0,0.124,Smooth,29.25,0.0
+HYD-020,Europe,69,69,0.0,1.0,0.196,Smooth,31.25,0.0
+HYD-020,India,69,69,0.0,1.0,0.279,Smooth,34.42,0.0
+HYD-020,Latin America,69,68,0.0145,1.015,1.724,Erratic,17.75,0.0
+HYD-020,Middle East & Africa,33,32,0.0303,1.031,0.557,Erratic,9.08,0.0
+HYD-020,North America,69,69,0.0,1.0,0.22,Smooth,16.58,0.0
+HYD-021,Europe,29,28,0.0345,1.036,0.197,Smooth,44.5,0.0
+HYD-021,India,29,29,0.0,1.0,0.149,Smooth,40.08,0.0
+HYD-021,Middle East & Africa,29,28,0.0345,1.036,0.199,Smooth,10.42,0.0833
+HYD-021,North America,29,29,0.0,1.0,0.13,Smooth,29.25,0.0
+HYD-022,Asia Pacific,94,94,0.0,1.0,0.188,Smooth,55.5,0.0
+HYD-022,Europe,94,89,0.0532,1.056,0.091,Smooth,46.5,0.0833
+HYD-022,India,94,94,0.0,1.0,0.202,Smooth,48.0,0.0
+HYD-022,Latin America,94,94,0.0,1.0,0.358,Smooth,25.5,0.0
+HYD-022,Middle East & Africa,58,56,0.0345,1.036,0.223,Smooth,10.67,0.0
+HYD-022,North America,94,94,0.0,1.0,0.083,Smooth,46.75,0.0
+HYD-023,Europe,23,23,0.0,1.0,0.154,Smooth,59.08,0.0
+HYD-023,India,23,22,0.0435,1.045,0.157,Smooth,21.25,0.0
+HYD-023,Latin America,23,18,0.2174,1.278,0.323,Smooth,66.0,0.1667
+HYD-023,North America,23,23,0.0,1.0,0.109,Smooth,36.0,0.0
+HYD-024,Asia Pacific,94,94,0.0,1.0,0.139,Smooth,20.42,0.0
+HYD-024,India,94,94,0.0,1.0,0.182,Smooth,46.0,0.0
+HYD-024,Latin America,94,71,0.2447,1.324,0.428,Intermittent,21.5,0.0
+HYD-024,Middle East & Africa,58,58,0.0,1.0,0.222,Smooth,14.83,0.0
+HYD-024,North America,94,31,0.6702,3.032,0.149,Intermittent,21.08,0.6667
+HYD-025,Europe,94,72,0.234,1.306,0.092,Smooth,26.5,0.3333
+HYD-025,India,94,33,0.6489,2.848,0.128,Intermittent,18.25,0.6667
+HYD-025,Latin America,94,94,0.0,1.0,0.134,Smooth,38.58,0.0
+HYD-025,Middle East & Africa,58,57,0.0172,1.018,0.171,Smooth,12.33,0.0
+HYD-025,North America,94,91,0.0319,1.033,0.742,Erratic,23.17,0.0833
+HYD-026,Asia Pacific,94,94,0.0,1.0,0.432,Smooth,39.58,0.0
+HYD-026,Europe,94,33,0.6489,2.848,0.214,Intermittent,36.92,0.5833
+HYD-026,India,94,88,0.0638,1.068,0.224,Smooth,31.08,0.0833
+HYD-026,Latin America,94,94,0.0,1.0,0.542,Erratic,34.58,0.0
+HYD-026,Middle East & Africa,58,58,0.0,1.0,0.173,Smooth,11.25,0.0
+HYD-026,North America,94,90,0.0426,1.044,0.183,Smooth,33.58,0.0
+HYD-027,Asia Pacific,94,94,0.0,1.0,0.226,Smooth,16.58,0.0
+HYD-027,India,94,93,0.0106,1.011,0.502,Erratic,37.92,0.0
+HYD-027,Latin America,94,94,0.0,1.0,0.554,Erratic,34.17,0.0
+HYD-027,Middle East & Africa,58,58,0.0,1.0,0.223,Smooth,16.25,0.0
+HYD-027,North America,94,94,0.0,1.0,0.171,Smooth,26.17,0.0
+HYD-028,Asia Pacific,94,89,0.0532,1.056,0.128,Smooth,39.67,0.0833
+HYD-028,Europe,94,70,0.2553,1.343,0.237,Intermittent,56.58,0.1667
+HYD-028,India,94,69,0.266,1.362,0.129,Intermittent,35.75,0.0833
+HYD-028,Latin America,94,94,0.0,1.0,0.147,Smooth,43.33,0.0
+HYD-029,Asia Pacific,94,94,0.0,1.0,0.124,Smooth,30.17,0.0
+HYD-029,Europe,94,32,0.6596,2.938,0.101,Intermittent,51.92,0.6667
+HYD-029,India,94,34,0.6383,2.765,0.144,Intermittent,18.92,0.6667
+HYD-029,Latin America,94,92,0.0213,1.022,0.207,Smooth,20.58,0.0
+HYD-029,Middle East & Africa,58,57,0.0172,1.018,0.181,Smooth,10.75,0.0
+HYD-029,North America,94,94,0.0,1.0,0.118,Smooth,41.92,0.0
+HYD-030,Asia Pacific,59,56,0.0508,1.054,0.11,Smooth,52.75,0.0
+HYD-030,Europe,59,55,0.0678,1.073,0.292,Smooth,28.58,0.0833
+HYD-030,India,59,58,0.0169,1.017,0.144,Smooth,45.33,0.0
+HYD-030,Latin America,59,59,0.0,1.0,0.125,Smooth,40.08,0.0
+HYD-030,North America,59,22,0.6271,2.682,0.541,Lumpy,31.67,0.6667
+HYD-031,Asia Pacific,31,28,0.0968,1.107,0.368,Smooth,34.5,0.0833
+HYD-031,Europe,31,31,0.0,1.0,0.201,Smooth,29.17,0.0
+HYD-031,Latin America,31,31,0.0,1.0,0.216,Smooth,24.67,0.0
+HYD-031,Middle East & Africa,31,30,0.0323,1.033,0.171,Smooth,24.42,0.0833
+HYD-031,North America,31,31,0.0,1.0,0.929,Erratic,29.83,0.0
+HYD-032,Asia Pacific,94,94,0.0,1.0,0.121,Smooth,29.0,0.0
+HYD-032,Europe,94,94,0.0,1.0,0.143,Smooth,40.17,0.0
+HYD-032,India,94,94,0.0,1.0,0.145,Smooth,28.83,0.0
+HYD-032,Latin America,94,94,0.0,1.0,0.132,Smooth,53.5,0.0
+HYD-032,Middle East & Africa,58,58,0.0,1.0,0.454,Smooth,30.0,0.0
+HYD-032,North America,94,94,0.0,1.0,0.111,Smooth,39.42,0.0
+HYD-033,Asia Pacific,94,94,0.0,1.0,0.098,Smooth,55.67,0.0
+HYD-033,India,94,32,0.6596,2.938,0.202,Intermittent,25.25,0.6667
+HYD-033,Latin America,94,91,0.0319,1.033,0.308,Smooth,35.25,0.0833
+HYD-033,Middle East & Africa,58,58,0.0,1.0,0.238,Smooth,18.5,0.0
+HYD-034,Asia Pacific,42,42,0.0,1.0,0.139,Smooth,37.5,0.0
+HYD-034,India,42,30,0.2857,1.4,0.163,Intermittent,40.17,0.3333
+HYD-034,Latin America,42,42,0.0,1.0,0.211,Smooth,32.75,0.0
+HYD-034,North America,42,42,0.0,1.0,0.169,Smooth,17.92,0.0
+HYD-035,Asia Pacific,94,94,0.0,1.0,0.131,Smooth,32.83,0.0
+HYD-035,Europe,94,89,0.0532,1.056,0.298,Smooth,44.25,0.0833
+HYD-035,India,94,94,0.0,1.0,0.139,Smooth,32.92,0.0
+HYD-035,Latin America,94,88,0.0638,1.068,0.129,Smooth,23.92,0.0
+HYD-035,Middle East & Africa,58,54,0.069,1.074,0.164,Smooth,33.08,0.0833
+HYD-035,North America,94,94,0.0,1.0,0.09,Smooth,49.58,0.0
+HYD-036,Asia Pacific,94,94,0.0,1.0,0.157,Smooth,38.75,0.0
+HYD-036,Europe,94,94,0.0,1.0,0.437,Smooth,25.17,0.0
+HYD-036,India,94,92,0.0213,1.022,0.425,Smooth,47.67,0.0
+HYD-036,North America,94,94,0.0,1.0,0.078,Smooth,60.83,0.0
+HYD-037,Asia Pacific,94,94,0.0,1.0,0.118,Smooth,37.25,0.0
+HYD-037,Europe,94,83,0.117,1.133,0.342,Smooth,40.67,0.25
+HYD-037,India,94,66,0.2979,1.424,0.168,Intermittent,42.5,0.25
+HYD-037,Latin America,94,86,0.0851,1.093,0.294,Smooth,19.42,0.0833
+HYD-037,North America,94,94,0.0,1.0,0.089,Smooth,28.67,0.0
+HYD-038,Asia Pacific,94,94,0.0,1.0,0.128,Smooth,22.17,0.0
+HYD-038,Europe,94,94,0.0,1.0,0.126,Smooth,57.0,0.0
+HYD-038,India,94,70,0.2553,1.343,0.183,Intermittent,45.0,0.25
+HYD-038,Middle East & Africa,58,58,0.0,1.0,0.182,Smooth,16.75,0.0
+HYD-038,North America,94,94,0.0,1.0,0.131,Smooth,31.33,0.0
+HYD-039,Asia Pacific,94,90,0.0426,1.044,0.225,Smooth,48.17,0.0833
+HYD-039,Europe,94,94,0.0,1.0,0.105,Smooth,45.83,0.0
+HYD-039,India,94,94,0.0,1.0,0.185,Smooth,44.75,0.0
+HYD-039,Latin America,94,94,0.0,1.0,0.139,Smooth,36.5,0.0
+HYD-039,Middle East & Africa,58,58,0.0,1.0,0.254,Smooth,17.5,0.0
+HYD-039,North America,94,94,0.0,1.0,0.198,Smooth,59.0,0.0
+HYD-040,Asia Pacific,94,73,0.2234,1.288,0.253,Smooth,76.42,0.25
+HYD-040,India,94,90,0.0426,1.044,0.175,Smooth,63.67,0.0833
+HYD-040,Middle East & Africa,58,58,0.0,1.0,0.185,Smooth,30.0,0.0
+HYD-040,North America,94,94,0.0,1.0,0.14,Smooth,28.08,0.0
+HYD-041,Asia Pacific,94,94,0.0,1.0,0.259,Smooth,34.08,0.0
+HYD-041,Europe,94,90,0.0426,1.044,0.26,Smooth,35.67,0.1667
+HYD-041,India,94,93,0.0106,1.011,0.228,Smooth,36.0,0.0
+HYD-041,Latin America,94,91,0.0319,1.033,0.319,Smooth,55.75,0.0833
+HYD-041,Middle East & Africa,58,58,0.0,1.0,0.253,Smooth,21.0,0.0
+HYD-042,Asia Pacific,94,94,0.0,1.0,0.161,Smooth,27.0,0.0
+HYD-042,Europe,94,94,0.0,1.0,0.201,Smooth,37.75,0.0
+HYD-042,India,94,94,0.0,1.0,0.172,Smooth,51.33,0.0
+HYD-042,Latin America,94,94,0.0,1.0,0.181,Smooth,58.42,0.0
+HYD-042,Middle East & Africa,58,57,0.0172,1.018,0.166,Smooth,10.75,0.0
+HYD-042,North America,94,94,0.0,1.0,0.111,Smooth,43.75,0.0
+HYD-043,Asia Pacific,94,94,0.0,1.0,0.12,Smooth,41.0,0.0
+HYD-043,Europe,94,91,0.0319,1.033,0.158,Smooth,30.83,0.0833
+HYD-043,Latin America,94,94,0.0,1.0,0.123,Smooth,32.58,0.0
+HYD-043,Middle East & Africa,58,58,0.0,1.0,0.216,Smooth,14.33,0.0
+HYD-043,North America,94,94,0.0,1.0,0.127,Smooth,97.42,0.0
+HYD-044,Asia Pacific,94,94,0.0,1.0,0.362,Smooth,31.08,0.0
+HYD-044,India,94,90,0.0426,1.044,0.236,Smooth,23.5,0.0
+HYD-044,Latin America,94,31,0.6702,3.032,0.14,Intermittent,27.58,0.6667
+HYD-044,Middle East & Africa,58,58,0.0,1.0,0.186,Smooth,28.67,0.0
+HYD-044,North America,94,71,0.2447,1.324,0.139,Intermittent,35.5,0.1667
+HYD-045,Asia Pacific,94,92,0.0213,1.022,0.353,Smooth,62.17,0.0
+HYD-045,India,94,93,0.0106,1.011,0.198,Smooth,27.67,0.0
+HYD-045,Latin America,94,94,0.0,1.0,0.121,Smooth,37.92,0.0
+HYD-045,North America,94,94,0.0,1.0,0.103,Smooth,38.92,0.0
+HYD-046,Asia Pacific,94,33,0.6489,2.848,0.121,Intermittent,49.17,0.6667
+HYD-046,Europe,94,71,0.2447,1.324,0.285,Intermittent,88.92,0.25
+HYD-046,India,94,91,0.0319,1.033,0.155,Smooth,46.42,0.0
+HYD-046,Latin America,94,94,0.0,1.0,0.127,Smooth,36.33,0.0
+HYD-046,Middle East & Africa,58,58,0.0,1.0,0.331,Smooth,15.08,0.0
+HYD-046,North America,94,31,0.6702,3.032,0.119,Intermittent,109.0,0.6667
+HYD-047,Asia Pacific,94,94,0.0,1.0,0.125,Smooth,45.33,0.0
+HYD-047,Europe,94,94,0.0,1.0,0.134,Smooth,23.83,0.0
+HYD-047,India,94,89,0.0532,1.056,0.311,Smooth,49.17,0.0833
+HYD-047,Latin America,94,94,0.0,1.0,0.112,Smooth,32.25,0.0
+HYD-047,Middle East & Africa,58,58,0.0,1.0,0.225,Smooth,10.67,0.0
+HYD-047,North America,94,91,0.0319,1.033,0.099,Smooth,23.08,0.0
+HYD-048,Asia Pacific,74,74,0.0,1.0,0.197,Smooth,15.25,0.0
+HYD-048,Europe,74,74,0.0,1.0,0.312,Smooth,60.5,0.0
+HYD-048,Latin America,74,72,0.027,1.028,0.395,Smooth,27.33,0.0
+HYD-048,Middle East & Africa,58,47,0.1897,1.234,0.224,Smooth,44.5,0.1667
+HYD-049,Asia Pacific,94,94,0.0,1.0,0.117,Smooth,19.83,0.0
+HYD-049,India,94,94,0.0,1.0,0.186,Smooth,74.92,0.0
+HYD-049,Latin America,94,94,0.0,1.0,0.258,Smooth,39.42,0.0
+HYD-049,Middle East & Africa,58,58,0.0,1.0,0.169,Smooth,24.58,0.0
+HYD-049,North America,94,94,0.0,1.0,0.12,Smooth,18.58,0.0
+HYD-050,Asia Pacific,26,8,0.6923,3.25,0.181,Intermittent,26.08,0.6667
+HYD-050,Europe,26,26,0.0,1.0,0.177,Smooth,45.58,0.0
+HYD-050,India,26,26,0.0,1.0,0.271,Smooth,13.25,0.0
+HYD-050,Middle East & Africa,26,20,0.2308,1.3,0.215,Smooth,18.17,0.0833
+HYD-050,North America,26,21,0.1923,1.238,0.173,Smooth,53.17,0.1667
+HYD-051,Asia Pacific,94,94,0.0,1.0,0.1,Smooth,43.67,0.0
+HYD-051,Europe,94,91,0.0319,1.033,0.338,Smooth,58.08,0.0
+HYD-051,India,94,94,0.0,1.0,0.137,Smooth,57.33,0.0
+HYD-051,Latin America,94,94,0.0,1.0,0.133,Smooth,34.75,0.0
+HYD-051,Middle East & Africa,58,58,0.0,1.0,0.273,Smooth,17.33,0.0
+HYD-051,North America,94,31,0.6702,3.032,0.107,Intermittent,50.42,0.6667
+HYD-052,Asia Pacific,55,55,0.0,1.0,0.205,Smooth,22.0,0.0
+HYD-052,India,55,55,0.0,1.0,0.108,Smooth,27.92,0.0
+HYD-052,Latin America,55,53,0.0364,1.038,0.22,Smooth,28.5,0.0833
+HYD-052,Middle East & Africa,55,53,0.0364,1.038,0.2,Smooth,16.42,0.0
+HYD-052,North America,55,41,0.2545,1.341,0.16,Intermittent,78.92,0.3333
+HYD-053,Asia Pacific,94,94,0.0,1.0,0.133,Smooth,36.33,0.0
+HYD-053,Europe,94,94,0.0,1.0,0.569,Erratic,16.08,0.0
+HYD-053,India,94,94,0.0,1.0,0.192,Smooth,32.33,0.0
+HYD-053,Latin America,94,94,0.0,1.0,0.338,Smooth,27.25,0.0
+HYD-053,Middle East & Africa,58,19,0.6724,3.053,0.16,Intermittent,40.08,0.6667
+HYD-053,North America,94,33,0.6489,2.848,0.165,Intermittent,55.42,0.6667
+HYD-054,Asia Pacific,94,91,0.0319,1.033,0.276,Smooth,46.5,0.0833
+HYD-054,Europe,94,90,0.0426,1.044,0.106,Smooth,58.92,0.0833
+HYD-054,Latin America,94,94,0.0,1.0,0.945,Erratic,15.17,0.0
+HYD-054,Middle East & Africa,58,58,0.0,1.0,0.182,Smooth,47.92,0.0
+HYD-054,North America,94,94,0.0,1.0,0.125,Smooth,26.67,0.0
+HYD-055,Asia Pacific,94,94,0.0,1.0,0.424,Smooth,31.17,0.0
+HYD-055,Europe,94,94,0.0,1.0,0.136,Smooth,34.0,0.0
+HYD-055,India,94,94,0.0,1.0,0.154,Smooth,75.5,0.0
+HYD-055,Latin America,94,94,0.0,1.0,0.117,Smooth,73.83,0.0
+HYD-055,Middle East & Africa,58,57,0.0172,1.018,0.166,Smooth,20.67,0.0
+HYD-056,Asia Pacific,94,94,0.0,1.0,0.156,Smooth,29.5,0.0
+HYD-056,Europe,94,94,0.0,1.0,0.138,Smooth,30.33,0.0
+HYD-056,Latin America,94,94,0.0,1.0,0.22,Smooth,17.0,0.0
+HYD-056,North America,94,94,0.0,1.0,0.179,Smooth,62.58,0.0
+HYD-057,Asia Pacific,94,94,0.0,1.0,0.109,Smooth,19.5,0.0
+HYD-057,Europe,94,94,0.0,1.0,0.36,Smooth,40.92,0.0
+HYD-057,Latin America,94,94,0.0,1.0,0.283,Smooth,27.58,0.0
+HYD-057,North America,94,71,0.2447,1.324,0.096,Intermittent,112.42,0.25
+HYD-058,Asia Pacific,94,94,0.0,1.0,0.125,Smooth,29.58,0.0
+HYD-058,Europe,94,71,0.2447,1.324,0.157,Intermittent,35.5,0.0833
+HYD-058,India,94,94,0.0,1.0,0.191,Smooth,39.92,0.0
+HYD-058,Latin America,94,94,0.0,1.0,0.178,Smooth,46.83,0.0
+HYD-058,Middle East & Africa,58,58,0.0,1.0,0.247,Smooth,20.58,0.0
+HYD-058,North America,94,94,0.0,1.0,0.088,Smooth,20.83,0.0
+HYD-059,Asia Pacific,94,71,0.2447,1.324,0.161,Intermittent,40.42,0.25
+HYD-059,Europe,94,94,0.0,1.0,0.145,Smooth,13.0,0.0
+HYD-059,India,94,93,0.0106,1.011,0.325,Smooth,27.25,0.0
+HYD-059,Middle East & Africa,58,40,0.3103,1.45,0.402,Intermittent,15.92,0.25
+HYD-059,North America,94,84,0.1064,1.119,0.171,Smooth,45.25,0.3333
+HYD-060,Asia Pacific,94,91,0.0319,1.033,0.074,Smooth,30.33,0.0
+HYD-060,Europe,94,89,0.0532,1.056,0.128,Smooth,81.58,0.0833
+HYD-060,India,94,94,0.0,1.0,0.582,Erratic,27.92,0.0
+HYD-060,Latin America,94,75,0.2021,1.253,0.189,Smooth,26.0,0.1667
+HYD-060,Middle East & Africa,58,56,0.0345,1.036,0.258,Smooth,11.92,0.0
+HYD-061,Asia Pacific,94,94,0.0,1.0,0.142,Smooth,39.42,0.0
+HYD-061,Europe,94,82,0.1277,1.146,0.133,Smooth,0.0,1.0
+HYD-061,India,94,94,0.0,1.0,0.218,Smooth,31.75,0.0
+HYD-061,Latin America,94,94,0.0,1.0,0.231,Smooth,65.58,0.0
+HYD-061,Middle East & Africa,58,58,0.0,1.0,0.162,Smooth,12.92,0.0
+HYD-061,North America,94,94,0.0,1.0,0.228,Smooth,38.0,0.0
+HYD-062,Asia Pacific,39,39,0.0,1.0,0.139,Smooth,65.5,0.0
+HYD-062,Europe,39,13,0.6667,3.0,0.142,Intermittent,62.17,0.6667
+HYD-062,India,39,39,0.0,1.0,0.129,Smooth,23.0,0.0
+HYD-062,Latin America,39,37,0.0513,1.054,0.561,Erratic,42.5,0.0
+HYD-062,Middle East & Africa,39,39,0.0,1.0,0.181,Smooth,15.5,0.0
+HYD-062,North America,39,38,0.0256,1.026,0.129,Smooth,38.25,0.0
+HYD-063,Asia Pacific,20,14,0.3,1.429,0.48,Intermittent,41.0,0.25
+HYD-063,Europe,20,20,0.0,1.0,0.207,Smooth,46.25,0.0
+HYD-063,India,20,20,0.0,1.0,0.164,Smooth,46.25,0.0
+HYD-063,Latin America,20,20,0.0,1.0,0.208,Smooth,40.33,0.0
+HYD-063,North America,20,7,0.65,2.857,0.405,Intermittent,68.58,0.6667
+HYD-064,Asia Pacific,94,91,0.0319,1.033,0.124,Smooth,48.75,0.0
+HYD-064,Europe,94,94,0.0,1.0,0.083,Smooth,59.83,0.0
+HYD-064,India,94,93,0.0106,1.011,0.104,Smooth,33.67,0.0
+HYD-064,Latin America,94,34,0.6383,2.765,0.149,Intermittent,28.67,0.6667
+HYD-064,Middle East & Africa,58,19,0.6724,3.053,0.18,Intermittent,20.5,0.6667
+HYD-064,North America,94,94,0.0,1.0,0.092,Smooth,72.08,0.0
+HYD-065,Asia Pacific,94,88,0.0638,1.068,0.16,Smooth,20.67,0.0833
+HYD-065,Europe,94,94,0.0,1.0,0.098,Smooth,59.75,0.0
+HYD-065,India,94,91,0.0319,1.033,0.163,Smooth,11.67,0.0
+HYD-065,Middle East & Africa,58,53,0.0862,1.094,0.335,Smooth,23.67,0.0
+HYD-065,North America,94,87,0.0745,1.08,0.142,Smooth,61.33,0.0833
+HYD-066,Asia Pacific,36,36,0.0,1.0,0.177,Smooth,45.17,0.0
+HYD-066,Europe,36,35,0.0278,1.029,0.096,Smooth,36.17,0.0
+HYD-066,India,36,36,0.0,1.0,0.179,Smooth,28.58,0.0
+HYD-066,Latin America,36,36,0.0,1.0,0.16,Smooth,43.25,0.0
+HYD-066,Middle East & Africa,36,36,0.0,1.0,0.132,Smooth,23.08,0.0
+HYD-066,North America,36,35,0.0278,1.029,0.481,Smooth,60.25,0.0833
+HYD-067,Asia Pacific,75,75,0.0,1.0,0.147,Smooth,26.17,0.0
+HYD-067,Europe,75,69,0.08,1.087,0.104,Smooth,39.25,0.0
+HYD-067,India,75,75,0.0,1.0,0.144,Smooth,67.33,0.0
+HYD-067,Latin America,75,75,0.0,1.0,0.511,Erratic,35.17,0.0
+HYD-067,Middle East & Africa,58,57,0.0172,1.018,0.146,Smooth,9.75,0.0
+HYD-067,North America,75,75,0.0,1.0,0.139,Smooth,55.75,0.0
+HYD-068,Asia Pacific,94,92,0.0213,1.022,0.335,Smooth,56.92,0.0
+HYD-068,Europe,94,94,0.0,1.0,0.332,Smooth,87.08,0.0
+HYD-068,India,94,90,0.0426,1.044,0.215,Smooth,33.75,0.0833
+HYD-068,Latin America,94,34,0.6383,2.765,0.136,Intermittent,38.0,0.6667
+HYD-068,Middle East & Africa,58,46,0.2069,1.261,0.258,Smooth,37.75,0.1667
+HYD-069,Asia Pacific,94,94,0.0,1.0,0.114,Smooth,33.83,0.0
+HYD-069,Europe,94,94,0.0,1.0,0.133,Smooth,23.67,0.0
+HYD-069,India,94,94,0.0,1.0,0.164,Smooth,22.25,0.0
+HYD-069,Latin America,94,94,0.0,1.0,0.566,Erratic,111.58,0.0
+HYD-069,Middle East & Africa,58,58,0.0,1.0,0.242,Smooth,11.58,0.0
+HYD-069,North America,94,92,0.0213,1.022,0.103,Smooth,35.0,0.0
+HYD-070,Asia Pacific,37,37,0.0,1.0,0.093,Smooth,39.08,0.0
+HYD-070,Europe,37,37,0.0,1.0,0.139,Smooth,32.33,0.0
+HYD-070,India,37,35,0.0541,1.057,0.127,Smooth,76.33,0.0833
+HYD-070,Latin America,37,37,0.0,1.0,0.522,Erratic,41.33,0.0
+HYD-070,Middle East & Africa,37,37,0.0,1.0,0.173,Smooth,22.5,0.0
+HYD-070,North America,37,34,0.0811,1.088,0.101,Smooth,51.08,0.0833
+HYD-071,Asia Pacific,94,90,0.0426,1.044,0.138,Smooth,62.0,0.0
+HYD-071,Europe,94,94,0.0,1.0,0.152,Smooth,16.42,0.0
+HYD-071,India,94,94,0.0,1.0,0.547,Erratic,36.92,0.0
+HYD-071,Middle East & Africa,58,58,0.0,1.0,0.273,Smooth,14.83,0.0
+HYD-072,Asia Pacific,94,94,0.0,1.0,0.11,Smooth,101.42,0.0
+HYD-072,Europe,94,94,0.0,1.0,0.153,Smooth,28.75,0.0
+HYD-072,India,94,93,0.0106,1.011,0.175,Smooth,58.5,0.0
+HYD-072,Latin America,94,94,0.0,1.0,0.183,Smooth,22.17,0.0
+HYD-073,Europe,94,94,0.0,1.0,0.108,Smooth,49.83,0.0
+HYD-073,Latin America,94,90,0.0426,1.044,0.163,Smooth,47.33,0.0
+HYD-073,Middle East & Africa,58,43,0.2586,1.349,0.219,Intermittent,12.75,0.3333
+HYD-073,North America,94,94,0.0,1.0,0.104,Smooth,33.58,0.0
+HYD-074,Asia Pacific,94,92,0.0213,1.022,0.471,Smooth,35.17,0.0
+HYD-074,Europe,94,94,0.0,1.0,0.15,Smooth,48.75,0.0
+HYD-074,India,94,68,0.2766,1.382,0.188,Intermittent,93.08,0.25
+HYD-074,Middle East & Africa,58,58,0.0,1.0,0.269,Smooth,16.67,0.0
+HYD-074,North America,94,91,0.0319,1.033,0.78,Erratic,80.17,0.0833
+HYD-075,Asia Pacific,94,89,0.0532,1.056,0.107,Smooth,23.0,0.0
+HYD-075,Europe,94,92,0.0213,1.022,0.124,Smooth,43.75,0.0
+HYD-075,India,94,91,0.0319,1.033,0.137,Smooth,42.83,0.0833
+HYD-075,Latin America,94,91,0.0319,1.033,0.429,Smooth,50.42,0.0
+HYD-075,North America,94,68,0.2766,1.382,0.113,Intermittent,20.08,0.3333
+HYD-076,Asia Pacific,94,94,0.0,1.0,0.08,Smooth,34.0,0.0
+HYD-076,Europe,94,94,0.0,1.0,0.137,Smooth,22.5,0.0
+HYD-076,India,94,68,0.2766,1.382,0.192,Intermittent,30.25,0.1667
+HYD-076,Latin America,94,94,0.0,1.0,0.186,Smooth,19.25,0.0
+HYD-076,Middle East & Africa,58,57,0.0172,1.018,0.183,Smooth,10.42,0.0
+HYD-076,North America,94,94,0.0,1.0,0.17,Smooth,30.17,0.0
+HYD-077,Asia Pacific,94,94,0.0,1.0,0.199,Smooth,28.17,0.0
+HYD-077,Europe,94,69,0.266,1.362,0.671,Lumpy,29.42,0.3333
+HYD-077,India,94,93,0.0106,1.011,0.671,Erratic,32.17,0.0
+HYD-077,Latin America,94,94,0.0,1.0,0.1,Smooth,41.58,0.0
+HYD-077,Middle East & Africa,58,46,0.2069,1.261,0.382,Smooth,40.67,0.1667
+HYD-077,North America,94,91,0.0319,1.033,0.156,Smooth,34.67,0.0833
+HYD-078,Europe,94,32,0.6596,2.938,0.108,Intermittent,20.5,0.6667
+HYD-078,India,94,91,0.0319,1.033,0.183,Smooth,22.42,0.0833
+HYD-078,Latin America,94,75,0.2021,1.253,0.136,Smooth,58.25,0.25
+HYD-078,Middle East & Africa,58,58,0.0,1.0,0.219,Smooth,14.83,0.0
+HYD-078,North America,94,94,0.0,1.0,0.132,Smooth,27.33,0.0
+HYD-079,Asia Pacific,75,75,0.0,1.0,0.101,Smooth,57.67,0.0
+HYD-079,India,75,75,0.0,1.0,0.13,Smooth,51.58,0.0
+HYD-079,Latin America,75,73,0.0267,1.027,0.24,Smooth,29.5,0.0833
+HYD-079,Middle East & Africa,58,19,0.6724,3.053,0.212,Intermittent,20.17,0.6667
+HYD-080,Asia Pacific,94,91,0.0319,1.033,0.384,Smooth,36.08,0.0833
+HYD-080,Europe,94,94,0.0,1.0,0.113,Smooth,23.17,0.0
+HYD-080,India,94,71,0.2447,1.324,0.277,Intermittent,25.5,0.3333
+HYD-080,Latin America,94,90,0.0426,1.044,0.246,Smooth,31.92,0.0
+HYD-080,Middle East & Africa,58,58,0.0,1.0,2.055,Erratic,11.5,0.0
+HYD-080,North America,94,33,0.6489,2.848,0.115,Intermittent,84.42,0.6667
+HYD-081,Asia Pacific,94,70,0.2553,1.343,0.158,Intermittent,157.08,0.1667
+HYD-081,Europe,94,94,0.0,1.0,0.098,Smooth,65.08,0.0
+HYD-081,Latin America,94,94,0.0,1.0,0.609,Erratic,15.58,0.0
+HYD-081,Middle East & Africa,58,44,0.2414,1.318,0.326,Smooth,21.08,0.4167
+HYD-081,North America,94,75,0.2021,1.253,0.091,Smooth,0.0,1.0
+HYD-082,Asia Pacific,94,72,0.234,1.306,0.138,Smooth,65.75,0.1667
+HYD-082,Europe,94,94,0.0,1.0,0.816,Erratic,44.08,0.0
+HYD-082,India,94,67,0.2872,1.403,0.212,Intermittent,94.25,0.4167
+HYD-082,Latin America,94,94,0.0,1.0,0.145,Smooth,42.08,0.0
+HYD-082,Middle East & Africa,58,54,0.069,1.074,0.302,Smooth,14.17,0.0833
+HYD-083,Asia Pacific,94,94,0.0,1.0,0.097,Smooth,28.42,0.0
+HYD-083,Europe,94,91,0.0319,1.033,0.096,Smooth,61.83,0.0
+HYD-083,India,94,86,0.0851,1.093,0.51,Erratic,47.58,0.1667
+HYD-083,Latin America,94,94,0.0,1.0,0.154,Smooth,78.83,0.0
+HYD-083,Middle East & Africa,58,35,0.3966,1.657,0.23,Intermittent,7.75,0.4167
+HYD-083,North America,94,37,0.6064,2.541,0.22,Intermittent,28.0,0.5833
+HYD-084,Asia Pacific,94,94,0.0,1.0,0.09,Smooth,22.33,0.0
+HYD-084,Europe,94,92,0.0213,1.022,0.116,Smooth,19.0,0.0
+HYD-084,India,94,69,0.266,1.362,0.182,Intermittent,56.5,0.25
+HYD-084,Middle East & Africa,58,58,0.0,1.0,0.267,Smooth,19.83,0.0
+HYD-085,Asia Pacific,94,74,0.2128,1.27,0.126,Smooth,70.75,0.0833
+HYD-085,Europe,94,89,0.0532,1.056,0.125,Smooth,19.0,0.0833
+HYD-085,India,94,93,0.0106,1.011,0.151,Smooth,42.0,0.0
+HYD-085,Middle East & Africa,58,56,0.0345,1.036,0.439,Smooth,35.42,0.0
+HYD-086,Asia Pacific,23,23,0.0,1.0,0.249,Smooth,21.67,0.0
+HYD-086,India,23,23,0.0,1.0,0.129,Smooth,56.67,0.0
+HYD-086,Latin America,23,23,0.0,1.0,0.267,Smooth,24.42,0.0
+HYD-086,Middle East & Africa,23,23,0.0,1.0,0.248,Smooth,15.5,0.0
+HYD-086,North America,23,23,0.0,1.0,0.206,Smooth,20.5,0.0
+HYD-087,Asia Pacific,94,70,0.2553,1.343,0.145,Intermittent,29.42,0.25
+HYD-087,Europe,94,94,0.0,1.0,0.412,Smooth,38.08,0.0
+HYD-087,India,94,94,0.0,1.0,0.191,Smooth,24.08,0.0
+HYD-087,Latin America,94,64,0.3191,1.469,0.116,Intermittent,71.5,0.1667
+HYD-087,Middle East & Africa,58,37,0.3621,1.568,0.21,Intermittent,8.67,0.4167
+HYD-087,North America,94,33,0.6489,2.848,0.38,Intermittent,26.17,0.6667
+HYD-088,Europe,94,92,0.0213,1.022,0.429,Smooth,55.0,0.0
+HYD-088,India,94,32,0.6596,2.938,0.437,Intermittent,16.92,0.6667
+HYD-088,Latin America,94,91,0.0319,1.033,0.194,Smooth,94.92,0.0
+HYD-088,Middle East & Africa,58,42,0.2759,1.381,0.322,Intermittent,9.33,0.3333
+HYD-088,North America,94,31,0.6702,3.032,0.078,Intermittent,109.83,0.6667
+HYD-089,Asia Pacific,23,23,0.0,1.0,0.148,Smooth,29.83,0.0
+HYD-089,Europe,23,23,0.0,1.0,0.111,Smooth,24.75,0.0
+HYD-089,India,23,20,0.1304,1.15,0.231,Smooth,58.5,0.25
+HYD-089,Latin America,23,22,0.0435,1.045,0.182,Smooth,10.33,0.0833
+HYD-089,Middle East & Africa,23,23,0.0,1.0,0.217,Smooth,27.17,0.0
+HYD-089,North America,23,22,0.0435,1.045,0.124,Smooth,31.08,0.0
+PMP-001,Asia Pacific,93,93,0.0,1.0,0.144,Smooth,27.0,0.0
+PMP-001,Europe,94,91,0.0319,1.033,0.105,Smooth,20.83,0.0833
+PMP-001,India,94,72,0.234,1.306,0.269,Smooth,9.17,0.3333
+PMP-001,Latin America,94,73,0.2234,1.288,0.198,Smooth,14.5,0.1667
+PMP-001,Middle East & Africa,58,57,0.0172,1.018,0.249,Smooth,12.33,0.0
+PMP-001,North America,94,94,0.0,1.0,0.461,Smooth,31.5,0.0
+PMP-002,Asia Pacific,94,89,0.0532,1.056,0.273,Smooth,33.25,0.0
+PMP-002,Europe,94,89,0.0532,1.056,0.193,Smooth,19.5,0.0
+PMP-002,India,94,91,0.0319,1.033,0.219,Smooth,79.58,0.0
+PMP-002,Latin America,94,93,0.0106,1.011,0.288,Smooth,20.67,0.0
+PMP-002,Middle East & Africa,58,39,0.3276,1.487,0.284,Intermittent,7.42,0.3333
+PMP-002,North America,94,94,0.0,1.0,0.103,Smooth,57.5,0.0
+PMP-003,Asia Pacific,94,87,0.0745,1.08,0.149,Smooth,86.5,0.0
+PMP-003,Europe,94,94,0.0,1.0,0.109,Smooth,52.42,0.0
+PMP-003,India,94,93,0.0106,1.011,0.18,Smooth,95.75,0.0
+PMP-003,Latin America,94,94,0.0,1.0,0.148,Smooth,31.83,0.0
+PMP-003,Middle East & Africa,58,56,0.0345,1.036,0.119,Smooth,24.42,0.0833
+PMP-003,North America,94,93,0.0106,1.011,0.131,Smooth,45.75,0.0
+PMP-004,Asia Pacific,94,94,0.0,1.0,0.08,Smooth,72.33,0.0
+PMP-004,Europe,94,91,0.0319,1.033,0.234,Smooth,198.0,0.0
+PMP-004,India,94,94,0.0,1.0,0.111,Smooth,106.67,0.0
+PMP-004,Latin America,94,90,0.0426,1.044,0.219,Smooth,87.0,0.0833
+PMP-004,Middle East & Africa,58,53,0.0862,1.094,0.3,Smooth,62.5,0.0833
+PMP-004,North America,94,90,0.0426,1.044,0.151,Smooth,98.42,0.0
+PMP-005,Asia Pacific,94,94,0.0,1.0,0.131,Smooth,59.25,0.0
+PMP-005,Europe,94,92,0.0213,1.022,0.12,Smooth,55.33,0.0
+PMP-005,India,94,94,0.0,1.0,0.147,Smooth,65.75,0.0
+PMP-005,Latin America,94,74,0.2128,1.27,0.147,Smooth,65.83,0.1667
+PMP-005,Middle East & Africa,58,51,0.1207,1.137,0.567,Erratic,36.5,0.25
+PMP-005,North America,94,76,0.1915,1.237,0.105,Smooth,458.67,0.1667
+PMP-006,Asia Pacific,80,76,0.05,1.053,0.331,Smooth,25.75,0.0833
+PMP-006,Europe,80,58,0.275,1.379,0.289,Intermittent,88.75,0.25
+PMP-006,India,80,59,0.2625,1.356,0.441,Intermittent,29.5,0.25
+PMP-006,Latin America,80,79,0.0125,1.013,0.35,Smooth,25.5,0.0833
+PMP-006,Middle East & Africa,58,57,0.0172,1.018,0.374,Smooth,16.67,0.0
+PMP-006,North America,80,76,0.05,1.053,0.457,Smooth,63.0,0.0
+PMP-007,Asia Pacific,94,94,0.0,1.0,0.241,Smooth,72.67,0.0
+PMP-007,Europe,94,91,0.0319,1.033,0.102,Smooth,48.17,0.0
+PMP-007,India,94,94,0.0,1.0,0.356,Smooth,139.92,0.0
+PMP-007,Latin America,94,91,0.0319,1.033,0.137,Smooth,56.08,0.0
+PMP-007,Middle East & Africa,58,58,0.0,1.0,0.231,Smooth,32.25,0.0
+PMP-007,North America,94,94,0.0,1.0,0.475,Smooth,57.33,0.0
+PMP-008,Asia Pacific,94,71,0.2447,1.324,0.18,Intermittent,78.67,0.25
+PMP-008,Europe,94,90,0.0426,1.044,0.186,Smooth,45.5,0.0
+PMP-008,India,94,72,0.234,1.306,1.349,Erratic,25.42,0.1667
+PMP-008,Latin America,94,93,0.0106,1.011,0.22,Smooth,18.67,0.0
+PMP-008,Middle East & Africa,58,58,0.0,1.0,0.272,Smooth,16.75,0.0
+PMP-008,North America,94,92,0.0213,1.022,0.197,Smooth,43.25,0.0
+PMP-009,Asia Pacific,94,56,0.4043,1.679,0.491,Lumpy,155.83,0.0
+PMP-009,Europe,94,71,0.2447,1.324,0.147,Intermittent,354.17,0.1667
+PMP-009,India,94,94,0.0,1.0,0.144,Smooth,189.67,0.0
+PMP-009,Latin America,94,91,0.0319,1.033,0.213,Smooth,113.92,0.0
+PMP-009,Middle East & Africa,58,56,0.0345,1.036,0.157,Smooth,146.58,0.0833
+PMP-009,North America,94,90,0.0426,1.044,0.127,Smooth,239.75,0.0
+PMP-010,Asia Pacific,94,92,0.0213,1.022,0.148,Smooth,59.58,0.0
+PMP-010,Europe,94,90,0.0426,1.044,0.167,Smooth,93.75,0.0833
+PMP-010,India,94,93,0.0106,1.011,0.167,Smooth,119.58,0.0
+PMP-010,Latin America,94,90,0.0426,1.044,0.172,Smooth,51.33,0.0
+PMP-010,Middle East & Africa,58,45,0.2241,1.289,0.638,Erratic,41.58,0.25
+PMP-010,North America,94,89,0.0532,1.056,0.201,Smooth,38.92,0.0
+PMP-011,Asia Pacific,94,90,0.0426,1.044,0.244,Smooth,39.08,0.0
+PMP-011,Europe,94,94,0.0,1.0,0.182,Smooth,63.58,0.0
+PMP-011,India,94,94,0.0,1.0,0.276,Smooth,21.67,0.0
+PMP-011,Latin America,94,72,0.234,1.306,0.242,Smooth,23.42,0.3333
+PMP-011,Middle East & Africa,58,58,0.0,1.0,0.253,Smooth,14.33,0.0
+PMP-011,North America,94,89,0.0532,1.056,0.172,Smooth,98.0,0.0833
+PMP-012,Asia Pacific,94,34,0.6383,2.765,0.153,Intermittent,39.42,0.6667
+PMP-012,Europe,94,90,0.0426,1.044,0.106,Smooth,97.67,0.0
+PMP-012,India,94,92,0.0213,1.022,0.207,Smooth,46.92,0.0833
+PMP-012,Latin America,94,92,0.0213,1.022,0.199,Smooth,39.75,0.0
+PMP-012,Middle East & Africa,58,19,0.6724,3.053,0.083,Intermittent,20.0,0.6667
+PMP-012,North America,94,73,0.2234,1.288,0.129,Smooth,177.75,0.1667
+PMP-013,Asia Pacific,94,94,0.0,1.0,0.132,Smooth,47.17,0.0
+PMP-013,Europe,94,94,0.0,1.0,0.114,Smooth,34.42,0.0
+PMP-013,India,94,94,0.0,1.0,0.188,Smooth,36.33,0.0
+PMP-013,Latin America,94,91,0.0319,1.033,0.159,Smooth,12.75,0.0833
+PMP-013,Middle East & Africa,58,58,0.0,1.0,0.221,Smooth,14.83,0.0
+PMP-013,North America,94,91,0.0319,1.033,0.155,Smooth,49.92,0.0
+PMP-014,Asia Pacific,68,68,0.0,1.0,0.32,Smooth,49.33,0.0
+PMP-014,Europe,68,53,0.2206,1.283,0.318,Smooth,53.17,0.1667
+PMP-014,India,68,67,0.0147,1.015,0.242,Smooth,26.67,0.0
+PMP-014,Latin America,68,64,0.0588,1.062,0.38,Smooth,38.92,0.0833
+PMP-014,Middle East & Africa,58,58,0.0,1.0,0.337,Smooth,27.67,0.0
+PMP-014,North America,68,66,0.0294,1.03,0.193,Smooth,53.42,0.0833
+PMP-015,Asia Pacific,94,31,0.6702,3.032,0.054,Intermittent,153.92,0.6667
+PMP-015,Europe,94,91,0.0319,1.033,0.09,Smooth,58.83,0.0
+PMP-015,India,94,94,0.0,1.0,0.117,Smooth,189.67,0.0
+PMP-015,Latin America,94,89,0.0532,1.056,0.179,Smooth,44.58,0.0833
+PMP-015,Middle East & Africa,58,58,0.0,1.0,0.155,Smooth,40.83,0.0
+PMP-015,North America,94,92,0.0213,1.022,0.073,Smooth,190.83,0.0
+PMP-016,Asia Pacific,94,90,0.0426,1.044,0.278,Smooth,96.75,0.0
+PMP-016,Europe,94,94,0.0,1.0,0.114,Smooth,63.58,0.0
+PMP-016,India,94,91,0.0319,1.033,0.417,Smooth,52.08,0.0833
+PMP-016,Latin America,94,93,0.0106,1.011,0.135,Smooth,43.42,0.0
+PMP-016,Middle East & Africa,57,57,0.0,1.0,0.205,Smooth,21.67,0.0
+PMP-016,North America,94,94,0.0,1.0,0.096,Smooth,75.33,0.0
+PMP-017,Asia Pacific,39,39,0.0,1.0,0.183,Smooth,84.08,0.0
+PMP-017,Europe,39,38,0.0256,1.026,0.162,Smooth,42.83,0.0
+PMP-017,India,39,13,0.6667,3.0,0.346,Intermittent,5.75,0.75
+PMP-018,Asia Pacific,58,47,0.1897,1.234,0.134,Smooth,61.92,0.1667
+PMP-018,Europe,58,58,0.0,1.0,0.137,Smooth,43.75,0.0
+PMP-018,India,58,58,0.0,1.0,0.109,Smooth,42.5,0.0
+PMP-018,Latin America,58,19,0.6724,3.053,0.086,Intermittent,34.08,0.6667
+PMP-018,Middle East & Africa,58,57,0.0172,1.018,0.191,Smooth,19.42,0.0
+PMP-018,North America,58,58,0.0,1.0,0.122,Smooth,62.08,0.0
+PMP-019,Europe,3,2,0.3333,1.5,0.019,Intermittent,10.33,0.3333
+PMP-019,Middle East & Africa,3,3,0.0,1.0,0.61,Erratic,8.33,0.0
+PMP-019,North America,3,3,0.0,1.0,0.489,Smooth,12.33,0.0
+PMP-021,Asia Pacific,94,93,0.0106,1.011,0.242,Smooth,12.33,0.0833
+PMP-021,Europe,94,90,0.0426,1.044,0.127,Smooth,33.67,0.0833
+PMP-021,India,94,94,0.0,1.0,0.232,Smooth,46.42,0.0
+PMP-021,Latin America,94,94,0.0,1.0,0.229,Smooth,19.92,0.0
+PMP-021,Middle East & Africa,58,58,0.0,1.0,0.254,Smooth,16.33,0.0
+PMP-022,Asia Pacific,94,94,0.0,1.0,0.119,Smooth,47.75,0.0
+PMP-022,India,94,79,0.1596,1.19,0.236,Smooth,9.83,0.8333
+PMP-022,Middle East & Africa,58,58,0.0,1.0,0.161,Smooth,20.5,0.0
+PMP-022,North America,94,94,0.0,1.0,0.221,Smooth,28.33,0.0
+PMP-023,Asia Pacific,94,94,0.0,1.0,0.111,Smooth,68.83,0.0
+PMP-023,Europe,94,94,0.0,1.0,0.179,Smooth,27.25,0.0
+PMP-023,India,94,94,0.0,1.0,0.171,Smooth,57.67,0.0
+PMP-023,Latin America,94,94,0.0,1.0,0.252,Smooth,48.25,0.0
+PMP-023,Middle East & Africa,58,58,0.0,1.0,0.146,Smooth,23.08,0.0
+PMP-023,North America,94,94,0.0,1.0,0.361,Smooth,32.33,0.0
+PMP-024,Asia Pacific,94,94,0.0,1.0,0.154,Smooth,26.5,0.0
+PMP-024,Latin America,94,94,0.0,1.0,0.161,Smooth,82.83,0.0
+PMP-024,Middle East & Africa,58,52,0.1034,1.115,0.281,Smooth,25.08,0.0833
+PMP-024,North America,94,89,0.0532,1.056,0.315,Smooth,70.83,0.0
+PMP-025,Europe,94,90,0.0426,1.044,0.385,Smooth,80.0,0.0833
+PMP-025,India,94,94,0.0,1.0,0.127,Smooth,74.83,0.0
+PMP-025,Latin America,94,94,0.0,1.0,0.158,Smooth,68.67,0.0
+PMP-025,Middle East & Africa,58,58,0.0,1.0,0.531,Erratic,46.83,0.0
+PMP-025,North America,94,94,0.0,1.0,0.329,Smooth,43.83,0.0
+PMP-026,Asia Pacific,55,55,0.0,1.0,0.176,Smooth,46.0,0.0
+PMP-026,Europe,55,54,0.0182,1.019,0.491,Erratic,43.08,0.0
+PMP-026,India,55,55,0.0,1.0,0.14,Smooth,39.58,0.0
+PMP-026,Latin America,55,53,0.0364,1.038,0.106,Smooth,32.75,0.0
+PMP-026,Middle East & Africa,55,54,0.0182,1.019,0.232,Smooth,15.92,0.0
+PMP-026,North America,55,55,0.0,1.0,0.128,Smooth,58.08,0.0
+PMP-027,Europe,94,94,0.0,1.0,0.126,Smooth,54.42,0.0
+PMP-027,India,94,94,0.0,1.0,0.123,Smooth,73.58,0.0
+PMP-027,Latin America,94,94,0.0,1.0,0.137,Smooth,60.75,0.0
+PMP-027,Middle East & Africa,58,58,0.0,1.0,0.22,Smooth,31.08,0.0
+PMP-027,North America,94,94,0.0,1.0,0.152,Smooth,65.42,0.0
+PMP-028,Asia Pacific,94,73,0.2234,1.288,0.154,Smooth,130.25,0.0833
+PMP-028,Europe,94,94,0.0,1.0,0.091,Smooth,68.25,0.0
+PMP-028,Latin America,94,91,0.0319,1.033,0.334,Smooth,80.08,0.0
+PMP-028,Middle East & Africa,58,58,0.0,1.0,0.253,Smooth,32.42,0.0
+PMP-028,North America,94,33,0.6489,2.848,0.841,Lumpy,108.83,0.6667
+PMP-029,Asia Pacific,49,47,0.0408,1.043,0.133,Smooth,52.17,0.0
+PMP-029,India,49,49,0.0,1.0,0.333,Smooth,44.83,0.0
+PMP-029,Latin America,49,48,0.0204,1.021,0.42,Smooth,40.0,0.0833
+PMP-029,Middle East & Africa,49,49,0.0,1.0,0.191,Smooth,25.92,0.0
+PMP-030,Asia Pacific,94,31,0.6702,3.032,0.135,Intermittent,60.42,0.6667
+PMP-030,Europe,94,94,0.0,1.0,0.119,Smooth,45.83,0.0
+PMP-030,Latin America,94,94,0.0,1.0,0.331,Smooth,56.0,0.0
+PMP-030,Middle East & Africa,58,53,0.0862,1.094,0.4,Smooth,22.42,0.0833
+PMP-031,Asia Pacific,49,49,0.0,1.0,0.211,Smooth,65.33,0.0
+PMP-031,Europe,49,16,0.6735,3.062,0.157,Intermittent,125.5,0.6667
+PMP-031,India,49,49,0.0,1.0,0.158,Smooth,41.83,0.0
+PMP-031,Latin America,49,49,0.0,1.0,0.138,Smooth,90.67,0.0
+PMP-031,Middle East & Africa,49,49,0.0,1.0,0.207,Smooth,36.17,0.0
+PMP-031,North America,49,38,0.2245,1.289,0.196,Smooth,93.75,0.1667
+PMP-032,Europe,94,89,0.0532,1.056,0.34,Smooth,72.83,0.0
+PMP-032,India,94,94,0.0,1.0,0.138,Smooth,50.67,0.0
+PMP-032,Latin America,94,89,0.0532,1.056,0.155,Smooth,41.75,0.0833
+PMP-032,Middle East & Africa,58,19,0.6724,3.053,0.112,Intermittent,22.83,0.6667
+PMP-032,North America,94,91,0.0319,1.033,0.126,Smooth,47.5,0.0
+PMP-033,Asia Pacific,94,94,0.0,1.0,0.093,Smooth,19.58,0.0
+PMP-033,India,94,88,0.0638,1.068,0.286,Smooth,54.83,0.0833
+PMP-033,Middle East & Africa,58,56,0.0345,1.036,0.193,Smooth,15.67,0.0833
+PMP-033,North America,94,94,0.0,1.0,0.115,Smooth,48.17,0.0
+PMP-034,Europe,94,66,0.2979,1.424,0.083,Intermittent,50.25,0.4167
+PMP-034,India,94,94,0.0,1.0,0.179,Smooth,84.17,0.0
+PMP-034,Middle East & Africa,58,55,0.0517,1.055,0.214,Smooth,12.25,0.0833
+PMP-034,North America,94,92,0.0213,1.022,0.117,Smooth,56.17,0.0
+PMP-035,Asia Pacific,94,94,0.0,1.0,0.104,Smooth,45.08,0.0
+PMP-035,Europe,94,94,0.0,1.0,0.097,Smooth,35.67,0.0
+PMP-035,India,94,87,0.0745,1.08,0.174,Smooth,32.08,0.0833
+PMP-035,Latin America,94,89,0.0532,1.056,0.43,Smooth,44.92,0.0833
+PMP-035,Middle East & Africa,58,46,0.2069,1.261,0.224,Smooth,40.17,0.3333
+PMP-035,North America,94,94,0.0,1.0,0.112,Smooth,65.42,0.0
+PMP-036,Asia Pacific,94,91,0.0319,1.033,0.102,Smooth,45.92,0.0833
+PMP-036,Europe,94,94,0.0,1.0,0.167,Smooth,71.25,0.0
+PMP-036,India,94,94,0.0,1.0,0.209,Smooth,22.33,0.0
+PMP-036,Latin America,94,94,0.0,1.0,0.139,Smooth,123.42,0.0
+PMP-036,North America,94,89,0.0532,1.056,0.358,Smooth,63.83,0.0833
+PMP-037,Asia Pacific,94,94,0.0,1.0,0.587,Erratic,28.08,0.0
+PMP-037,Europe,94,90,0.0426,1.044,0.09,Smooth,47.42,0.0833
+PMP-037,India,94,33,0.6489,2.848,0.183,Intermittent,113.75,0.6667
+PMP-037,Latin America,94,88,0.0638,1.068,0.111,Smooth,32.83,0.0
+PMP-037,Middle East & Africa,58,43,0.2586,1.349,0.207,Intermittent,14.5,0.3333
+PMP-038,Asia Pacific,77,75,0.026,1.027,0.329,Smooth,77.75,0.0
+PMP-038,Europe,77,55,0.2857,1.4,0.489,Intermittent,92.75,0.3333
+PMP-038,India,77,77,0.0,1.0,0.443,Smooth,63.5,0.0
+PMP-038,Middle East & Africa,58,57,0.0172,1.018,0.375,Smooth,19.67,0.0
+PMP-039,Europe,57,19,0.6667,3.0,0.214,Intermittent,45.0,0.6667
+PMP-039,Latin America,57,57,0.0,1.0,0.273,Smooth,53.08,0.0
+PMP-039,Middle East & Africa,57,50,0.1228,1.14,0.34,Smooth,10.75,0.0
+PMP-039,North America,57,46,0.193,1.239,0.264,Smooth,63.42,0.1667
+PMP-040,Asia Pacific,93,93,0.0,1.0,0.172,Smooth,56.75,0.0
+PMP-040,Europe,94,92,0.0213,1.022,0.167,Smooth,34.08,0.0833
+PMP-040,India,94,67,0.2872,1.403,0.991,Lumpy,16.17,0.0
+PMP-040,Latin America,94,90,0.0426,1.044,0.166,Smooth,87.58,0.0
+PMP-040,Middle East & Africa,58,50,0.1379,1.16,0.422,Smooth,15.17,0.0
+PMP-040,North America,94,94,0.0,1.0,0.129,Smooth,41.33,0.0
+PMP-041,Asia Pacific,94,73,0.2234,1.288,0.185,Smooth,32.25,0.1667
+PMP-041,India,94,72,0.234,1.306,0.262,Smooth,73.17,0.25
+PMP-041,Latin America,94,94,0.0,1.0,0.135,Smooth,37.92,0.0
+PMP-041,Middle East & Africa,58,52,0.1034,1.115,0.435,Smooth,21.17,0.0833
+PMP-041,North America,94,94,0.0,1.0,0.167,Smooth,34.75,0.0
+PMP-042,Asia Pacific,94,94,0.0,1.0,0.222,Smooth,53.67,0.0
+PMP-042,Europe,94,94,0.0,1.0,0.149,Smooth,38.17,0.0
+PMP-042,Latin America,94,92,0.0213,1.022,0.276,Smooth,32.08,0.0
+PMP-042,Middle East & Africa,58,44,0.2414,1.318,0.271,Smooth,16.17,0.1667
+PMP-043,Asia Pacific,64,64,0.0,1.0,0.087,Smooth,61.92,0.0
+PMP-043,Europe,64,48,0.25,1.333,0.118,Intermittent,109.33,0.3333
+PMP-043,India,64,64,0.0,1.0,0.208,Smooth,37.5,0.0
+PMP-043,Latin America,64,64,0.0,1.0,0.126,Smooth,49.08,0.0
+PMP-043,Middle East & Africa,58,58,0.0,1.0,0.22,Smooth,45.58,0.0
+PMP-043,North America,64,63,0.0156,1.016,0.248,Smooth,69.42,0.0833
+PMP-044,Asia Pacific,94,94,0.0,1.0,0.183,Smooth,35.92,0.0
+PMP-044,Europe,94,94,0.0,1.0,0.15,Smooth,43.83,0.0
+PMP-044,India,94,94,0.0,1.0,0.201,Smooth,82.25,0.0
+PMP-044,Latin America,94,94,0.0,1.0,0.165,Smooth,43.92,0.0
+PMP-044,Middle East & Africa,58,58,0.0,1.0,0.809,Erratic,21.75,0.0
+PMP-045,Asia Pacific,94,34,0.6383,2.765,0.112,Intermittent,71.67,0.5833
+PMP-045,India,94,93,0.0106,1.011,0.385,Smooth,32.0,0.0
+PMP-045,Latin America,94,91,0.0319,1.033,0.218,Smooth,48.75,0.0
+PMP-045,Middle East & Africa,58,44,0.2414,1.318,0.214,Smooth,30.17,0.1667
+PMP-045,North America,94,31,0.6702,3.032,0.083,Intermittent,46.33,0.6667
+PMP-046,Asia Pacific,94,90,0.0426,1.044,0.334,Smooth,43.33,0.0
+PMP-046,Europe,94,91,0.0319,1.033,0.16,Smooth,40.25,0.0833
+PMP-046,India,93,92,0.0108,1.011,0.324,Smooth,43.67,0.0
+PMP-046,Middle East & Africa,58,58,0.0,1.0,0.156,Smooth,17.17,0.0
+PMP-046,North America,94,90,0.0426,1.044,0.15,Smooth,23.83,0.0
+PMP-047,Asia Pacific,94,94,0.0,1.0,0.134,Smooth,31.17,0.0
+PMP-047,Europe,94,94,0.0,1.0,0.304,Smooth,55.0,0.0
+PMP-047,India,94,94,0.0,1.0,0.156,Smooth,37.17,0.0
+PMP-047,Latin America,94,94,0.0,1.0,0.456,Smooth,39.25,0.0
+PMP-047,Middle East & Africa,58,58,0.0,1.0,1.601,Erratic,18.5,0.0
+PMP-047,North America,94,91,0.0319,1.033,0.142,Smooth,63.83,0.0833
+PMP-048,Asia Pacific,94,94,0.0,1.0,0.128,Smooth,25.25,0.0
+PMP-048,Europe,94,93,0.0106,1.011,0.105,Smooth,69.33,0.0
+PMP-048,India,94,90,0.0426,1.044,0.365,Smooth,51.58,0.0833
+PMP-048,Latin America,94,94,0.0,1.0,0.177,Smooth,34.42,0.0
+PMP-048,Middle East & Africa,58,58,0.0,1.0,0.161,Smooth,19.42,0.0
+PMP-048,North America,94,90,0.0426,1.044,0.102,Smooth,81.75,0.0833
+PMP-049,Asia Pacific,94,94,0.0,1.0,0.13,Smooth,28.33,0.0
+PMP-049,India,94,94,0.0,1.0,0.219,Smooth,50.83,0.0
+PMP-049,Latin America,94,94,0.0,1.0,0.144,Smooth,63.33,0.0
+PMP-049,Middle East & Africa,58,58,0.0,1.0,0.174,Smooth,28.25,0.0
+PMP-050,Asia Pacific,94,94,0.0,1.0,0.207,Smooth,34.42,0.0
+PMP-050,Europe,94,94,0.0,1.0,0.166,Smooth,28.92,0.0
+PMP-050,India,94,91,0.0319,1.033,0.392,Smooth,42.75,0.0
+PMP-050,Latin America,94,74,0.2128,1.27,0.236,Smooth,38.5,0.1667
+PMP-050,Middle East & Africa,58,20,0.6552,2.9,0.193,Intermittent,27.83,0.6667
+PMP-050,North America,94,94,0.0,1.0,0.232,Smooth,30.0,0.0
+PMP-051,Asia Pacific,94,94,0.0,1.0,0.121,Smooth,29.83,0.0
+PMP-051,Europe,94,92,0.0213,1.022,0.191,Smooth,34.25,0.0
+PMP-051,India,94,31,0.6702,3.032,0.11,Intermittent,41.67,0.6667
+PMP-051,Middle East & Africa,58,47,0.1897,1.234,0.331,Smooth,11.33,0.1667
+PMP-051,North America,94,91,0.0319,1.033,0.104,Smooth,38.58,0.0
+PMP-052,Asia Pacific,94,35,0.6277,2.686,0.208,Intermittent,32.25,0.6667
+PMP-052,Europe,94,89,0.0532,1.056,0.354,Smooth,66.67,0.0
+PMP-052,India,94,93,0.0106,1.011,0.477,Smooth,34.92,0.0
+PMP-052,Latin America,94,77,0.1809,1.221,0.22,Smooth,121.42,0.1667
+PMP-052,Middle East & Africa,58,58,0.0,1.0,0.268,Smooth,56.5,0.0
+PMP-052,North America,94,94,0.0,1.0,0.139,Smooth,47.25,0.0
+PMP-053,Europe,94,65,0.3085,1.446,0.419,Intermittent,125.25,0.25
+PMP-053,India,94,90,0.0426,1.044,1.094,Erratic,65.42,0.0833
+PMP-053,Latin America,94,34,0.6383,2.765,0.144,Intermittent,67.25,0.5833
+PMP-053,Middle East & Africa,58,58,0.0,1.0,0.192,Smooth,20.58,0.0
+PMP-053,North America,94,33,0.6489,2.848,0.16,Intermittent,35.75,0.6667
+PMP-054,Europe,94,94,0.0,1.0,0.116,Smooth,89.83,0.0
+PMP-054,India,94,94,0.0,1.0,0.126,Smooth,47.5,0.0
+PMP-054,Middle East & Africa,58,54,0.069,1.074,0.218,Smooth,9.58,0.0833
+PMP-054,North America,94,71,0.2447,1.324,0.118,Intermittent,71.08,0.25
+PMP-055,Asia Pacific,94,94,0.0,1.0,0.212,Smooth,76.58,0.0
+PMP-055,Europe,94,32,0.6596,2.938,0.15,Intermittent,30.92,0.6667
+PMP-055,Latin America,94,94,0.0,1.0,0.358,Smooth,25.0,0.0
+PMP-055,Middle East & Africa,58,55,0.0517,1.055,0.197,Smooth,42.0,0.0
+PMP-056,Asia Pacific,94,30,0.6809,3.133,0.1,Intermittent,31.58,0.6667
+PMP-056,Europe,94,94,0.0,1.0,0.126,Smooth,66.08,0.0
+PMP-056,Latin America,94,94,0.0,1.0,0.141,Smooth,51.33,0.0
+PMP-056,North America,94,90,0.0426,1.044,0.278,Smooth,85.17,0.0833
+PMP-057,Asia Pacific,94,89,0.0532,1.056,0.082,Smooth,29.5,0.0833
+PMP-057,Europe,94,93,0.0106,1.011,0.242,Smooth,120.25,0.0
+PMP-057,India,94,94,0.0,1.0,0.149,Smooth,37.58,0.0
+PMP-057,Latin America,94,94,0.0,1.0,0.637,Erratic,24.67,0.0
+PMP-057,Middle East & Africa,58,55,0.0517,1.055,0.217,Smooth,15.83,0.0833
+PMP-057,North America,94,94,0.0,1.0,0.197,Smooth,42.58,0.0
+PMP-058,Asia Pacific,94,67,0.2872,1.403,0.135,Intermittent,33.08,0.4167
+PMP-058,Europe,94,94,0.0,1.0,0.15,Smooth,70.33,0.0
+PMP-058,India,94,94,0.0,1.0,0.156,Smooth,72.25,0.0
+PMP-058,Latin America,94,94,0.0,1.0,0.265,Smooth,64.83,0.0
+PMP-058,Middle East & Africa,58,20,0.6552,2.9,0.265,Intermittent,14.58,0.6667
+PMP-058,North America,94,32,0.6596,2.938,0.093,Intermittent,80.25,0.6667
+PMP-059,Asia Pacific,94,94,0.0,1.0,0.146,Smooth,46.25,0.0
+PMP-059,Europe,94,75,0.2021,1.253,0.162,Smooth,80.0,0.0833
+PMP-059,India,94,90,0.0426,1.044,0.468,Smooth,51.17,0.0
+PMP-059,Latin America,94,90,0.0426,1.044,0.123,Smooth,28.33,0.0833
+PMP-059,Middle East & Africa,58,47,0.1897,1.234,0.204,Smooth,26.17,0.1667
+PMP-059,North America,94,94,0.0,1.0,0.16,Smooth,35.17,0.0
+PMP-060,Asia Pacific,94,94,0.0,1.0,0.103,Smooth,109.58,0.0
+PMP-060,Europe,94,91,0.0319,1.033,0.089,Smooth,57.58,0.0
+PMP-060,Latin America,94,94,0.0,1.0,0.297,Smooth,52.75,0.0
+PMP-060,Middle East & Africa,58,20,0.6552,2.9,0.138,Intermittent,26.08,0.5833
+PMP-061,Asia Pacific,94,94,0.0,1.0,0.113,Smooth,41.33,0.0
+PMP-061,Europe,94,69,0.266,1.362,0.145,Intermittent,31.92,0.4167
+PMP-061,India,94,94,0.0,1.0,0.133,Smooth,76.25,0.0
+PMP-061,Latin America,94,91,0.0319,1.033,0.18,Smooth,51.17,0.0833
+PMP-061,Middle East & Africa,58,58,0.0,1.0,0.194,Smooth,30.08,0.0
+PMP-061,North America,94,91,0.0319,1.033,0.117,Smooth,42.42,0.0
+PMP-062,Asia Pacific,64,49,0.2344,1.306,0.143,Smooth,74.0,0.25
+PMP-062,Europe,64,64,0.0,1.0,0.153,Smooth,47.58,0.0
+PMP-062,India,64,49,0.2344,1.306,0.182,Smooth,62.0,0.3333
+PMP-062,Latin America,64,64,0.0,1.0,0.27,Smooth,53.0,0.0
+PMP-062,Middle East & Africa,58,58,0.0,1.0,0.212,Smooth,45.67,0.0
+PMP-062,North America,64,64,0.0,1.0,0.12,Smooth,31.17,0.0
+PMP-063,Asia Pacific,94,94,0.0,1.0,0.151,Smooth,48.5,0.0
+PMP-063,Europe,94,94,0.0,1.0,0.31,Smooth,70.42,0.0
+PMP-063,India,94,94,0.0,1.0,0.302,Smooth,53.0,0.0
+PMP-063,Latin America,94,89,0.0532,1.056,0.191,Smooth,49.08,0.0
+PMP-063,Middle East & Africa,58,57,0.0172,1.018,0.261,Smooth,35.0,0.0
+PMP-063,North America,94,90,0.0426,1.044,0.287,Smooth,35.33,0.0
+PMP-064,Asia Pacific,94,94,0.0,1.0,0.118,Smooth,36.75,0.0
+PMP-064,Europe,94,33,0.6489,2.848,0.122,Intermittent,71.58,0.6667
+PMP-064,India,94,90,0.0426,1.044,0.146,Smooth,14.42,0.0
+PMP-064,Middle East & Africa,58,56,0.0345,1.036,0.15,Smooth,19.25,0.0833
+PMP-064,North America,94,91,0.0319,1.033,0.241,Smooth,25.67,0.1667
+PMP-065,India,94,90,0.0426,1.044,0.137,Smooth,52.33,0.0833
+PMP-065,Latin America,94,94,0.0,1.0,0.116,Smooth,57.5,0.0
+PMP-065,Middle East & Africa,58,57,0.0172,1.018,0.216,Smooth,17.67,0.0
+PMP-065,North America,94,94,0.0,1.0,0.222,Smooth,77.42,0.0
+PMP-066,Asia Pacific,94,94,0.0,1.0,0.109,Smooth,48.0,0.0
+PMP-066,Europe,94,32,0.6596,2.938,0.063,Intermittent,75.25,0.6667
+PMP-066,India,94,89,0.0532,1.056,0.908,Erratic,91.67,0.0
+PMP-066,Latin America,94,94,0.0,1.0,0.163,Smooth,73.0,0.0
+PMP-066,Middle East & Africa,58,58,0.0,1.0,0.209,Smooth,20.25,0.0
+PMP-066,North America,94,94,0.0,1.0,0.114,Smooth,63.42,0.0
+PMP-067,Asia Pacific,94,94,0.0,1.0,0.137,Smooth,71.33,0.0
+PMP-067,Latin America,94,94,0.0,1.0,0.12,Smooth,31.5,0.0
+PMP-067,Middle East & Africa,58,53,0.0862,1.094,0.25,Smooth,18.58,0.0833
+PMP-067,North America,94,94,0.0,1.0,0.181,Smooth,46.25,0.0
+PMP-068,Asia Pacific,94,75,0.2021,1.253,0.142,Smooth,63.25,0.0833
+PMP-068,Europe,94,71,0.2447,1.324,0.563,Lumpy,39.0,0.4167
+PMP-068,India,94,94,0.0,1.0,0.168,Smooth,37.33,0.0
+PMP-068,Latin America,94,74,0.2128,1.27,0.166,Smooth,125.0,0.25
+PMP-068,North America,94,94,0.0,1.0,0.208,Smooth,47.75,0.0
+PMP-069,Asia Pacific,83,83,0.0,1.0,0.406,Smooth,40.25,0.0
+PMP-069,Europe,83,78,0.0602,1.064,0.301,Smooth,50.75,0.0833
+PMP-069,India,83,75,0.0964,1.107,0.668,Erratic,54.75,0.0833
+PMP-069,Latin America,83,81,0.0241,1.025,0.406,Smooth,78.92,0.0
+PMP-069,Middle East & Africa,58,57,0.0172,1.018,0.271,Smooth,30.33,0.0
+PMP-070,Asia Pacific,52,51,0.0192,1.02,0.33,Smooth,112.33,0.0833
+PMP-070,India,52,39,0.25,1.333,0.299,Intermittent,97.08,0.25
+PMP-070,Latin America,52,52,0.0,1.0,0.23,Smooth,34.83,0.0
+PMP-070,Middle East & Africa,52,51,0.0192,1.02,0.293,Smooth,28.17,0.0
+PMP-071,Europe,64,63,0.0156,1.016,0.352,Smooth,53.67,0.0
+PMP-071,India,64,63,0.0156,1.016,0.273,Smooth,62.08,0.0
+PMP-071,Latin America,64,64,0.0,1.0,0.549,Erratic,121.75,0.0
+PMP-071,Middle East & Africa,58,20,0.6552,2.9,0.325,Intermittent,15.92,0.6667
+PMP-071,North America,64,64,0.0,1.0,0.435,Smooth,67.67,0.0
+PMP-072,Asia Pacific,52,19,0.6346,2.737,0.2,Intermittent,49.92,0.6667
+PMP-072,Europe,52,51,0.0192,1.02,0.279,Smooth,23.92,0.0
+PMP-072,India,52,51,0.0192,1.02,0.282,Smooth,51.0,0.0
+PMP-072,Latin America,52,48,0.0769,1.083,0.407,Smooth,80.5,0.0
+PMP-072,Middle East & Africa,52,52,0.0,1.0,0.356,Smooth,51.67,0.0
+PMP-072,North America,52,51,0.0192,1.02,0.323,Smooth,118.0,0.0
+PMP-073,Asia Pacific,35,32,0.0857,1.094,0.294,Smooth,36.17,0.0
+PMP-073,India,35,11,0.6857,3.182,0.16,Intermittent,29.58,0.6667
+PMP-073,Middle East & Africa,35,24,0.3143,1.458,0.359,Intermittent,34.58,0.1667
+PMP-073,North America,35,35,0.0,1.0,0.379,Smooth,59.58,0.0
+PMP-074,Asia Pacific,94,91,0.0319,1.033,0.394,Smooth,48.67,0.0
+PMP-074,India,94,62,0.3404,1.516,0.394,Intermittent,131.83,0.0
+PMP-074,Latin America,94,32,0.6596,2.938,0.163,Intermittent,66.67,0.6667
+PMP-074,North America,94,91,0.0319,1.033,0.299,Smooth,73.25,0.0
+PMP-075,Asia Pacific,94,94,0.0,1.0,0.105,Smooth,66.42,0.0
+PMP-075,Europe,94,94,0.0,1.0,0.129,Smooth,73.17,0.0
+PMP-075,India,94,94,0.0,1.0,0.111,Smooth,53.33,0.0
+PMP-075,Latin America,94,94,0.0,1.0,0.231,Smooth,34.08,0.0
+PMP-075,Middle East & Africa,58,20,0.6552,2.9,0.158,Intermittent,11.92,0.6667
+PMP-075,North America,94,94,0.0,1.0,0.118,Smooth,54.33,0.0
+PMP-076,India,94,82,0.1277,1.146,0.156,Smooth,0.0,1.0
+PMP-076,Latin America,94,94,0.0,1.0,0.124,Smooth,25.58,0.0
+PMP-076,Middle East & Africa,58,50,0.1379,1.16,0.354,Smooth,30.83,0.25
+PMP-076,North America,94,94,0.0,1.0,0.072,Smooth,65.0,0.0
+PMP-077,Asia Pacific,94,94,0.0,1.0,0.139,Smooth,78.5,0.0
+PMP-077,Europe,94,90,0.0426,1.044,0.18,Smooth,85.83,0.0
+PMP-077,Latin America,94,94,0.0,1.0,0.191,Smooth,43.17,0.0
+PMP-077,Middle East & Africa,58,58,0.0,1.0,0.139,Smooth,34.83,0.0
+PMP-077,North America,94,94,0.0,1.0,0.248,Smooth,40.08,0.0
+PMP-078,Asia Pacific,94,94,0.0,1.0,0.278,Smooth,27.5,0.0
+PMP-078,Europe,94,34,0.6383,2.765,0.187,Intermittent,57.67,0.5833
+PMP-078,Latin America,94,92,0.0213,1.022,0.116,Smooth,53.0,0.0
+PMP-078,Middle East & Africa,58,58,0.0,1.0,0.135,Smooth,23.33,0.0
+PMP-079,Asia Pacific,94,94,0.0,1.0,0.127,Smooth,48.42,0.0
+PMP-079,Europe,94,89,0.0532,1.056,0.109,Smooth,52.33,0.0833
+PMP-079,Latin America,94,75,0.2021,1.253,0.198,Smooth,68.83,0.1667
+PMP-079,Middle East & Africa,58,19,0.6724,3.053,0.232,Intermittent,30.25,0.6667
+PMP-079,North America,94,94,0.0,1.0,0.102,Smooth,52.83,0.0
+PMP-080,Asia Pacific,94,92,0.0213,1.022,0.107,Smooth,47.25,0.0833
+PMP-080,India,94,94,0.0,1.0,0.154,Smooth,54.08,0.0
+PMP-080,Latin America,94,94,0.0,1.0,0.165,Smooth,43.25,0.0
+PMP-080,North America,94,94,0.0,1.0,0.131,Smooth,34.92,0.0
+PMP-081,Asia Pacific,94,94,0.0,1.0,0.351,Smooth,56.17,0.0
+PMP-081,Europe,94,94,0.0,1.0,0.169,Smooth,82.08,0.0
+PMP-081,India,94,31,0.6702,3.032,0.128,Intermittent,23.92,0.6667
+PMP-081,Latin America,94,89,0.0532,1.056,0.315,Smooth,87.0,0.0833
+PMP-081,Middle East & Africa,58,58,0.0,1.0,0.275,Smooth,24.08,0.0
+PMP-081,North America,94,94,0.0,1.0,0.18,Smooth,44.83,0.0
+PMP-082,Asia Pacific,94,94,0.0,1.0,0.093,Smooth,34.5,0.0
+PMP-082,Europe,94,73,0.2234,1.288,0.223,Smooth,72.33,0.1667
+PMP-082,India,94,92,0.0213,1.022,0.225,Smooth,48.33,0.0
+PMP-082,Latin America,94,94,0.0,1.0,0.223,Smooth,60.92,0.0
+PMP-082,Middle East & Africa,58,58,0.0,1.0,0.204,Smooth,18.25,0.0
+PMP-082,North America,94,92,0.0213,1.022,0.396,Smooth,65.17,0.0
+PMP-083,Asia Pacific,94,90,0.0426,1.044,0.239,Smooth,84.0,0.0833
+PMP-083,Europe,94,88,0.0638,1.068,0.094,Smooth,96.42,0.0
+PMP-083,India,94,92,0.0213,1.022,0.191,Smooth,45.58,0.0
+PMP-083,Latin America,94,58,0.383,1.621,0.386,Intermittent,82.67,0.0
+PMP-083,North America,94,94,0.0,1.0,0.149,Smooth,46.92,0.0
+PMP-084,Asia Pacific,94,94,0.0,1.0,0.081,Smooth,78.67,0.0
+PMP-084,Europe,94,91,0.0319,1.033,0.125,Smooth,50.5,0.0
+PMP-084,Latin America,94,94,0.0,1.0,0.217,Smooth,35.83,0.0
+PMP-084,North America,94,94,0.0,1.0,0.198,Smooth,52.5,0.0
+PMP-085,Asia Pacific,94,94,0.0,1.0,0.099,Smooth,58.75,0.0
+PMP-085,Europe,94,94,0.0,1.0,0.095,Smooth,27.58,0.0
+PMP-085,India,94,92,0.0213,1.022,0.243,Smooth,119.58,0.0
+PMP-085,Latin America,94,88,0.0638,1.068,0.155,Smooth,41.17,0.0833
+PMP-085,Middle East & Africa,58,44,0.2414,1.318,0.23,Smooth,56.25,0.25
+PMP-085,North America,94,31,0.6702,3.032,0.056,Intermittent,38.08,0.6667
+PMP-086,Asia Pacific,41,41,0.0,1.0,0.169,Smooth,36.17,0.0
+PMP-086,Europe,41,41,0.0,1.0,0.114,Smooth,61.17,0.0
+PMP-086,India,41,38,0.0732,1.079,0.132,Smooth,52.08,0.0833
+PMP-086,Latin America,41,13,0.6829,3.154,0.198,Intermittent,45.75,0.6667
+PMP-087,Asia Pacific,94,94,0.0,1.0,0.155,Smooth,44.0,0.0
+PMP-087,Europe,94,94,0.0,1.0,0.141,Smooth,34.42,0.0
+PMP-087,Latin America,94,94,0.0,1.0,0.158,Smooth,102.5,0.0
+PMP-087,Middle East & Africa,58,57,0.0172,1.018,0.161,Smooth,13.58,0.0
+PMP-087,North America,94,94,0.0,1.0,0.062,Smooth,55.75,0.0
+PTC-001,Asia Pacific,94,86,0.0851,1.093,0.283,Smooth,6.58,0.0833
+PTC-001,Europe,94,90,0.0426,1.044,0.143,Smooth,26.33,0.0833
+PTC-001,India,94,89,0.0532,1.056,0.259,Smooth,7.58,0.0833
+PTC-001,Latin America,94,68,0.2766,1.382,0.196,Intermittent,15.42,0.3333
+PTC-001,Middle East & Africa,58,58,0.0,1.0,0.23,Smooth,12.42,0.0
+PTC-001,North America,94,91,0.0319,1.033,0.205,Smooth,10.5,0.0
+PTC-002,Asia Pacific,94,94,0.0,1.0,0.382,Smooth,73.08,0.0
+PTC-002,Europe,94,90,0.0426,1.044,0.134,Smooth,39.58,0.0
+PTC-002,India,94,93,0.0106,1.011,0.196,Smooth,49.58,0.0
+PTC-002,Latin America,94,88,0.0638,1.068,0.152,Smooth,37.58,0.0833
+PTC-002,Middle East & Africa,58,58,0.0,1.0,0.2,Smooth,22.0,0.0
+PTC-002,North America,94,62,0.3404,1.516,0.171,Intermittent,0.0,1.0
+PTC-003,Asia Pacific,94,89,0.0532,1.056,0.268,Smooth,61.58,0.0833
+PTC-003,Europe,94,79,0.1596,1.19,0.083,Smooth,0.0,1.0
+PTC-003,India,94,91,0.0319,1.033,0.367,Smooth,61.58,0.0
+PTC-003,Latin America,94,94,0.0,1.0,0.187,Smooth,19.75,0.0
+PTC-003,Middle East & Africa,58,58,0.0,1.0,0.182,Smooth,42.0,0.0
+PTC-003,North America,94,93,0.0106,1.011,0.145,Smooth,56.25,0.0
+PTC-004,Asia Pacific,94,30,0.6809,3.133,0.13,Intermittent,31.25,0.6667
+PTC-004,Europe,94,94,0.0,1.0,0.154,Smooth,52.75,0.0
+PTC-004,India,94,92,0.0213,1.022,0.601,Erratic,23.08,0.0
+PTC-004,Latin America,94,91,0.0319,1.033,0.183,Smooth,18.5,0.0
+PTC-004,Middle East & Africa,58,56,0.0345,1.036,0.544,Erratic,18.17,0.0
+PTC-004,North America,94,89,0.0532,1.056,0.2,Smooth,33.08,0.0833
+PTC-005,Asia Pacific,94,94,0.0,1.0,0.262,Smooth,54.83,0.0
+PTC-005,Europe,94,91,0.0319,1.033,0.123,Smooth,42.0,0.0
+PTC-005,India,94,70,0.2553,1.343,0.113,Intermittent,102.75,0.25
+PTC-005,Latin America,94,89,0.0532,1.056,0.24,Smooth,7.67,0.0833
+PTC-005,Middle East & Africa,58,55,0.0517,1.055,0.161,Smooth,48.17,0.0
+PTC-005,North America,94,94,0.0,1.0,0.131,Smooth,100.17,0.0
+PTC-006,Asia Pacific,94,92,0.0213,1.022,0.297,Smooth,89.67,0.0
+PTC-006,Europe,94,92,0.0213,1.022,0.121,Smooth,175.67,0.0
+PTC-006,India,94,94,0.0,1.0,0.118,Smooth,245.08,0.0
+PTC-006,Latin America,94,75,0.2021,1.253,0.213,Smooth,34.58,0.1667
+PTC-006,Middle East & Africa,58,45,0.2241,1.289,0.202,Smooth,53.83,0.1667
+PTC-006,North America,94,94,0.0,1.0,0.08,Smooth,112.17,0.0
+PTC-007,Asia Pacific,94,94,0.0,1.0,0.126,Smooth,49.67,0.0
+PTC-007,Europe,94,94,0.0,1.0,0.12,Smooth,40.92,0.0
+PTC-007,India,94,92,0.0213,1.022,0.184,Smooth,34.75,0.0
+PTC-007,Latin America,94,90,0.0426,1.044,0.22,Smooth,16.5,0.0833
+PTC-007,Middle East & Africa,58,58,0.0,1.0,0.202,Smooth,20.0,0.0
+PTC-007,North America,94,80,0.1489,1.175,0.138,Smooth,90.42,0.25
+PTC-008,Asia Pacific,94,94,0.0,1.0,0.132,Smooth,39.25,0.0
+PTC-008,Europe,94,74,0.2128,1.27,0.241,Smooth,39.08,0.4167
+PTC-008,India,94,92,0.0213,1.022,0.182,Smooth,39.17,0.0
+PTC-008,Latin America,94,91,0.0319,1.033,0.133,Smooth,29.83,0.0
+PTC-008,Middle East & Africa,58,58,0.0,1.0,0.225,Smooth,22.0,0.0
+PTC-008,North America,94,90,0.0426,1.044,0.107,Smooth,26.25,0.0833
+PTC-009,Asia Pacific,94,94,0.0,1.0,0.14,Smooth,32.58,0.0
+PTC-009,Europe,94,90,0.0426,1.044,0.164,Smooth,30.75,0.0833
+PTC-009,India,94,89,0.0532,1.056,0.222,Smooth,7.17,0.0833
+PTC-009,Latin America,94,90,0.0426,1.044,0.31,Smooth,24.92,0.0833
+PTC-009,Middle East & Africa,58,58,0.0,1.0,0.191,Smooth,16.08,0.0
+PTC-009,North America,94,92,0.0213,1.022,0.18,Smooth,26.58,0.0
+PTC-010,Asia Pacific,94,90,0.0426,1.044,0.756,Erratic,16.0,0.0833
+PTC-010,Europe,94,68,0.2766,1.382,0.202,Intermittent,13.75,0.25
+PTC-010,India,94,90,0.0426,1.044,0.192,Smooth,11.83,0.0
+PTC-010,Latin America,94,81,0.1383,1.16,0.345,Smooth,2.33,0.1667
+PTC-010,Middle East & Africa,58,52,0.1034,1.115,0.295,Smooth,3.25,0.0
+PTC-010,North America,94,88,0.0638,1.068,0.128,Smooth,9.08,0.0833
+PTC-011,Asia Pacific,94,94,0.0,1.0,0.238,Smooth,197.0,0.0
+PTC-011,Europe,94,90,0.0426,1.044,0.106,Smooth,93.5,0.0833
+PTC-011,India,94,91,0.0319,1.033,0.115,Smooth,83.17,0.0833
+PTC-011,Latin America,94,90,0.0426,1.044,0.353,Smooth,68.58,0.0833
+PTC-011,Middle East & Africa,58,56,0.0345,1.036,0.181,Smooth,74.58,0.0833
+PTC-011,North America,94,90,0.0426,1.044,0.196,Smooth,111.25,0.0833
+PTC-012,Asia Pacific,94,94,0.0,1.0,0.083,Smooth,56.25,0.0
+PTC-012,Europe,94,92,0.0213,1.022,0.322,Smooth,60.67,0.0
+PTC-012,India,94,94,0.0,1.0,0.21,Smooth,53.58,0.0
+PTC-012,Latin America,94,88,0.0638,1.068,0.168,Smooth,12.08,0.0833
+PTC-012,Middle East & Africa,58,58,0.0,1.0,0.275,Smooth,17.0,0.0
+PTC-012,North America,94,32,0.6596,2.938,0.103,Intermittent,49.17,0.6667
+PTC-013,Asia Pacific,94,91,0.0319,1.033,0.082,Smooth,43.67,0.0833
+PTC-013,Europe,94,33,0.6489,2.848,0.163,Intermittent,22.08,0.6667
+PTC-013,India,94,90,0.0426,1.044,0.253,Smooth,40.17,0.0833
+PTC-013,Latin America,94,90,0.0426,1.044,0.215,Smooth,9.42,0.0
+PTC-013,Middle East & Africa,58,42,0.2759,1.381,0.289,Intermittent,8.33,0.1667
+PTC-013,North America,94,94,0.0,1.0,0.15,Smooth,22.33,0.0
+PTC-014,Asia Pacific,94,91,0.0319,1.033,0.27,Smooth,39.67,0.0
+PTC-014,Europe,94,89,0.0532,1.056,0.139,Smooth,41.58,0.0833
+PTC-014,India,94,92,0.0213,1.022,0.196,Smooth,36.17,0.0
+PTC-014,Latin America,94,90,0.0426,1.044,0.212,Smooth,19.25,0.0833
+PTC-014,Middle East & Africa,58,58,0.0,1.0,0.221,Smooth,7.75,0.0
+PTC-014,North America,94,90,0.0426,1.044,0.167,Smooth,20.33,0.0
+PTC-015,Asia Pacific,94,90,0.0426,1.044,0.233,Smooth,47.42,0.0833
+PTC-015,Europe,94,90,0.0426,1.044,0.372,Smooth,31.5,0.0
+PTC-015,India,94,94,0.0,1.0,0.205,Smooth,19.67,0.0
+PTC-015,Latin America,94,79,0.1596,1.19,0.499,Erratic,10.75,0.1667
+PTC-015,Middle East & Africa,58,57,0.0172,1.018,0.436,Smooth,8.17,0.0
+PTC-015,North America,94,89,0.0532,1.056,0.155,Smooth,20.5,0.0833
+PTC-016,Asia Pacific,94,72,0.234,1.306,0.152,Smooth,76.75,0.25
+PTC-016,Europe,94,91,0.0319,1.033,0.245,Smooth,47.25,0.0833
+PTC-016,India,94,90,0.0426,1.044,0.095,Smooth,70.08,0.0
+PTC-016,Latin America,94,94,0.0,1.0,0.163,Smooth,30.17,0.0
+PTC-016,Middle East & Africa,58,45,0.2241,1.289,0.171,Smooth,20.42,0.25
+PTC-016,North America,94,34,0.6383,2.765,0.148,Intermittent,80.33,0.6667
+PTC-017,Asia Pacific,94,32,0.6596,2.938,0.092,Intermittent,57.33,0.6667
+PTC-017,Europe,94,87,0.0745,1.08,0.073,Smooth,63.08,0.0
+PTC-017,India,94,94,0.0,1.0,0.146,Smooth,82.42,0.0
+PTC-017,Latin America,94,94,0.0,1.0,0.188,Smooth,53.5,0.0
+PTC-017,Middle East & Africa,58,58,0.0,1.0,0.243,Smooth,39.08,0.0
+PTC-017,North America,94,94,0.0,1.0,0.254,Smooth,136.83,0.0
+PTC-018,Asia Pacific,94,91,0.0319,1.033,0.151,Smooth,27.83,0.0
+PTC-018,Europe,94,94,0.0,1.0,0.13,Smooth,80.25,0.0
+PTC-018,India,94,94,0.0,1.0,0.106,Smooth,70.92,0.0
+PTC-018,Latin America,94,90,0.0426,1.044,0.373,Smooth,34.5,0.0833
+PTC-018,Middle East & Africa,58,58,0.0,1.0,0.193,Smooth,29.92,0.0
+PTC-018,North America,94,91,0.0319,1.033,0.174,Smooth,113.5,0.0
+PTC-019,Asia Pacific,94,92,0.0213,1.022,0.514,Erratic,58.42,0.0
+PTC-019,Europe,94,92,0.0213,1.022,0.12,Smooth,26.67,0.0
+PTC-019,India,94,69,0.266,1.362,0.242,Intermittent,58.0,0.25
+PTC-019,Latin America,94,92,0.0213,1.022,0.129,Smooth,29.92,0.0
+PTC-019,Middle East & Africa,58,54,0.069,1.074,0.462,Smooth,30.17,0.0833
+PTC-019,North America,94,88,0.0638,1.068,0.1,Smooth,52.25,0.0833
+PTC-020,Asia Pacific,94,91,0.0319,1.033,0.107,Smooth,45.17,0.0
+PTC-020,Europe,94,88,0.0638,1.068,0.229,Smooth,51.42,0.0833
+PTC-020,India,94,94,0.0,1.0,0.274,Smooth,54.92,0.0
+PTC-020,Latin America,94,85,0.0957,1.106,0.378,Smooth,23.25,0.0833
+PTC-020,Middle East & Africa,58,20,0.6552,2.9,0.157,Intermittent,21.67,0.6667
+PTC-020,North America,94,89,0.0532,1.056,0.235,Smooth,65.75,0.0
+PTC-021,Asia Pacific,94,89,0.0532,1.056,0.111,Smooth,218.75,0.0833
+PTC-021,Europe,94,90,0.0426,1.044,0.162,Smooth,209.33,0.0833
+PTC-021,India,94,90,0.0426,1.044,0.34,Smooth,320.17,0.0833
+PTC-021,Latin America,94,94,0.0,1.0,0.166,Smooth,99.5,0.0
+PTC-021,Middle East & Africa,58,58,0.0,1.0,0.146,Smooth,142.42,0.0
+PTC-021,North America,94,31,0.6702,3.032,0.166,Intermittent,185.25,0.6667
+PTC-022,Asia Pacific,94,90,0.0426,1.044,0.119,Smooth,189.33,0.0833
+PTC-022,Europe,94,94,0.0,1.0,0.126,Smooth,71.0,0.0
+PTC-022,India,94,93,0.0106,1.011,0.318,Smooth,108.33,0.0
+PTC-022,Latin America,94,94,0.0,1.0,0.254,Smooth,46.08,0.0
+PTC-022,Middle East & Africa,58,58,0.0,1.0,0.158,Smooth,60.42,0.0
+PTC-022,North America,94,91,0.0319,1.033,0.13,Smooth,80.08,0.0
+PTC-023,Asia Pacific,94,89,0.0532,1.056,0.124,Smooth,46.17,0.0833
+PTC-023,Europe,94,91,0.0319,1.033,0.135,Smooth,54.83,0.0833
+PTC-023,India,94,32,0.6596,2.938,0.164,Intermittent,28.0,0.6667
+PTC-023,Latin America,94,88,0.0638,1.068,0.143,Smooth,29.83,0.0
+PTC-023,Middle East & Africa,58,20,0.6552,2.9,0.244,Intermittent,27.5,0.5833
+PTC-023,North America,94,90,0.0426,1.044,0.105,Smooth,90.58,0.0833
+PTC-024,Asia Pacific,94,92,0.0213,1.022,0.108,Smooth,32.75,0.0833
+PTC-024,Europe,94,34,0.6383,2.765,0.138,Intermittent,24.92,0.6667
+PTC-024,India,94,92,0.0213,1.022,0.245,Smooth,19.25,0.0
+PTC-024,Latin America,94,77,0.1809,1.221,0.198,Smooth,28.0,0.1667
+PTC-024,Middle East & Africa,58,52,0.1034,1.115,0.3,Smooth,26.08,0.1667
+PTC-024,North America,94,91,0.0319,1.033,0.118,Smooth,49.83,0.0
+PTC-025,Asia Pacific,30,27,0.1,1.111,0.128,Smooth,21.17,0.0833
+PTC-025,Europe,30,30,0.0,1.0,0.18,Smooth,26.67,0.0
+PTC-025,India,30,11,0.6333,2.727,0.254,Intermittent,30.5,0.6667
+PTC-025,North America,30,20,0.3333,1.5,0.194,Intermittent,29.0,0.3333
+PTC-026,Latin America,63,58,0.0794,1.086,0.159,Smooth,21.83,0.0833
+PTC-026,Middle East & Africa,27,27,0.0,1.0,0.387,Smooth,9.58,0.0
+PTC-026,North America,63,63,0.0,1.0,0.155,Smooth,47.42,0.0
+PTC-027,Asia Pacific,68,68,0.0,1.0,0.299,Smooth,63.75,0.0
+PTC-027,Europe,68,57,0.1618,1.193,0.825,Erratic,117.33,0.25
+PTC-027,Latin America,68,62,0.0882,1.097,0.511,Erratic,76.08,0.0
+PTC-027,Middle East & Africa,58,57,0.0172,1.018,0.379,Smooth,19.92,0.0
+PTC-028,Asia Pacific,35,35,0.0,1.0,0.132,Smooth,43.17,0.0
+PTC-028,India,35,34,0.0286,1.029,0.135,Smooth,41.92,0.0
+PTC-028,Latin America,35,34,0.0286,1.029,0.185,Smooth,37.92,0.0
+PTC-028,Middle East & Africa,35,35,0.0,1.0,0.176,Smooth,18.17,0.0
+PTC-028,North America,35,33,0.0571,1.061,0.091,Smooth,33.42,0.0833
+PTC-030,Asia Pacific,94,78,0.1702,1.205,0.161,Smooth,124.0,0.1667
+PTC-030,India,94,90,0.0426,1.044,0.123,Smooth,41.92,0.0833
+PTC-030,Latin America,94,70,0.2553,1.343,0.164,Intermittent,50.75,0.25
+PTC-030,Middle East & Africa,58,52,0.1034,1.115,0.264,Smooth,15.08,0.1667
+PTC-030,North America,94,89,0.0532,1.056,0.108,Smooth,33.17,0.0833
+PTC-031,Asia Pacific,94,94,0.0,1.0,0.079,Smooth,44.92,0.0
+PTC-031,Europe,94,32,0.6596,2.938,0.101,Intermittent,75.17,0.6667
+PTC-031,India,94,91,0.0319,1.033,0.157,Smooth,36.92,0.0
+PTC-031,Latin America,94,94,0.0,1.0,0.177,Smooth,25.92,0.0
+PTC-031,Middle East & Africa,58,57,0.0172,1.018,0.25,Smooth,13.25,0.0833
+PTC-031,North America,94,94,0.0,1.0,0.113,Smooth,33.75,0.0
+PTC-032,Asia Pacific,94,91,0.0319,1.033,0.174,Smooth,14.5,0.0
+PTC-032,Europe,94,94,0.0,1.0,0.107,Smooth,32.0,0.0
+PTC-032,India,94,94,0.0,1.0,0.323,Smooth,65.58,0.0
+PTC-032,Latin America,94,94,0.0,1.0,0.163,Smooth,33.0,0.0
+PTC-032,Middle East & Africa,58,58,0.0,1.0,0.297,Smooth,22.58,0.0
+PTC-032,North America,94,94,0.0,1.0,0.11,Smooth,22.5,0.0
+PTC-033,Asia Pacific,94,93,0.0106,1.011,0.118,Smooth,70.75,0.0
+PTC-033,Europe,94,89,0.0532,1.056,0.124,Smooth,35.42,0.0
+PTC-033,India,94,73,0.2234,1.288,0.254,Smooth,32.08,0.25
+PTC-033,Latin America,94,92,0.0213,1.022,0.149,Smooth,74.0,0.0
+PTC-033,Middle East & Africa,58,58,0.0,1.0,0.27,Smooth,11.92,0.0
+PTC-033,North America,94,94,0.0,1.0,0.088,Smooth,42.25,0.0
+PTC-034,Asia Pacific,79,28,0.6456,2.821,0.211,Intermittent,68.58,0.6667
+PTC-034,Europe,79,79,0.0,1.0,0.124,Smooth,77.92,0.0
+PTC-034,India,79,78,0.0127,1.013,0.163,Smooth,42.83,0.0
+PTC-034,Latin America,79,60,0.2405,1.317,0.18,Smooth,72.75,0.25
+PTC-034,Middle East & Africa,58,56,0.0345,1.036,0.258,Smooth,16.25,0.0
+PTC-034,North America,79,79,0.0,1.0,0.131,Smooth,53.83,0.0
+PTC-035,India,94,68,0.2766,1.382,0.18,Intermittent,27.75,0.5
+PTC-035,Latin America,94,94,0.0,1.0,0.18,Smooth,35.08,0.0
+PTC-035,Middle East & Africa,58,58,0.0,1.0,0.245,Smooth,18.0,0.0
+PTC-035,North America,94,94,0.0,1.0,0.486,Smooth,77.58,0.0
+PTC-036,Asia Pacific,94,94,0.0,1.0,0.102,Smooth,81.58,0.0
+PTC-036,India,94,69,0.266,1.362,0.249,Intermittent,53.0,0.3333
+PTC-036,Middle East & Africa,58,58,0.0,1.0,0.158,Smooth,37.33,0.0
+PTC-036,North America,94,94,0.0,1.0,0.354,Smooth,37.08,0.0
+PTC-037,Asia Pacific,94,91,0.0319,1.033,0.315,Smooth,83.42,0.0
+PTC-037,India,94,93,0.0106,1.011,0.191,Smooth,54.08,0.0
+PTC-037,Latin America,94,94,0.0,1.0,0.224,Smooth,46.92,0.0
+PTC-037,North America,94,92,0.0213,1.022,0.274,Smooth,52.25,0.0
+PTC-038,Europe,94,91,0.0319,1.033,0.146,Smooth,37.92,0.0
+PTC-038,India,94,94,0.0,1.0,0.174,Smooth,25.25,0.0
+PTC-038,Latin America,94,94,0.0,1.0,0.144,Smooth,38.83,0.0
+PTC-038,Middle East & Africa,58,58,0.0,1.0,0.181,Smooth,32.67,0.0
+PTC-038,North America,94,80,0.1489,1.175,0.292,Smooth,0.0,1.0
+PTC-039,Asia Pacific,94,94,0.0,1.0,0.43,Smooth,71.0,0.0
+PTC-039,India,94,93,0.0106,1.011,0.136,Smooth,68.67,0.0
+PTC-039,Latin America,94,87,0.0745,1.08,0.297,Smooth,75.25,0.0833
+PTC-039,Middle East & Africa,58,58,0.0,1.0,0.636,Erratic,22.83,0.0
+PTC-040,Asia Pacific,94,94,0.0,1.0,0.092,Smooth,63.17,0.0
+PTC-040,Europe,94,72,0.234,1.306,0.178,Smooth,57.83,0.4167
+PTC-040,Latin America,94,94,0.0,1.0,0.171,Smooth,48.83,0.0
+PTC-040,Middle East & Africa,58,56,0.0345,1.036,0.237,Smooth,12.67,0.0833
+PTC-040,North America,94,94,0.0,1.0,0.096,Smooth,34.5,0.0
+PTC-041,Asia Pacific,94,94,0.0,1.0,0.213,Smooth,21.92,0.0
+PTC-041,Europe,94,89,0.0532,1.056,0.374,Smooth,17.0,0.0833
+PTC-041,Middle East & Africa,58,57,0.0172,1.018,0.234,Smooth,12.25,0.0
+PTC-041,North America,94,90,0.0426,1.044,0.354,Smooth,18.33,0.0833
+PTC-042,Asia Pacific,34,34,0.0,1.0,0.192,Smooth,23.67,0.0
+PTC-042,Europe,34,34,0.0,1.0,0.068,Smooth,44.75,0.0
+PTC-042,India,34,12,0.6471,2.833,0.223,Intermittent,59.08,0.5833
+PTC-042,Latin America,34,34,0.0,1.0,0.197,Smooth,43.58,0.0
+PTC-042,North America,34,11,0.6765,3.091,0.162,Intermittent,29.58,0.6667
+PTC-043,Asia Pacific,94,94,0.0,1.0,0.161,Smooth,31.83,0.0
+PTC-043,Europe,94,94,0.0,1.0,0.112,Smooth,49.83,0.0
+PTC-043,India,94,93,0.0106,1.011,0.165,Smooth,69.33,0.0
+PTC-043,Latin America,94,94,0.0,1.0,0.222,Smooth,28.33,0.0
+PTC-043,Middle East & Africa,58,50,0.1379,1.16,0.374,Smooth,20.5,0.0833
+PTC-044,Asia Pacific,94,94,0.0,1.0,0.114,Smooth,40.0,0.0
+PTC-044,Europe,94,71,0.2447,1.324,0.294,Intermittent,45.0,0.1667
+PTC-044,India,94,90,0.0426,1.044,0.155,Smooth,35.58,0.0
+PTC-044,Latin America,94,92,0.0213,1.022,1.296,Erratic,58.17,0.0
+PTC-044,Middle East & Africa,58,55,0.0517,1.055,0.274,Smooth,33.33,0.0833
+PTC-045,Europe,94,91,0.0319,1.033,0.12,Smooth,38.0,0.0
+PTC-045,India,94,94,0.0,1.0,0.149,Smooth,39.92,0.0
+PTC-045,Latin America,94,88,0.0638,1.068,0.182,Smooth,22.17,0.0833
+PTC-045,North America,94,94,0.0,1.0,0.18,Smooth,54.33,0.0
+PTC-046,Asia Pacific,94,85,0.0957,1.106,0.22,Smooth,29.42,0.1667
+PTC-046,Europe,94,92,0.0213,1.022,0.107,Smooth,78.08,0.0
+PTC-046,India,94,89,0.0532,1.056,0.223,Smooth,40.08,0.0
+PTC-046,Latin America,94,73,0.2234,1.288,0.557,Erratic,49.75,0.1667
+PTC-046,North America,94,94,0.0,1.0,0.113,Smooth,67.67,0.0
+PTC-047,Asia Pacific,94,94,0.0,1.0,0.107,Smooth,49.75,0.0
+PTC-047,India,94,94,0.0,1.0,0.322,Smooth,36.5,0.0
+PTC-047,Latin America,94,91,0.0319,1.033,0.176,Smooth,34.67,0.0833
+PTC-047,North America,94,72,0.234,1.306,0.111,Smooth,119.5,0.1667
+PTC-048,Asia Pacific,60,57,0.05,1.053,0.12,Smooth,47.42,0.0833
+PTC-048,Europe,60,60,0.0,1.0,0.142,Smooth,75.17,0.0
+PTC-048,India,60,60,0.0,1.0,0.125,Smooth,50.5,0.0
+PTC-048,Latin America,60,20,0.6667,3.0,0.212,Intermittent,51.17,0.6667
+PTC-048,Middle East & Africa,58,56,0.0345,1.036,0.264,Smooth,25.83,0.0
+PTC-049,Asia Pacific,94,75,0.2021,1.253,0.109,Smooth,93.33,0.0833
+PTC-049,Europe,94,94,0.0,1.0,0.103,Smooth,43.0,0.0
+PTC-049,India,94,94,0.0,1.0,0.148,Smooth,53.25,0.0
+PTC-049,North America,94,94,0.0,1.0,0.099,Smooth,70.83,0.0
+PTC-050,Asia Pacific,94,94,0.0,1.0,0.29,Smooth,102.33,0.0
+PTC-050,Europe,94,89,0.0532,1.056,0.279,Smooth,26.25,0.0833
+PTC-050,Latin America,94,91,0.0319,1.033,0.211,Smooth,43.17,0.0
+PTC-050,North America,94,94,0.0,1.0,0.063,Smooth,64.17,0.0
+PTC-051,Asia Pacific,94,94,0.0,1.0,0.237,Smooth,59.5,0.0
+PTC-051,Europe,94,94,0.0,1.0,0.106,Smooth,54.5,0.0
+PTC-051,Middle East & Africa,58,57,0.0172,1.018,0.241,Smooth,12.08,0.0
+PTC-051,North America,94,91,0.0319,1.033,0.147,Smooth,31.08,0.0
+PTC-052,Asia Pacific,94,94,0.0,1.0,0.419,Smooth,36.42,0.0
+PTC-052,Europe,94,89,0.0532,1.056,0.127,Smooth,23.75,0.0
+PTC-052,India,94,93,0.0106,1.011,0.248,Smooth,27.92,0.0
+PTC-052,Latin America,94,94,0.0,1.0,0.175,Smooth,48.67,0.0
+PTC-052,Middle East & Africa,58,58,0.0,1.0,0.172,Smooth,27.67,0.0
+PTC-053,Europe,94,94,0.0,1.0,0.147,Smooth,89.67,0.0
+PTC-053,India,94,94,0.0,1.0,0.167,Smooth,31.17,0.0
+PTC-053,Latin America,94,90,0.0426,1.044,0.186,Smooth,51.67,0.0
+PTC-053,Middle East & Africa,58,46,0.2069,1.261,0.321,Smooth,46.5,0.1667
+PTC-053,North America,94,94,0.0,1.0,0.365,Smooth,52.17,0.0
+PTC-054,Europe,94,93,0.0106,1.011,0.303,Smooth,51.58,0.0
+PTC-054,India,94,94,0.0,1.0,1.367,Erratic,30.67,0.0
+PTC-054,Latin America,94,91,0.0319,1.033,0.13,Smooth,48.08,0.0
+PTC-054,Middle East & Africa,58,45,0.2241,1.289,0.178,Smooth,47.0,0.25
+PTC-055,Asia Pacific,94,75,0.2021,1.253,0.348,Smooth,79.17,0.25
+PTC-055,Europe,94,71,0.2447,1.324,0.14,Intermittent,71.0,0.4167
+PTC-055,India,94,92,0.0213,1.022,0.167,Smooth,116.75,0.0
+PTC-055,Latin America,94,91,0.0319,1.033,0.276,Smooth,33.5,0.0
+PTC-055,North America,94,94,0.0,1.0,0.073,Smooth,52.33,0.0
+PTC-056,Asia Pacific,94,94,0.0,1.0,0.104,Smooth,66.5,0.0
+PTC-056,Europe,94,92,0.0213,1.022,0.357,Smooth,58.17,0.0833
+PTC-056,India,94,89,0.0532,1.056,0.158,Smooth,33.17,0.0
+PTC-056,Latin America,94,70,0.2553,1.343,0.134,Intermittent,48.83,0.3333
+PTC-056,Middle East & Africa,58,58,0.0,1.0,0.295,Smooth,18.17,0.0
+PTC-057,Asia Pacific,94,94,0.0,1.0,0.158,Smooth,27.33,0.0
+PTC-057,Europe,94,94,0.0,1.0,0.329,Smooth,50.67,0.0
+PTC-057,India,94,94,0.0,1.0,0.168,Smooth,88.08,0.0
+PTC-057,Latin America,94,90,0.0426,1.044,0.185,Smooth,37.67,0.0
+PTC-057,Middle East & Africa,58,58,0.0,1.0,0.256,Smooth,16.42,0.0
+PTC-057,North America,94,32,0.6596,2.938,0.14,Intermittent,27.5,0.6667
+PTC-058,Asia Pacific,94,94,0.0,1.0,0.075,Smooth,92.83,0.0
+PTC-058,Europe,94,92,0.0213,1.022,0.338,Smooth,64.25,0.0
+PTC-058,India,94,31,0.6702,3.032,0.131,Intermittent,28.92,0.6667
+PTC-058,Latin America,94,73,0.2234,1.288,0.428,Smooth,67.83,0.0
+PTC-058,Middle East & Africa,58,57,0.0172,1.018,0.202,Smooth,32.0,0.0
+PTC-058,North America,94,92,0.0213,1.022,0.141,Smooth,39.67,0.0
+PTC-059,Asia Pacific,94,92,0.0213,1.022,0.315,Smooth,54.25,0.0
+PTC-059,Europe,94,93,0.0106,1.011,0.112,Smooth,82.08,0.0
+PTC-059,India,94,92,0.0213,1.022,0.183,Smooth,34.17,0.0
+PTC-059,Middle East & Africa,58,46,0.2069,1.261,0.096,Smooth,25.67,0.3333
+PTC-059,North America,94,92,0.0213,1.022,0.153,Smooth,48.17,0.0
+PTC-060,Europe,94,94,0.0,1.0,0.129,Smooth,40.33,0.0
+PTC-060,India,94,93,0.0106,1.011,0.395,Smooth,42.25,0.0
+PTC-060,Latin America,94,69,0.266,1.362,0.16,Intermittent,39.58,0.4167
+PTC-060,Middle East & Africa,58,55,0.0517,1.055,0.401,Smooth,12.67,0.0833
+PTC-060,North America,94,94,0.0,1.0,0.078,Smooth,39.75,0.0
+PTC-061,Europe,94,94,0.0,1.0,0.141,Smooth,21.25,0.0
+PTC-061,India,94,71,0.2447,1.324,0.186,Intermittent,107.5,0.1667
+PTC-061,Latin America,94,92,0.0213,1.022,0.343,Smooth,150.75,0.0833
+PTC-061,Middle East & Africa,58,58,0.0,1.0,0.229,Smooth,28.08,0.0
+PTC-062,Asia Pacific,94,91,0.0319,1.033,0.488,Smooth,44.33,0.0
+PTC-062,India,94,92,0.0213,1.022,0.382,Smooth,93.17,0.0
+PTC-062,Latin America,94,92,0.0213,1.022,0.185,Smooth,32.25,0.0
+PTC-062,Middle East & Africa,58,58,0.0,1.0,0.258,Smooth,22.75,0.0
+PTC-062,North America,94,31,0.6702,3.032,0.082,Intermittent,73.33,0.6667
+PTC-063,Asia Pacific,94,94,0.0,1.0,0.131,Smooth,22.92,0.0
+PTC-063,Europe,94,94,0.0,1.0,0.141,Smooth,66.25,0.0
+PTC-063,India,94,91,0.0319,1.033,0.193,Smooth,20.25,0.0833
+PTC-063,Latin America,94,94,0.0,1.0,0.179,Smooth,30.17,0.0
+PTC-063,Middle East & Africa,58,58,0.0,1.0,0.191,Smooth,19.58,0.0
+PTC-064,Asia Pacific,94,94,0.0,1.0,0.224,Smooth,49.33,0.0
+PTC-064,India,94,34,0.6383,2.765,0.159,Intermittent,59.67,0.6667
+PTC-064,Latin America,94,89,0.0532,1.056,0.212,Smooth,29.08,0.0833
+PTC-064,North America,94,94,0.0,1.0,0.108,Smooth,46.5,0.0
+PTC-065,Europe,94,32,0.6596,2.938,0.779,Lumpy,33.33,0.6667
+PTC-065,India,94,94,0.0,1.0,0.282,Smooth,26.5,0.0
+PTC-065,Latin America,94,94,0.0,1.0,0.142,Smooth,26.33,0.0
+PTC-065,Middle East & Africa,58,56,0.0345,1.036,0.199,Smooth,13.33,0.0833
+PTC-065,North America,94,91,0.0319,1.033,0.182,Smooth,38.08,0.0
+PTC-066,Asia Pacific,94,89,0.0532,1.056,0.157,Smooth,23.08,0.0833
+PTC-066,India,94,94,0.0,1.0,0.138,Smooth,24.25,0.0
+PTC-066,Latin America,94,92,0.0213,1.022,0.134,Smooth,56.83,0.0
+PTC-066,Middle East & Africa,58,58,0.0,1.0,0.199,Smooth,18.25,0.0
+PTC-066,North America,94,75,0.2021,1.253,0.122,Smooth,62.25,0.0833
+PTC-067,Asia Pacific,94,71,0.2447,1.324,0.114,Intermittent,58.0,0.25
+PTC-067,Europe,94,94,0.0,1.0,0.194,Smooth,19.58,0.0
+PTC-067,Middle East & Africa,58,58,0.0,1.0,0.864,Erratic,28.67,0.0
+PTC-067,North America,94,94,0.0,1.0,0.105,Smooth,60.5,0.0
+PTC-068,Asia Pacific,94,89,0.0532,1.056,0.38,Smooth,17.0,0.0833
+PTC-068,Europe,94,93,0.0106,1.011,0.117,Smooth,33.67,0.0
+PTC-068,India,94,93,0.0106,1.011,0.509,Erratic,59.67,0.0
+PTC-068,Latin America,94,92,0.0213,1.022,0.278,Smooth,26.17,0.0
+PTC-068,Middle East & Africa,58,58,0.0,1.0,0.189,Smooth,23.08,0.0
+PTC-069,Europe,39,39,0.0,1.0,0.208,Smooth,25.0,0.0
+PTC-069,India,39,13,0.6667,3.0,0.204,Intermittent,35.17,0.6667
+PTC-069,Latin America,39,35,0.1026,1.114,0.517,Erratic,33.83,0.0833
+PTC-069,Middle East & Africa,39,39,0.0,1.0,1.765,Erratic,13.33,0.0
+PTC-069,North America,39,39,0.0,1.0,0.277,Smooth,41.0,0.0
+PTC-070,Europe,40,30,0.25,1.333,0.295,Intermittent,41.25,0.1667
+PTC-070,India,40,33,0.175,1.212,0.258,Smooth,35.42,0.1667
+PTC-070,Latin America,40,40,0.0,1.0,0.188,Smooth,24.75,0.0
+PTC-070,Middle East & Africa,40,40,0.0,1.0,0.381,Smooth,17.08,0.0
+PTC-070,North America,40,40,0.0,1.0,0.235,Smooth,19.33,0.0
+PTC-071,Asia Pacific,73,73,0.0,1.0,0.349,Smooth,30.17,0.0
+PTC-071,Europe,73,72,0.0137,1.014,0.248,Smooth,53.83,0.0
+PTC-071,Latin America,73,73,0.0,1.0,0.281,Smooth,35.0,0.0
+PTC-071,Middle East & Africa,58,56,0.0345,1.036,0.31,Smooth,15.33,0.0
+PTC-071,North America,73,24,0.6712,3.042,0.305,Intermittent,46.25,0.6667
+PTC-072,Asia Pacific,65,64,0.0154,1.016,0.375,Smooth,58.67,0.0
+PTC-072,India,65,65,0.0,1.0,0.36,Smooth,36.08,0.0
+PTC-072,Latin America,65,63,0.0308,1.032,0.347,Smooth,76.75,0.0
+PTC-072,Middle East & Africa,58,55,0.0517,1.055,0.33,Smooth,14.42,0.0833
+PTC-072,North America,65,64,0.0154,1.016,0.349,Smooth,42.83,0.0
+PTC-073,Asia Pacific,51,51,0.0,1.0,0.216,Smooth,69.0,0.0
+PTC-073,Europe,51,51,0.0,1.0,0.204,Smooth,62.08,0.0
+PTC-073,India,51,51,0.0,1.0,0.147,Smooth,33.33,0.0
+PTC-073,Middle East & Africa,51,48,0.0588,1.062,0.348,Smooth,24.08,0.0833
+PTC-074,Asia Pacific,94,89,0.0532,1.056,0.371,Smooth,38.58,0.0
+PTC-074,Europe,94,94,0.0,1.0,0.117,Smooth,38.25,0.0
+PTC-074,India,94,91,0.0319,1.033,0.156,Smooth,34.08,0.0
+PTC-074,Latin America,94,92,0.0213,1.022,0.151,Smooth,24.33,0.0
+PTC-074,Middle East & Africa,58,57,0.0172,1.018,0.203,Smooth,35.75,0.0
+PTC-074,North America,94,94,0.0,1.0,0.182,Smooth,36.0,0.0
+PTC-075,Asia Pacific,94,94,0.0,1.0,0.12,Smooth,25.67,0.0
+PTC-075,Europe,94,94,0.0,1.0,0.166,Smooth,32.42,0.0
+PTC-075,India,94,33,0.6489,2.848,0.188,Intermittent,59.5,0.6667
+PTC-075,Latin America,94,94,0.0,1.0,0.222,Smooth,23.0,0.0
+PTC-075,Middle East & Africa,58,47,0.1897,1.234,0.308,Smooth,29.17,0.1667
+PTC-075,North America,94,94,0.0,1.0,0.19,Smooth,23.58,0.0
+PTC-076,Asia Pacific,94,94,0.0,1.0,0.193,Smooth,23.33,0.0
+PTC-076,Europe,94,92,0.0213,1.022,0.144,Smooth,47.42,0.0833
+PTC-076,India,94,94,0.0,1.0,0.28,Smooth,26.0,0.0
+PTC-076,North America,94,94,0.0,1.0,0.156,Smooth,45.83,0.0
+PTC-077,Europe,94,94,0.0,1.0,0.163,Smooth,50.17,0.0
+PTC-077,India,94,94,0.0,1.0,0.185,Smooth,28.67,0.0
+PTC-077,Latin America,94,94,0.0,1.0,0.239,Smooth,44.08,0.0
+PTC-077,North America,94,94,0.0,1.0,0.136,Smooth,39.83,0.0
+PTC-078,Asia Pacific,94,94,0.0,1.0,0.137,Smooth,44.08,0.0
+PTC-078,India,94,90,0.0426,1.044,0.268,Smooth,63.08,0.0
+PTC-078,Latin America,94,31,0.6702,3.032,0.138,Intermittent,29.0,0.6667
+PTC-078,Middle East & Africa,58,58,0.0,1.0,0.206,Smooth,25.17,0.0
+PTC-079,Asia Pacific,94,72,0.234,1.306,0.111,Smooth,41.75,0.25
+PTC-079,India,94,94,0.0,1.0,0.11,Smooth,64.75,0.0
+PTC-079,Middle East & Africa,58,58,0.0,1.0,0.416,Smooth,23.83,0.0
+PTC-079,North America,94,94,0.0,1.0,0.089,Smooth,85.92,0.0
+PTC-080,Asia Pacific,94,31,0.6702,3.032,0.067,Intermittent,83.0,0.6667
+PTC-080,Europe,94,94,0.0,1.0,0.106,Smooth,26.92,0.0
+PTC-080,India,94,94,0.0,1.0,0.123,Smooth,36.92,0.0
+PTC-080,Latin America,94,88,0.0638,1.068,0.326,Smooth,37.08,0.0833
+PTC-080,Middle East & Africa,58,47,0.1897,1.234,0.28,Smooth,38.5,0.1667
+PTC-080,North America,94,94,0.0,1.0,0.106,Smooth,42.17,0.0
+PTC-081,Europe,40,40,0.0,1.0,0.151,Smooth,65.08,0.0
+PTC-081,India,40,38,0.05,1.053,0.173,Smooth,57.42,0.0
+PTC-081,Latin America,40,40,0.0,1.0,0.14,Smooth,30.42,0.0
+PTC-081,Middle East & Africa,40,39,0.025,1.026,0.184,Smooth,20.75,0.0
+PTC-081,North America,40,40,0.0,1.0,0.127,Smooth,36.92,0.0
+PTC-082,Asia Pacific,94,94,0.0,1.0,0.108,Smooth,79.0,0.0
+PTC-082,Europe,94,59,0.3723,1.593,0.531,Lumpy,28.67,0.6667
+PTC-082,India,94,94,0.0,1.0,0.169,Smooth,40.33,0.0
+PTC-082,Latin America,94,91,0.0319,1.033,0.426,Smooth,80.75,0.0
+PTC-082,Middle East & Africa,58,45,0.2241,1.289,0.219,Smooth,38.5,0.25
+PTC-082,North America,94,94,0.0,1.0,0.11,Smooth,101.67,0.0
+PTC-083,India,52,52,0.0,1.0,0.135,Smooth,28.25,0.0
+PTC-083,Latin America,52,52,0.0,1.0,0.135,Smooth,53.83,0.0
+PTC-083,Middle East & Africa,52,52,0.0,1.0,0.145,Smooth,11.83,0.0
+PTC-083,North America,52,42,0.1923,1.238,0.212,Smooth,91.08,0.25
+PTC-084,Asia Pacific,94,92,0.0213,1.022,0.119,Smooth,62.0,0.0833
+PTC-084,Europe,94,94,0.0,1.0,0.125,Smooth,31.67,0.0
+PTC-084,Latin America,94,94,0.0,1.0,0.219,Smooth,30.92,0.0
+PTC-084,Middle East & Africa,58,58,0.0,1.0,0.192,Smooth,24.83,0.0
+PTC-085,Asia Pacific,94,94,0.0,1.0,0.668,Erratic,16.83,0.0
+PTC-085,Europe,94,94,0.0,1.0,0.198,Smooth,37.83,0.0
+PTC-085,India,94,92,0.0213,1.022,0.343,Smooth,111.42,0.0
+PTC-085,Middle East & Africa,58,58,0.0,1.0,0.182,Smooth,17.33,0.0
+PTC-085,North America,94,94,0.0,1.0,0.14,Smooth,48.08,0.0
+PTC-086,Asia Pacific,94,94,0.0,1.0,0.213,Smooth,95.83,0.0
+PTC-086,Europe,94,94,0.0,1.0,0.115,Smooth,52.25,0.0
+PTC-086,India,94,94,0.0,1.0,0.163,Smooth,25.33,0.0
+PTC-086,Latin America,94,32,0.6596,2.938,0.228,Intermittent,26.58,0.6667
+PTC-086,North America,94,94,0.0,1.0,0.11,Smooth,66.25,0.0
+PTC-087,Asia Pacific,35,35,0.0,1.0,0.092,Smooth,55.25,0.0
+PTC-087,Europe,35,35,0.0,1.0,0.212,Smooth,24.25,0.0
+PTC-087,India,35,35,0.0,1.0,0.199,Smooth,45.67,0.0
+PTC-087,Latin America,35,34,0.0286,1.029,0.532,Erratic,28.0,0.0
+PTC-087,North America,35,35,0.0,1.0,0.157,Smooth,21.83,0.0
+THM-001,Asia Pacific,94,66,0.2979,1.424,0.165,Intermittent,113.58,0.4167
+THM-001,Europe,94,89,0.0532,1.056,0.203,Smooth,107.75,0.0833
+THM-001,India,94,91,0.0319,1.033,0.188,Smooth,62.25,0.0
+THM-001,Latin America,94,88,0.0638,1.068,0.244,Smooth,39.5,0.0833
+THM-001,Middle East & Africa,58,58,0.0,1.0,0.285,Smooth,42.25,0.0
+THM-001,North America,94,94,0.0,1.0,0.238,Smooth,38.25,0.0
+THM-002,Asia Pacific,94,94,0.0,1.0,0.143,Smooth,17.75,0.0
+THM-002,Europe,94,94,0.0,1.0,0.212,Smooth,24.83,0.0
+THM-002,India,94,94,0.0,1.0,0.195,Smooth,37.33,0.0
+THM-002,Latin America,94,94,0.0,1.0,0.24,Smooth,50.17,0.0
+THM-002,Middle East & Africa,58,58,0.0,1.0,0.207,Smooth,17.83,0.0
+THM-002,North America,94,94,0.0,1.0,0.147,Smooth,57.92,0.0
+THM-003,Asia Pacific,94,90,0.0426,1.044,0.358,Smooth,56.67,0.0
+THM-003,Europe,94,90,0.0426,1.044,0.169,Smooth,31.92,0.0
+THM-003,India,94,88,0.0638,1.068,0.292,Smooth,59.75,0.1667
+THM-003,Latin America,94,91,0.0319,1.033,0.309,Smooth,23.75,0.0
+THM-003,Middle East & Africa,58,50,0.1379,1.16,0.456,Smooth,20.0,0.25
+THM-003,North America,94,89,0.0532,1.056,0.094,Smooth,42.42,0.0833
+THM-004,Asia Pacific,94,92,0.0213,1.022,0.153,Smooth,18.5,0.0
+THM-004,Europe,94,94,0.0,1.0,0.102,Smooth,30.67,0.0
+THM-004,India,94,91,0.0319,1.033,0.485,Smooth,23.75,0.0
+THM-004,Latin America,94,33,0.6489,2.848,0.218,Intermittent,10.42,0.5833
+THM-004,Middle East & Africa,58,56,0.0345,1.036,0.212,Smooth,15.0,0.0
+THM-004,North America,94,90,0.0426,1.044,0.118,Smooth,30.92,0.0833
+THM-005,Asia Pacific,94,31,0.6702,3.032,0.091,Intermittent,70.25,0.6667
+THM-005,Europe,94,92,0.0213,1.022,0.093,Smooth,98.17,0.0
+THM-005,India,94,90,0.0426,1.044,0.16,Smooth,130.42,0.0
+THM-005,Latin America,94,72,0.234,1.306,0.187,Smooth,98.0,0.1667
+THM-005,Middle East & Africa,58,58,0.0,1.0,0.17,Smooth,41.08,0.0
+THM-005,North America,94,94,0.0,1.0,0.098,Smooth,121.5,0.0
+THM-006,Asia Pacific,94,73,0.2234,1.288,0.166,Smooth,134.83,0.1667
+THM-006,Europe,94,71,0.2447,1.324,0.219,Intermittent,130.25,0.25
+THM-006,India,94,69,0.266,1.362,0.228,Intermittent,43.75,0.3333
+THM-006,Latin America,94,34,0.6383,2.765,0.301,Intermittent,56.33,0.6667
+THM-006,Middle East & Africa,58,58,0.0,1.0,0.264,Smooth,45.58,0.0
+THM-006,North America,94,94,0.0,1.0,0.152,Smooth,184.75,0.0
+THM-007,Asia Pacific,94,91,0.0319,1.033,0.099,Smooth,91.67,0.0
+THM-007,Europe,94,33,0.6489,2.848,0.113,Intermittent,114.67,0.6667
+THM-007,India,94,90,0.0426,1.044,0.119,Smooth,65.42,0.0833
+THM-007,Latin America,94,90,0.0426,1.044,0.217,Smooth,49.42,0.0
+THM-007,Middle East & Africa,58,58,0.0,1.0,0.195,Smooth,38.92,0.0
+THM-007,North America,94,92,0.0213,1.022,0.131,Smooth,65.08,0.0833
+THM-008,Asia Pacific,94,94,0.0,1.0,0.182,Smooth,107.92,0.0
+THM-008,Europe,94,94,0.0,1.0,0.133,Smooth,30.42,0.0
+THM-008,India,94,71,0.2447,1.324,0.127,Intermittent,193.08,0.25
+THM-008,Latin America,94,94,0.0,1.0,0.184,Smooth,17.83,0.0
+THM-008,Middle East & Africa,58,58,0.0,1.0,0.238,Smooth,19.08,0.0
+THM-008,North America,94,92,0.0213,1.022,0.103,Smooth,113.25,0.0833
+THM-009,Asia Pacific,48,48,0.0,1.0,0.261,Smooth,11.5,0.0
+THM-009,Europe,48,48,0.0,1.0,0.203,Smooth,61.08,0.0
+THM-009,India,48,19,0.6042,2.526,0.37,Intermittent,41.42,0.6667
+THM-009,Latin America,48,46,0.0417,1.043,0.186,Smooth,24.67,0.0
+THM-009,Middle East & Africa,12,8,0.3333,1.5,0.766,Lumpy,21.42,0.3333
+THM-010,Asia Pacific,50,49,0.02,1.02,0.244,Smooth,77.25,0.0
+THM-010,Europe,50,49,0.02,1.02,0.521,Erratic,69.17,0.0
+THM-010,India,50,50,0.0,1.0,0.294,Smooth,74.08,0.0
+THM-010,Latin America,50,50,0.0,1.0,0.21,Smooth,67.67,0.0
+THM-010,Middle East & Africa,50,50,0.0,1.0,0.35,Smooth,41.67,0.0
+THM-010,North America,50,50,0.0,1.0,0.184,Smooth,61.5,0.0
+THM-011,Asia Pacific,6,6,0.0,1.0,0.228,Smooth,21.67,0.0
+THM-011,Europe,6,6,0.0,1.0,0.408,Smooth,8.5,0.0
+THM-011,India,6,6,0.0,1.0,0.344,Smooth,10.5,0.0
+THM-011,Middle East & Africa,6,6,0.0,1.0,0.636,Erratic,9.67,0.0
+THM-011,North America,6,5,0.1667,1.2,0.595,Erratic,27.67,0.1667
+THM-013,Asia Pacific,26,26,0.0,1.0,0.451,Smooth,22.08,0.0
+THM-013,Europe,26,26,0.0,1.0,0.114,Smooth,61.75,0.0
+THM-013,India,26,22,0.1538,1.182,0.283,Smooth,74.17,0.25
+THM-013,Latin America,26,26,0.0,1.0,0.233,Smooth,104.67,0.0
+THM-013,Middle East & Africa,26,8,0.6923,3.25,0.124,Intermittent,35.0,0.6667
+THM-013,North America,26,26,0.0,1.0,0.17,Smooth,37.33,0.0
+THM-014,Asia Pacific,94,94,0.0,1.0,0.088,Smooth,87.42,0.0
+THM-014,India,94,88,0.0638,1.068,0.136,Smooth,32.08,0.0833
+THM-014,Latin America,94,94,0.0,1.0,0.139,Smooth,40.75,0.0
+THM-014,Middle East & Africa,58,58,0.0,1.0,0.246,Smooth,25.0,0.0
+THM-015,Europe,94,88,0.0638,1.068,0.169,Smooth,28.5,0.0833
+THM-015,India,94,68,0.2766,1.382,0.111,Intermittent,74.33,0.1667
+THM-015,Latin America,94,34,0.6383,2.765,0.216,Intermittent,35.58,0.6667
+THM-015,North America,94,78,0.1702,1.205,0.108,Smooth,0.0,1.0
+THM-016,India,78,78,0.0,1.0,0.173,Smooth,23.58,0.0
+THM-016,Latin America,78,78,0.0,1.0,0.157,Smooth,50.75,0.0
+THM-016,Middle East & Africa,58,19,0.6724,3.053,0.193,Intermittent,34.75,0.6667
+THM-016,North America,78,78,0.0,1.0,0.088,Smooth,53.5,0.0
+THM-017,Asia Pacific,94,93,0.0106,1.011,0.098,Smooth,48.67,0.0
+THM-017,Europe,94,91,0.0319,1.033,0.218,Smooth,56.08,0.0
+THM-017,India,94,94,0.0,1.0,0.152,Smooth,52.58,0.0
+THM-017,Latin America,94,92,0.0213,1.022,0.185,Smooth,37.83,0.0
+THM-017,Middle East & Africa,58,58,0.0,1.0,1.089,Erratic,17.83,0.0
+THM-017,North America,94,92,0.0213,1.022,0.113,Smooth,52.75,0.0
+THM-018,Asia Pacific,73,71,0.0274,1.028,0.161,Smooth,89.75,0.0
+THM-018,Europe,73,25,0.6575,2.92,0.121,Intermittent,75.33,0.6667
+THM-018,Latin America,73,73,0.0,1.0,0.181,Smooth,104.67,0.0
+THM-018,Middle East & Africa,58,19,0.6724,3.053,0.161,Intermittent,28.58,0.6667
+THM-018,North America,73,73,0.0,1.0,0.086,Smooth,39.17,0.0
+THM-019,Asia Pacific,94,93,0.0106,1.011,0.122,Smooth,72.08,0.0
+THM-019,Europe,94,69,0.266,1.362,0.178,Intermittent,107.17,0.1667
+THM-019,Latin America,94,31,0.6702,3.032,0.168,Intermittent,37.42,0.6667
+THM-019,Middle East & Africa,58,57,0.0172,1.018,0.22,Smooth,34.75,0.0833
+THM-019,North America,94,94,0.0,1.0,0.309,Smooth,97.83,0.0
+THM-020,Asia Pacific,94,94,0.0,1.0,0.093,Smooth,38.25,0.0
+THM-020,Europe,94,87,0.0745,1.08,0.117,Smooth,42.33,0.0833
+THM-020,India,94,94,0.0,1.0,0.124,Smooth,68.5,0.0
+THM-020,Latin America,94,93,0.0106,1.011,0.137,Smooth,80.67,0.0
+THM-020,Middle East & Africa,58,48,0.1724,1.208,0.33,Smooth,86.25,0.1667
+THM-020,North America,94,94,0.0,1.0,0.075,Smooth,71.75,0.0
+THM-021,Asia Pacific,94,94,0.0,1.0,0.104,Smooth,74.83,0.0
+THM-021,Europe,94,91,0.0319,1.033,0.154,Smooth,44.42,0.0
+THM-021,India,94,32,0.6596,2.938,0.266,Intermittent,55.17,0.6667
+THM-021,Middle East & Africa,58,58,0.0,1.0,0.199,Smooth,40.67,0.0
+THM-022,Asia Pacific,94,94,0.0,1.0,0.122,Smooth,44.25,0.0
+THM-022,Europe,94,94,0.0,1.0,0.122,Smooth,45.17,0.0
+THM-022,India,94,89,0.0532,1.056,0.145,Smooth,49.75,0.0833
+THM-022,Latin America,94,33,0.6489,2.848,0.183,Intermittent,58.92,0.6667
+THM-022,North America,94,94,0.0,1.0,0.488,Smooth,54.17,0.0
+THM-023,Europe,94,92,0.0213,1.022,0.103,Smooth,71.92,0.0
+THM-023,India,94,94,0.0,1.0,0.184,Smooth,59.17,0.0
+THM-023,Latin America,94,94,0.0,1.0,0.168,Smooth,52.08,0.0
+THM-023,North America,94,70,0.2553,1.343,0.168,Intermittent,45.17,0.3333
+THM-024,Asia Pacific,94,33,0.6489,2.848,0.167,Intermittent,53.5,0.6667
+THM-024,Europe,94,90,0.0426,1.044,0.106,Smooth,123.5,0.0833
+THM-024,India,94,94,0.0,1.0,0.151,Smooth,48.08,0.0
+THM-024,Middle East & Africa,58,48,0.1724,1.208,0.289,Smooth,21.75,0.25
+THM-024,North America,94,94,0.0,1.0,0.092,Smooth,63.58,0.0
+THM-025,Asia Pacific,94,94,0.0,1.0,0.111,Smooth,59.92,0.0
+THM-025,Europe,94,91,0.0319,1.033,0.201,Smooth,43.33,0.0833
+THM-025,India,94,32,0.6596,2.938,0.192,Intermittent,54.0,0.6667
+THM-025,Latin America,94,90,0.0426,1.044,0.14,Smooth,36.83,0.0833
+THM-025,Middle East & Africa,58,58,0.0,1.0,0.251,Smooth,13.17,0.0
+THM-025,North America,94,94,0.0,1.0,0.088,Smooth,37.25,0.0
+THM-026,Asia Pacific,94,91,0.0319,1.033,0.116,Smooth,113.83,0.0
+THM-026,Europe,94,93,0.0106,1.011,0.1,Smooth,146.33,0.0
+THM-026,India,94,94,0.0,1.0,0.19,Smooth,97.08,0.0
+THM-026,Latin America,94,94,0.0,1.0,0.353,Smooth,113.42,0.0
+THM-026,North America,94,94,0.0,1.0,0.103,Smooth,64.58,0.0
+THM-027,Asia Pacific,94,91,0.0319,1.033,0.143,Smooth,31.75,0.0
+THM-027,Europe,94,76,0.1915,1.237,0.268,Smooth,95.67,0.0833
+THM-027,India,94,90,0.0426,1.044,0.155,Smooth,64.67,0.0833
+THM-027,Latin America,94,94,0.0,1.0,0.206,Smooth,65.83,0.0
+THM-027,Middle East & Africa,58,58,0.0,1.0,0.246,Smooth,44.5,0.0
+THM-028,Asia Pacific,94,33,0.6489,2.848,0.134,Intermittent,22.75,0.6667
+THM-028,Europe,94,91,0.0319,1.033,0.194,Smooth,66.33,0.0
+THM-028,Latin America,94,94,0.0,1.0,0.221,Smooth,47.0,0.0
+THM-028,Middle East & Africa,58,55,0.0517,1.055,0.18,Smooth,46.25,0.0
+THM-028,North America,94,94,0.0,1.0,0.188,Smooth,70.17,0.0
+THM-029,India,94,31,0.6702,3.032,0.087,Intermittent,67.5,0.6667
+THM-029,Latin America,94,94,0.0,1.0,0.161,Smooth,29.08,0.0
+THM-029,Middle East & Africa,58,58,0.0,1.0,0.267,Smooth,13.25,0.0
+THM-029,North America,94,94,0.0,1.0,0.138,Smooth,39.08,0.0
+THM-030,Asia Pacific,94,94,0.0,1.0,0.133,Smooth,70.17,0.0
+THM-030,Europe,94,94,0.0,1.0,0.104,Smooth,49.5,0.0
+THM-030,India,94,71,0.2447,1.324,0.207,Intermittent,62.17,0.5
+THM-030,Latin America,94,94,0.0,1.0,0.089,Smooth,72.42,0.0
+THM-030,Middle East & Africa,58,58,0.0,1.0,0.209,Smooth,24.08,0.0
+THM-030,North America,94,94,0.0,1.0,0.08,Smooth,72.08,0.0
+THM-031,Asia Pacific,94,90,0.0426,1.044,0.102,Smooth,42.92,0.0833
+THM-031,Europe,94,94,0.0,1.0,0.101,Smooth,44.67,0.0
+THM-031,India,94,31,0.6702,3.032,0.072,Intermittent,104.58,0.6667
+THM-031,Latin America,94,94,0.0,1.0,0.117,Smooth,56.33,0.0
+THM-031,Middle East & Africa,58,58,0.0,1.0,0.673,Erratic,18.92,0.0
+THM-031,North America,94,94,0.0,1.0,0.084,Smooth,64.17,0.0
+THM-032,Asia Pacific,94,94,0.0,1.0,0.324,Smooth,91.92,0.0
+THM-032,Europe,94,93,0.0106,1.011,0.411,Smooth,237.5,0.0
+THM-032,Latin America,94,92,0.0213,1.022,0.386,Smooth,127.83,0.0
+THM-032,North America,94,94,0.0,1.0,0.327,Smooth,28.58,0.0
+THM-033,Asia Pacific,94,92,0.0213,1.022,0.149,Smooth,26.58,0.0
+THM-033,Europe,94,94,0.0,1.0,0.208,Smooth,48.33,0.0
+THM-033,India,94,94,0.0,1.0,0.161,Smooth,48.92,0.0
+THM-033,Latin America,94,94,0.0,1.0,0.133,Smooth,46.5,0.0
+THM-033,Middle East & Africa,58,56,0.0345,1.036,0.267,Smooth,12.5,0.0
+THM-033,North America,94,94,0.0,1.0,0.19,Smooth,40.67,0.0
+THM-034,Asia Pacific,94,94,0.0,1.0,0.134,Smooth,59.25,0.0
+THM-034,Europe,94,94,0.0,1.0,0.216,Smooth,54.5,0.0
+THM-034,India,94,94,0.0,1.0,0.238,Smooth,33.17,0.0
+THM-034,Latin America,94,34,0.6383,2.765,0.18,Intermittent,47.58,0.6667
+THM-034,North America,94,92,0.0213,1.022,0.1,Smooth,63.33,0.0
+THM-035,Asia Pacific,94,94,0.0,1.0,0.147,Smooth,39.17,0.0
+THM-035,Europe,94,94,0.0,1.0,0.222,Smooth,41.0,0.0
+THM-035,India,94,92,0.0213,1.022,0.419,Smooth,27.58,0.0
+THM-035,Latin America,94,94,0.0,1.0,0.114,Smooth,53.0,0.0
+THM-035,Middle East & Africa,58,58,0.0,1.0,0.208,Smooth,27.83,0.0
+THM-035,North America,94,35,0.6277,2.686,0.157,Intermittent,77.67,0.6667
+THM-036,Asia Pacific,94,94,0.0,1.0,0.133,Smooth,84.5,0.0
+THM-036,Europe,94,91,0.0319,1.033,0.118,Smooth,51.83,0.0
+THM-036,India,94,92,0.0213,1.022,0.189,Smooth,30.42,0.0
+THM-036,Latin America,94,94,0.0,1.0,0.192,Smooth,28.0,0.0
+THM-036,Middle East & Africa,58,45,0.2241,1.289,0.194,Smooth,52.58,0.3333
+THM-036,North America,94,92,0.0213,1.022,0.279,Smooth,90.08,0.0833
+THM-037,Asia Pacific,94,94,0.0,1.0,0.234,Smooth,59.83,0.0
+THM-037,Europe,94,68,0.2766,1.382,0.158,Intermittent,49.67,0.1667
+THM-037,India,94,94,0.0,1.0,0.306,Smooth,27.5,0.0
+THM-037,Latin America,94,94,0.0,1.0,0.202,Smooth,49.33,0.0
+THM-037,Middle East & Africa,58,55,0.0517,1.055,0.151,Smooth,24.83,0.0
+THM-037,North America,94,94,0.0,1.0,0.24,Smooth,48.75,0.0
+THM-038,Asia Pacific,94,90,0.0426,1.044,0.121,Smooth,71.83,0.0
+THM-038,Europe,94,94,0.0,1.0,0.084,Smooth,109.67,0.0
+THM-038,India,94,94,0.0,1.0,0.26,Smooth,32.5,0.0
+THM-038,Latin America,94,94,0.0,1.0,0.801,Erratic,35.08,0.0
+THM-038,Middle East & Africa,58,57,0.0172,1.018,0.197,Smooth,24.67,0.0
+THM-039,Asia Pacific,94,94,0.0,1.0,0.224,Smooth,32.92,0.0
+THM-039,Europe,94,94,0.0,1.0,0.235,Smooth,38.58,0.0
+THM-039,India,94,94,0.0,1.0,1.136,Erratic,39.67,0.0
+THM-039,Latin America,94,32,0.6596,2.938,0.245,Intermittent,48.58,0.6667
+THM-039,Middle East & Africa,58,58,0.0,1.0,0.192,Smooth,18.25,0.0
+THM-039,North America,94,89,0.0532,1.056,0.289,Smooth,81.08,0.0833
+THM-040,Europe,94,94,0.0,1.0,0.187,Smooth,68.42,0.0
+THM-040,India,94,94,0.0,1.0,0.124,Smooth,67.83,0.0
+THM-040,Latin America,94,94,0.0,1.0,0.252,Smooth,31.17,0.0
+THM-040,Middle East & Africa,58,58,0.0,1.0,0.198,Smooth,29.0,0.0
+THM-040,North America,94,94,0.0,1.0,0.211,Smooth,52.08,0.0
+THM-041,Asia Pacific,94,94,0.0,1.0,0.173,Smooth,57.83,0.0
+THM-041,India,94,90,0.0426,1.044,0.368,Smooth,89.33,0.0
+THM-041,Latin America,94,94,0.0,1.0,0.233,Smooth,49.58,0.0
+THM-041,Middle East & Africa,58,58,0.0,1.0,0.204,Smooth,49.92,0.0
+THM-041,North America,94,31,0.6702,3.032,0.136,Intermittent,23.08,0.6667
+THM-042,Asia Pacific,94,94,0.0,1.0,0.225,Smooth,21.08,0.0
+THM-042,Europe,94,94,0.0,1.0,0.46,Smooth,42.67,0.0
+THM-042,India,94,93,0.0106,1.011,0.38,Smooth,45.75,0.0
+THM-042,Latin America,94,94,0.0,1.0,0.946,Erratic,59.25,0.0
+THM-042,Middle East & Africa,58,58,0.0,1.0,0.243,Smooth,14.58,0.0
+THM-042,North America,94,94,0.0,1.0,0.18,Smooth,62.08,0.0
+THM-043,Asia Pacific,94,94,0.0,1.0,0.164,Smooth,95.42,0.0
+THM-043,Europe,94,94,0.0,1.0,0.116,Smooth,44.5,0.0
+THM-043,India,94,90,0.0426,1.044,0.537,Erratic,90.58,0.0833
+THM-043,Latin America,94,72,0.234,1.306,0.615,Erratic,71.5,0.1667
+THM-043,Middle East & Africa,58,58,0.0,1.0,0.216,Smooth,38.92,0.0
+THM-043,North America,94,32,0.6596,2.938,0.177,Intermittent,15.92,0.6667
+THM-044,Asia Pacific,94,94,0.0,1.0,0.189,Smooth,35.17,0.0
+THM-044,Europe,94,94,0.0,1.0,0.15,Smooth,79.33,0.0
+THM-044,India,94,91,0.0319,1.033,0.272,Smooth,64.33,0.0
+THM-044,Latin America,94,64,0.3191,1.469,3.112,Lumpy,42.42,0.0
+THM-045,Asia Pacific,94,94,0.0,1.0,0.242,Smooth,24.08,0.0
+THM-045,Europe,94,92,0.0213,1.022,0.321,Smooth,25.08,0.0
+THM-045,India,94,94,0.0,1.0,0.168,Smooth,56.17,0.0
+THM-045,Latin America,94,70,0.2553,1.343,0.436,Intermittent,53.75,0.1667
+THM-045,Middle East & Africa,58,19,0.6724,3.053,0.168,Intermittent,37.0,0.6667
+THM-046,Asia Pacific,94,94,0.0,1.0,0.263,Smooth,38.08,0.0
+THM-046,Europe,94,92,0.0213,1.022,0.311,Smooth,100.58,0.0
+THM-046,India,94,93,0.0106,1.011,0.382,Smooth,48.0,0.0
+THM-046,Latin America,94,90,0.0426,1.044,0.281,Smooth,61.42,0.0833
+THM-046,Middle East & Africa,58,53,0.0862,1.094,0.417,Smooth,32.58,0.0833
+THM-046,North America,94,94,0.0,1.0,0.182,Smooth,52.5,0.0
+THM-047,Europe,94,66,0.2979,1.424,0.162,Intermittent,60.92,0.25
+THM-047,India,94,71,0.2447,1.324,0.184,Intermittent,88.58,0.3333
+THM-047,Latin America,94,93,0.0106,1.011,0.303,Smooth,46.25,0.0
+THM-047,Middle East & Africa,58,58,0.0,1.0,0.184,Smooth,39.83,0.0
+THM-047,North America,94,91,0.0319,1.033,0.121,Smooth,87.75,0.0
+THM-048,Europe,94,94,0.0,1.0,0.075,Smooth,61.67,0.0
+THM-048,India,94,94,0.0,1.0,0.148,Smooth,90.75,0.0
+THM-048,Latin America,94,90,0.0426,1.044,0.133,Smooth,71.83,0.0
+THM-048,Middle East & Africa,58,58,0.0,1.0,0.161,Smooth,38.92,0.0
+THM-048,North America,94,92,0.0213,1.022,0.109,Smooth,98.08,0.0
+THM-049,Asia Pacific,94,94,0.0,1.0,0.113,Smooth,34.67,0.0
+THM-049,Europe,94,71,0.2447,1.324,0.156,Intermittent,63.5,0.3333
+THM-049,India,94,94,0.0,1.0,0.143,Smooth,124.5,0.0
+THM-049,Latin America,94,90,0.0426,1.044,0.102,Smooth,70.33,0.0833
+THM-049,Middle East & Africa,58,58,0.0,1.0,0.171,Smooth,33.5,0.0
+THM-049,North America,94,94,0.0,1.0,0.1,Smooth,90.75,0.0
+THM-050,Asia Pacific,94,94,0.0,1.0,0.148,Smooth,34.42,0.0
+THM-050,Europe,94,94,0.0,1.0,0.472,Smooth,25.17,0.0
+THM-050,Latin America,94,94,0.0,1.0,0.213,Smooth,127.58,0.0
+THM-050,North America,94,94,0.0,1.0,0.096,Smooth,87.33,0.0
+THM-051,Asia Pacific,94,35,0.6277,2.686,0.126,Intermittent,87.58,0.6667
+THM-051,Europe,94,94,0.0,1.0,0.403,Smooth,98.0,0.0
+THM-051,India,94,94,0.0,1.0,0.229,Smooth,19.17,0.0
+THM-051,Latin America,94,71,0.2447,1.324,0.142,Intermittent,80.33,0.1667
+THM-051,Middle East & Africa,58,57,0.0172,1.018,0.193,Smooth,20.0,0.0833
+THM-051,North America,94,94,0.0,1.0,0.125,Smooth,32.08,0.0
+THM-052,Europe,94,88,0.0638,1.068,0.134,Smooth,36.92,0.0833
+THM-052,India,94,89,0.0532,1.056,0.141,Smooth,67.67,0.0
+THM-052,Middle East & Africa,58,58,0.0,1.0,0.295,Smooth,17.08,0.0
+THM-052,North America,94,94,0.0,1.0,0.108,Smooth,70.92,0.0
+THM-053,Asia Pacific,94,94,0.0,1.0,0.08,Smooth,64.17,0.0
+THM-053,Europe,94,72,0.234,1.306,0.203,Smooth,84.0,0.0833
+THM-053,India,94,94,0.0,1.0,0.226,Smooth,32.67,0.0
+THM-053,Middle East & Africa,58,58,0.0,1.0,0.189,Smooth,21.83,0.0
+THM-054,Asia Pacific,94,94,0.0,1.0,0.096,Smooth,48.67,0.0
+THM-054,Europe,94,89,0.0532,1.056,0.09,Smooth,38.33,0.0833
+THM-054,India,94,94,0.0,1.0,0.108,Smooth,41.42,0.0
+THM-054,Middle East & Africa,58,58,0.0,1.0,0.201,Smooth,30.42,0.0
+THM-054,North America,94,93,0.0106,1.011,0.115,Smooth,57.08,0.0
+THM-055,Asia Pacific,26,26,0.0,1.0,0.214,Smooth,73.33,0.0
+THM-055,Europe,26,25,0.0385,1.04,0.061,Smooth,52.33,0.0833
+THM-055,India,26,26,0.0,1.0,0.144,Smooth,73.5,0.0
+THM-055,Latin America,26,9,0.6538,2.889,0.165,Intermittent,55.67,0.6667
+THM-055,Middle East & Africa,26,20,0.2308,1.3,0.252,Smooth,23.33,0.25
+THM-055,North America,26,26,0.0,1.0,0.183,Smooth,51.42,0.0
+THM-056,Asia Pacific,94,92,0.0213,1.022,0.156,Smooth,30.67,0.0833
+THM-056,Europe,94,88,0.0638,1.068,0.093,Smooth,73.0,0.0
+THM-056,Latin America,94,94,0.0,1.0,0.174,Smooth,56.75,0.0
+THM-056,Middle East & Africa,58,58,0.0,1.0,0.245,Smooth,22.67,0.0
+THM-056,North America,94,94,0.0,1.0,0.119,Smooth,60.08,0.0
+THM-057,Asia Pacific,48,39,0.1875,1.231,0.193,Smooth,85.08,0.25
+THM-057,Europe,48,48,0.0,1.0,0.169,Smooth,98.33,0.0
+THM-057,India,48,47,0.0208,1.021,0.182,Smooth,37.75,0.0
+THM-057,Latin America,48,46,0.0417,1.043,0.583,Erratic,69.58,0.0
+THM-058,Europe,71,67,0.0563,1.06,0.502,Erratic,55.67,0.0833
+THM-058,India,71,71,0.0,1.0,0.321,Smooth,74.83,0.0
+THM-058,Middle East & Africa,58,58,0.0,1.0,0.461,Smooth,23.25,0.0
+THM-058,North America,71,68,0.0423,1.044,0.312,Smooth,81.08,0.0
+THM-059,Asia Pacific,69,69,0.0,1.0,0.274,Smooth,76.75,0.0
+THM-059,Europe,69,69,0.0,1.0,0.318,Smooth,33.58,0.0
+THM-059,India,69,68,0.0145,1.015,0.274,Smooth,49.67,0.0
+THM-059,Latin America,69,69,0.0,1.0,0.767,Erratic,43.42,0.0
+THM-059,Middle East & Africa,58,55,0.0517,1.055,0.873,Erratic,29.67,0.0
+THM-059,North America,69,69,0.0,1.0,0.291,Smooth,129.67,0.0
+THM-060,Asia Pacific,47,47,0.0,1.0,0.139,Smooth,28.83,0.0
+THM-060,Europe,47,17,0.6383,2.765,0.161,Intermittent,60.0,0.5833
+THM-060,Middle East & Africa,47,16,0.6596,2.938,0.294,Intermittent,28.42,0.6667
+THM-060,North America,47,35,0.2553,1.343,0.11,Intermittent,65.17,0.25
+THM-061,Asia Pacific,65,21,0.6769,3.095,0.321,Intermittent,45.42,0.6667
+THM-061,Europe,65,65,0.0,1.0,0.268,Smooth,102.42,0.0
+THM-061,India,65,65,0.0,1.0,0.249,Smooth,63.17,0.0
+THM-061,Latin America,65,63,0.0308,1.032,0.291,Smooth,28.25,0.0
+THM-061,Middle East & Africa,58,54,0.069,1.074,0.874,Erratic,44.58,0.0833
+THM-061,North America,65,65,0.0,1.0,0.267,Smooth,80.33,0.0
+THM-062,Asia Pacific,49,49,0.0,1.0,0.17,Smooth,43.83,0.0
+THM-062,Europe,49,37,0.2449,1.324,0.191,Intermittent,24.25,0.1667
+THM-062,India,49,49,0.0,1.0,0.22,Smooth,102.67,0.0
+THM-062,Middle East & Africa,49,36,0.2653,1.361,0.214,Intermittent,39.92,0.25
+THM-063,Asia Pacific,49,47,0.0408,1.043,0.196,Smooth,18.42,0.0
+THM-063,India,49,49,0.0,1.0,0.237,Smooth,15.42,0.0
+THM-063,Latin America,49,47,0.0408,1.043,0.442,Smooth,62.92,0.0833
+THM-063,Middle East & Africa,49,49,0.0,1.0,0.252,Smooth,21.33,0.0
+THM-063,North America,49,32,0.3469,1.531,0.158,Intermittent,35.25,0.25
+THM-064,Asia Pacific,77,26,0.6623,2.962,0.399,Intermittent,112.42,0.6667
+THM-064,Europe,77,76,0.013,1.013,0.712,Erratic,83.58,0.0833
+THM-064,India,77,25,0.6753,3.08,0.289,Intermittent,44.58,0.6667
+THM-064,Latin America,77,68,0.1169,1.132,0.544,Erratic,160.83,0.0833
+THM-064,Middle East & Africa,58,57,0.0172,1.018,0.381,Smooth,23.33,0.0
+THM-064,North America,77,77,0.0,1.0,0.508,Erratic,54.25,0.0
+THM-065,Asia Pacific,94,94,0.0,1.0,0.163,Smooth,99.08,0.0
+THM-065,India,94,94,0.0,1.0,0.184,Smooth,27.67,0.0
+THM-065,Latin America,94,67,0.2872,1.403,0.134,Intermittent,87.17,0.3333
+THM-065,North America,94,33,0.6489,2.848,0.219,Intermittent,41.42,0.6667
+THM-066,Asia Pacific,76,56,0.2632,1.357,0.158,Intermittent,56.17,0.1667
+THM-066,Latin America,76,76,0.0,1.0,0.426,Smooth,44.0,0.0
+THM-066,Middle East & Africa,58,58,0.0,1.0,0.239,Smooth,20.0,0.0
+THM-066,North America,76,76,0.0,1.0,0.1,Smooth,29.42,0.0
+THM-067,Asia Pacific,94,92,0.0213,1.022,0.088,Smooth,48.25,0.0833
+THM-067,Europe,94,94,0.0,1.0,0.287,Smooth,33.0,0.0
+THM-067,India,94,90,0.0426,1.044,0.135,Smooth,58.33,0.0
+THM-067,Middle East & Africa,58,58,0.0,1.0,1.614,Erratic,40.58,0.0
+THM-067,North America,94,94,0.0,1.0,0.272,Smooth,127.42,0.0
+THM-068,Asia Pacific,94,91,0.0319,1.033,0.07,Smooth,116.92,0.0833
+THM-068,Europe,94,71,0.2447,1.324,0.16,Intermittent,57.33,0.25
+THM-068,India,94,93,0.0106,1.011,0.188,Smooth,75.67,0.0
+THM-068,Latin America,94,94,0.0,1.0,0.153,Smooth,50.42,0.0
+THM-068,Middle East & Africa,58,58,0.0,1.0,0.21,Smooth,26.75,0.0
+THM-068,North America,94,94,0.0,1.0,0.115,Smooth,44.17,0.0
+THM-069,Europe,80,76,0.05,1.053,0.161,Smooth,32.0,0.0
+THM-069,India,80,80,0.0,1.0,0.191,Smooth,50.0,0.0
+THM-069,Latin America,80,80,0.0,1.0,0.213,Smooth,76.08,0.0
+THM-069,Middle East & Africa,58,58,0.0,1.0,0.19,Smooth,28.42,0.0
+THM-070,Europe,94,91,0.0319,1.033,0.144,Smooth,73.58,0.0
+THM-070,India,94,70,0.2553,1.343,0.138,Intermittent,62.83,0.25
+THM-070,Latin America,94,94,0.0,1.0,0.159,Smooth,43.33,0.0
+THM-070,Middle East & Africa,58,56,0.0345,1.036,0.194,Smooth,30.92,0.0
+THM-070,North America,94,92,0.0213,1.022,0.106,Smooth,97.83,0.0
+THM-071,Asia Pacific,94,91,0.0319,1.033,0.333,Smooth,120.42,0.0
+THM-071,Europe,94,94,0.0,1.0,0.12,Smooth,92.5,0.0
+THM-071,India,94,34,0.6383,2.765,0.148,Intermittent,68.08,0.6667
+THM-071,Latin America,94,94,0.0,1.0,0.381,Smooth,50.42,0.0
+THM-071,Middle East & Africa,58,49,0.1552,1.184,0.256,Smooth,49.67,0.25
+THM-071,North America,94,93,0.0106,1.011,0.179,Smooth,19.92,0.0
+THM-072,Asia Pacific,94,32,0.6596,2.938,0.116,Intermittent,69.0,0.6667
+THM-072,India,94,93,0.0106,1.011,0.391,Smooth,66.08,0.0
+THM-072,Latin America,94,90,0.0426,1.044,0.162,Smooth,72.92,0.0833
+THM-072,North America,94,68,0.2766,1.382,0.084,Intermittent,202.17,0.1667
+THM-073,Asia Pacific,40,40,0.0,1.0,0.149,Smooth,61.0,0.0
+THM-073,Europe,40,39,0.025,1.026,0.381,Smooth,77.33,0.0
+THM-073,India,40,13,0.675,3.077,0.172,Intermittent,82.92,0.6667
+THM-073,Middle East & Africa,40,40,0.0,1.0,0.244,Smooth,26.0,0.0
+THM-073,North America,40,40,0.0,1.0,0.333,Smooth,92.75,0.0
+THM-074,Asia Pacific,94,94,0.0,1.0,0.18,Smooth,116.17,0.0
+THM-074,Europe,94,94,0.0,1.0,0.143,Smooth,70.83,0.0
+THM-074,India,94,94,0.0,1.0,0.159,Smooth,66.25,0.0
+THM-074,Latin America,94,94,0.0,1.0,0.123,Smooth,54.17,0.0
+THM-074,Middle East & Africa,57,57,0.0,1.0,0.237,Smooth,19.25,0.0
+THM-074,North America,94,74,0.2128,1.27,0.113,Smooth,93.08,0.1667
+THM-075,Asia Pacific,94,92,0.0213,1.022,0.866,Erratic,51.75,0.0
+THM-075,Europe,94,86,0.0851,1.093,0.153,Smooth,96.75,0.0833
+THM-075,India,94,72,0.234,1.306,0.379,Smooth,59.08,0.1667
+THM-075,Latin America,94,91,0.0319,1.033,0.149,Smooth,67.08,0.0
+THM-075,Middle East & Africa,58,58,0.0,1.0,0.186,Smooth,27.33,0.0
+THM-075,North America,94,94,0.0,1.0,0.075,Smooth,85.25,0.0
+THM-076,Asia Pacific,94,94,0.0,1.0,0.101,Smooth,96.75,0.0
+THM-076,Europe,94,94,0.0,1.0,0.113,Smooth,70.0,0.0
+THM-076,India,94,88,0.0638,1.068,0.338,Smooth,83.25,0.0833
+THM-076,Latin America,94,94,0.0,1.0,0.185,Smooth,27.0,0.0
+THM-076,Middle East & Africa,58,55,0.0517,1.055,0.493,Erratic,21.92,0.0
+THM-076,North America,94,33,0.6489,2.848,0.182,Intermittent,38.83,0.6667
+THM-077,Asia Pacific,94,93,0.0106,1.011,0.149,Smooth,42.92,0.0
+THM-077,Europe,94,31,0.6702,3.032,0.32,Intermittent,29.75,0.6667
+THM-077,India,94,94,0.0,1.0,0.363,Smooth,43.83,0.0
+THM-077,Latin America,94,94,0.0,1.0,0.137,Smooth,74.75,0.0
+THM-077,Middle East & Africa,58,56,0.0345,1.036,0.162,Smooth,30.25,0.0
+THM-077,North America,94,86,0.0851,1.093,0.1,Smooth,48.5,0.0833
+THM-078,Asia Pacific,42,13,0.6905,3.231,0.162,Intermittent,30.67,0.6667
+THM-078,Europe,42,41,0.0238,1.024,0.164,Smooth,67.92,0.0
+THM-078,India,42,14,0.6667,3.0,0.177,Intermittent,66.08,0.6667
+THM-078,Latin America,42,42,0.0,1.0,0.2,Smooth,45.25,0.0
+THM-078,Middle East & Africa,42,31,0.2619,1.355,0.23,Intermittent,23.67,0.25
+THM-079,Europe,83,83,0.0,1.0,0.315,Smooth,36.25,0.0
+THM-079,India,83,81,0.0241,1.025,0.37,Smooth,49.5,0.0
+THM-079,Latin America,83,83,0.0,1.0,0.429,Smooth,110.33,0.0
+THM-079,Middle East & Africa,58,44,0.2414,1.318,0.293,Smooth,18.83,0.25
+THM-079,North America,83,83,0.0,1.0,0.387,Smooth,79.58,0.0
+THM-080,Europe,51,50,0.0196,1.02,0.192,Smooth,50.58,0.0
+THM-080,Latin America,51,49,0.0392,1.041,0.326,Smooth,25.08,0.0
+THM-080,Middle East & Africa,51,50,0.0196,1.02,0.277,Smooth,16.08,0.0
+THM-080,North America,51,40,0.2157,1.275,0.301,Smooth,64.5,0.25

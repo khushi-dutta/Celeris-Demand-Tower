@@ -1,0 +1,15 @@
+{
+  "total_series_classified": 3083,
+  "intermittency_counts": {
+    "Smooth": 2539,
+    "Intermittent": 399,
+    "Erratic": 123,
+    "Lumpy": 22
+  },
+  "macro_lead_lag_rows": 392,
+  "macro_stability_counts": {
+    "Sign-Flip / Regime Shift": 26,
+    "Lag-Shifted": 16,
+    "Stable": 14
+  }
+}

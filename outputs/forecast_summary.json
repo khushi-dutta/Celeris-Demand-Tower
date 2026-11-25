@@ -1,0 +1,44 @@
+{
+  "submission_rows": 58219,
+  "test_rows_expected": 58219,
+  "nulls_in_submission": 0,
+  "min_forecast": 0,
+  "max_forecast": 552,
+  "total_19m_units_p50": 2940636,
+  "total_19m_units_p10": 1645486,
+  "total_19m_units_p90": 4596969,
+  "total_19m_revenue_p50_usd": 2656487660.67,
+  "hierarchy_reconciliation_max_diff": 0,
+  "backtest_summary": {
+    "Global LightGBM": {
+      "WAPE_Pct": 32.296,
+      "Bias_Pct": -3.711
+    },
+    "Hybrid (LGBM + SBA)": {
+      "WAPE_Pct": 32.97,
+      "Bias_Pct": -3.866
+    },
+    "Moving Average (6M)": {
+      "WAPE_Pct": 44.984,
+      "Bias_Pct": -0.809
+    },
+    "SBA Intermittent": {
+      "WAPE_Pct": 43.334,
+      "Bias_Pct": -10.689
+    },
+    "Seasonal Naive": {
+      "WAPE_Pct": 41.244,
+      "Bias_Pct": -2.436
+    }
+  },
+  "replacement_curve_learned": {
+    "ramp_by_month_since_launch": {
+      "0": 0.177,
+      "1": 0.456,
+      "2": 0.766,
+      "3": 0.792,
+      "4": 0.822,
+      "5": 1.03
+    }
+  }
+}
