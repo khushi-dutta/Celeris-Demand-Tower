@@ -26,11 +26,11 @@ st.markdown(
     <style>
     .block-container { padding-top: 3.75rem; padding-bottom: 2.5rem; max-width: 1480px; }
     [data-testid="stMetric"] {
-        background: linear-gradient(145deg, rgba(30, 41, 59, 0.92), rgba(15, 23, 42, 0.96));
-        border: 1px solid rgba(56, 189, 248, 0.22);
+        background: linear-gradient(145deg, rgba(24, 30, 39, 0.94), rgba(13, 17, 23, 0.98));
+        border: 1px solid rgba(148, 163, 184, 0.18);
         border-radius: 12px;
         padding: 0.85rem 1rem;
-        box-shadow: 0 4px 16px rgba(2, 6, 23, 0.35);
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
     }
     [data-testid="stMetricLabel"] {
         font-size: 0.8rem;
@@ -45,14 +45,14 @@ st.markdown(
         color: #f8fafc;
     }
     .section-banner {
-        background: linear-gradient(120deg, #0f172a 0%, #1e293b 55%, #0c4a6e 100%);
+        background: linear-gradient(125deg, #11161d 0%, #1a222d 62%, #122620 100%);
         color: #f8fafc;
         padding: 1.1rem 1.35rem;
         border-radius: 14px;
-        border: 1px solid rgba(56, 189, 248, 0.28);
-        border-left: 5px solid #38bdf8;
+        border: 1px solid rgba(148, 163, 184, 0.22);
+        border-left: 4px solid #10b981;
         margin-bottom: 1.15rem;
-        box-shadow: 0 8px 24px rgba(2, 6, 23, 0.4);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
     }
     .pill-row {
         display: flex;
@@ -66,18 +66,18 @@ st.markdown(
         border-radius: 999px;
         font-size: 0.76rem;
         font-weight: 600;
-        background: rgba(56, 189, 248, 0.14);
-        color: #7dd3fc;
-        border: 1px solid rgba(56, 189, 248, 0.35);
+        background: rgba(148, 163, 184, 0.12);
+        color: #e2e8f0;
+        border: 1px solid rgba(148, 163, 184, 0.28);
     }
     .status-pill-green {
         background: rgba(16, 185, 129, 0.14);
         color: #6ee7b7;
-        border: 1px solid rgba(16, 185, 129, 0.35);
+        border: 1px solid rgba(16, 185, 129, 0.32);
     }
     .insight-card {
-        background: rgba(30, 41, 59, 0.72);
-        border: 1px solid rgba(148, 163, 184, 0.2);
+        background: rgba(24, 30, 39, 0.78);
+        border: 1px solid rgba(148, 163, 184, 0.18);
         border-left: 4px solid #10b981;
         border-radius: 10px;
         padding: 0.85rem 1rem;
@@ -95,8 +95,8 @@ st.markdown(
         line-height: 1.45;
     }
     .sidebar-brand {
-        background: linear-gradient(135deg, rgba(14, 165, 233, 0.18), rgba(16, 185, 129, 0.12));
-        border: 1px solid rgba(56, 189, 248, 0.3);
+        background: linear-gradient(135deg, rgba(24, 30, 39, 0.92), rgba(16, 185, 129, 0.10));
+        border: 1px solid rgba(148, 163, 184, 0.22);
         border-radius: 12px;
         padding: 0.85rem 0.95rem;
         margin-bottom: 0.75rem;
@@ -512,7 +512,7 @@ if selected_view.startswith("1."):
             <span class="status-pill">Active Series: {active_series:,} / {total_series:,}</span>
             <span class="status-pill">Horizon: 19 Months (2026-11 → 2028-05)</span>
             <span class="status-pill">Hierarchy Recon Max Diff: {recon_diff}</span>
-            <span class="status-pill status-pill-green">Submission Ready: {sub_rows:,} rows · {sub_nulls} nulls</span>
+            <span class="status-pill status-pill-green">Forecast Plan Verified: {sub_rows:,} rows · {sub_nulls} nulls</span>
           </div>
         </div>
         """,
@@ -1419,20 +1419,20 @@ elif selected_view.startswith("11."):
 
 # ---------------- VIEW 12: Data & Report Download ----------------
 elif selected_view.startswith("12."):
-    st.subheader("Export Pipeline Outputs & Submission Readiness")
+    st.subheader("Export Pipeline Outputs & Forecast Integrity")
 
     sub_df = data["sub"]
     pred_col = [c for c in sub_df.columns if c not in ("ID", "Date", "SKU_ID", "Region")][-1] if not sub_df.empty else None
     min_val = float(sub_df[pred_col].min()) if pred_col else 0.0
     sc1, sc2, sc3, sc4 = st.columns(4)
-    sc1.metric("Submission Rows", f"{len(sub_df):,}")
+    sc1.metric("Forecast Rows", f"{len(sub_df):,}")
     sc2.metric("Missing / Null Values", f"{int(sub_df.isna().sum().sum())}")
     sc3.metric("Min Forecast Value", f"{min_val:,.2f}")
     sc4.metric("Hierarchy Recon Max Diff", f"{data['fc_sum'].get('hierarchy_reconciliation_max_diff', 0.0)}")
 
     st.write("All figures in this Control Tower are loaded directly from `outputs/`. Download key deliverables below:")
     downloads = [
-        ("submission.csv", "Submission CSV (test.csv forecasts)", "text/csv"),
+        ("submission.csv", "Final Forecast CSV (test.csv horizon)", "text/csv"),
         ("forecast_detailed.csv", "Detailed Forecasts (P10/P50/P90 & Revenue)", "text/csv"),
         ("anomaly_register.csv", "Anomaly Register (Errors, Events, Stockouts)", "text/csv"),
         ("behavioral_shifts.csv", "Behavioral Shifts (Cycles, Switches, Dormant)", "text/csv"),

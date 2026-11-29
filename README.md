@@ -1,10 +1,11 @@
 <!-- HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=240&color=0:0F172A,50:0369A1,100:10B981&text=Celeris%20Demand%20Tower&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=50&desc=Unconstrained%20Demand%20Reconstruction%20%C2%B7%2019-Month%20Demand%20Forecasting&descAlignY=74&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=240&color=0:0B0F14,55:1E293B,100:065F46&text=Celeris%20Demand%20Tower&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=50&desc=Unconstrained%20Demand%20Reconstruction%20%C2%B7%2019-Month%20Demand%20Forecasting&descAlignY=74&descSize=17" width="100%"/>
 
 <br/>
 
+[![Live Control Tower](https://img.shields.io/badge/Live_Control_Tower-Launch_App-10B981?style=for-the-badge&logo=streamlit&logoColor=white)](https://celeris-demand-tower-me6kkvdqz9gbhjpb2kklfk.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/Model-LightGBM_Ensemble-02569B?style=for-the-badge)
 ![Streamlit](https://img.shields.io/badge/Control_Tower-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
@@ -37,7 +38,7 @@
 </tr>
 </table>
 
-**[Live Control Tower](#quick-start)** *(Streamlit deployment link coming soon — run locally via `streamlit run app.py`)*
+**[Open Live Control Tower](https://celeris-demand-tower-me6kkvdqz9gbhjpb2kklfk.streamlit.app/)** (Deployed Streamlit App, or run locally via `streamlit run app.py`)
 
 </div>
 
@@ -126,7 +127,7 @@ flowchart LR
 ## How It Works (Deep Dives)
 
 <details>
-<summary><strong>Workstream 1: Data Cleaning & Quality Gate (src/cleaning.py) — 14-Category Audit</strong></summary>
+<summary><strong>Workstream 1: Data Cleaning & Quality Gate (src/cleaning.py) | 14-Category Audit</strong></summary>
 
 Logged in [outputs/data_quality_report.json](outputs/data_quality_report.json). Net result: `248,248` raw rows cleaned to `245,538` unique `(Date, SKU_ID, Region)` rows with `0` nulls and exact `Units x Price = Revenue`.
 
@@ -162,7 +163,7 @@ Logged in [outputs/data_quality_report.json](outputs/data_quality_report.json). 
 </details>
 
 <details>
-<summary><strong>Control Tower Dashboard (app.py) — 12 Interactive Views</strong></summary>
+<summary><strong>Control Tower Dashboard (app.py) | 12 Interactive Views</strong></summary>
 
 Reads precomputed `outputs/` via `@st.cache_resource` with column-pruned CSV loading and 5 shared global filters (**Product Family**, **SKU ID**, **Region**, **Sales Channel**, **Customer**):
 
@@ -230,6 +231,6 @@ Celeris-Demand-Tower/
 
 *"Corrupted ERP History In. Reconciled, Calibrated 19-Month Demand Plan Out."*
 
-[![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:0369A1,100:10B981&height=110&section=footer&animation=fadeIn)](https://github.com/khushi-dutta/Celeris-Demand-Tower)
+[![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:0B0F14,55:1E293B,100:065F46&height=110&section=footer&animation=fadeIn)](https://github.com/khushi-dutta/Celeris-Demand-Tower)
 
 </div>
