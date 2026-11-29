@@ -137,6 +137,24 @@ data = load_all_outputs()
 train_raw_ref = data["train"]
 fc_raw_ref = data["fc"]
 
+# Enrich auxiliary tables with metadata so all 5 shared filters work consistently
+_sr_meta = (
+    train_raw_ref.sort_values("Date")
+    .groupby(["SKU_ID", "Region"], as_index=False)
+    .agg(
+        Product_Family=("Product_Family", "first"),
+        Customer_Name=("Customer_Name", "last"),
+        Sales_Channel=("Sales_Channel", "last"),
+    )
+)
+_dsr_meta = train_raw_ref[
+    ["Date", "SKU_ID", "Region", "Product_Family", "Customer_Name", "Sales_Channel"]
+].drop_duplicates(["Date", "SKU_ID", "Region"])
+
+data["interm_enriched"] = data["interm"].merge(_sr_meta, on=["SKU_ID", "Region"], how="left")
+data["beh_enriched"] = data["beh"].merge(_sr_meta, on=["SKU_ID", "Region"], how="left") if not data["beh"].empty else data["beh"]
+data["stock_enriched"] = data["stock"].merge(_dsr_meta, on=["Date", "SKU_ID", "Region"], how="left")
+
 # ---------------- Sidebar: Shared Filters + View Navigation ----------------
 st.sidebar.title("Celeris Control Tower")
 st.sidebar.caption("History: 2019-01 → 2026-10 | Forecast: 2026-11 → 2028-05")
@@ -257,11 +275,12 @@ if selected_view.startswith("1."):
         fig.add_trace(go.Scatter(x=fc_m["Date"], y=fc_m["P50"], name="Forecast P50 (2026-11 → 2028-05)", line=dict(color="#10b981", width=3)))
         fig.update_yaxes(title_text="Monthly Units")
     else:
-        fig.add_trace(go.Scatter(x=hist_m["Date"], y=hist_m["Revenue_USD"], name="Historical Revenue (USD)", line=dict(color="#2563eb", width=2.5)))
+        fig.add_trace(go.Scatter(x=hist_m["Date"], y=hist_m["Revenue_USD"], name="Shipped Revenue (USD)", line=dict(color="#64748b", width=1.8, dash="dot")))
+        fig.add_trace(go.Scatter(x=hist_m["Date"], y=hist_m["Unconstrained_Revenue_USD"], name="Demand-Valued Revenue (Unconstrained USD)", line=dict(color="#2563eb", width=2.5)))
         if not hist_m.empty and not fc_m.empty:
-            fig.add_trace(go.Scatter(x=[hist_m["Date"].iloc[-1], fc_m["Date"].iloc[0]], y=[hist_m["Revenue_USD"].iloc[-1], fc_m["Rev_P50"].iloc[0]], showlegend=False, line=dict(color="#10b981", width=2, dash="dash")))
+            fig.add_trace(go.Scatter(x=[hist_m["Date"].iloc[-1], fc_m["Date"].iloc[0]], y=[hist_m["Unconstrained_Revenue_USD"].iloc[-1], fc_m["Rev_P50"].iloc[0]], showlegend=False, line=dict(color="#10b981", width=2, dash="dash")))
         fig.add_trace(go.Scatter(x=fc_m["Date"], y=fc_m["Rev_P90"], line=dict(width=0), showlegend=False))
-        fig.add_trace(go.Scatter(x=fc_m["Date"], y=fc_m["Rev_P10"], name="P10–P90 Revenue Band", fill="tonexty", fillcolor="rgba(16,185,129,0.18)", line=dict(width=0)))
+        fig.add_trace(go.Scatter(x=fc_m["Date"], y=fc_m["Rev_P10"], name="Row-Sum P10–P90 Revenue Band", fill="tonexty", fillcolor="rgba(16,185,129,0.18)", line=dict(width=0)))
         fig.add_trace(go.Scatter(x=fc_m["Date"], y=fc_m["Rev_P50"], name="Forecast Revenue P50", line=dict(color="#10b981", width=3)))
         fig.update_yaxes(title_text="Monthly Revenue (USD)")
 
@@ -308,54 +327,64 @@ elif selected_view.startswith("2."):
         {"File": "train.csv", "Issue_Type": "Units_Sold Recovered from Revenue / Zero", "Rows_Affected": tr["reconciliation"]["recovered_na_units_from_revenue"] + tr["reconciliation"]["recovered_na_units_zero_revenue"], "Resolution": "Exact reconciliation"},
         {"File": "train.csv", "Issue_Type": "Units / Revenue 10x-100x & Digit Typos", "Rows_Affected": tr["reconciliation"]["fixed_units_10x_100x_errors"] + tr["reconciliation"]["fixed_revenue_10x_100x_errors"] + tr["reconciliation"]["fixed_revenue_digit_typos"], "Resolution": "Reconciled via canonical price & baseline"},
         {"File": "train.csv", "Issue_Type": "ERP Migration Missing Units + Missing Internal Rows", "Rows_Affected": tr["reconciliation"]["remaining_missing_units_erp_migration"] + tr["missing_internal_rows_inserted"], "Resolution": "Inserted & interpolated"},
-        {"File": "macro_indicators.csv", "Issue_Type": "2019 Scale x100, 2023-05 PMI x10, Dup 2022-06, 5 NaNs", "Rows_Affected": 12 + 1 + 1 + 5, "Resolution": "Fixed & interpolated"},
+        {"File": "macro_indicators.csv", "Issue_Type": "Scale/Decimal Shifts, Dup Dates & Missing Cells", "Rows_Affected": mac.get("total_scale_errors_fixed", 0) + mac.get("decimal_shift_count", 0) + mac.get("duplicate_dates", 0) + mac.get("interpolated_cells", 0), "Resolution": "Rescaled, averaged dups & interpolated"},
     ]
     issue_df = pd.DataFrame(issue_rows)
+    st.caption("Note: Issue counts above reflect affected cells/checks per category and may overlap when a single row had multiple issues.")
     col_l, col_r = st.columns([1.4, 1])
     with col_l:
-        st.plotly_chart(px.bar(issue_df.sort_values("Rows_Affected"), x="Rows_Affected", y="Issue_Type", color="File", orientation="h", title="Data Quality Issues Detected & Resolved"), width="stretch")
+        st.plotly_chart(px.bar(issue_df.sort_values("Rows_Affected"), x="Rows_Affected", y="Issue_Type", color="File", orientation="h", title="Data Quality Issues Detected & Resolved (Cell/Check Counts)"), width="stretch")
     with col_r:
+        raw_reg_nulls = tr.get("raw_nulls", {}).get("Region", 0)
+        rem_dups = int(tr["clean_rows"] - tr.get("unique_date_sku_region", tr["clean_rows"]))
+        rem_erp_na = int(tr_f["Units_Sold_Imputed"].isna().sum()) if not tr_f.empty else 0
         comp_df = pd.DataFrame([
-            {"Metric": "Schema / Label Nulls (train)", "Before": sum(tr["raw_nulls"].values()), "After": tr["remaining_null_regions"]},
-            {"Metric": "Duplicate Record_IDs", "Before": tr["duplicate_record_ids_removed"], "After": 0},
-            {"Metric": "Price/Unit/Rev Mismatches", "Before": sum(tr["price_fixes"].values()) + sum(tr["reconciliation"].values()), "After": 0},
-            {"Metric": "Macro Missing/Dup Cells", "Before": len(mac["raw_nulls"]) + mac["duplicate_dates"] + 13, "After": mac["clean_nulls"]},
+            {"Metric": "Null Regions (train)", "Before": raw_reg_nulls, "After": tr["remaining_null_regions"]},
+            {"Metric": "Ambiguous Region Imputations", "Before": raw_reg_nulls, "After": tr.get("ambiguous_region_imputations", 0)},
+            {"Metric": "Duplicate (Date, SKU, Region) Keys", "Before": tr["duplicate_date_sku_region_removed"], "After": rem_dups},
+            {"Metric": "Missing Units_Sold_Imputed", "Before": tr["reconciliation"]["remaining_missing_units_erp_migration"], "After": rem_erp_na},
+            {"Metric": "Macro Null Cells", "Before": mac.get("raw_null_cells", sum(mac.get("raw_nulls", {}).values())), "After": mac["clean_nulls"]},
         ])
-        st.markdown("#### Before vs After Cleaning Scorecard")
+        st.markdown("#### Before vs After Cleaning Scorecard (Comparable Metrics)")
         st.dataframe(comp_df, width="stretch", hide_index=True)
     st.dataframe(issue_df, width="stretch", hide_index=True)
 
 # ---------------- VIEW 3: Demand Explorer ----------------
 elif selected_view.startswith("3."):
     st.subheader("Demand Explorer — Hierarchy, Seasonality, Intermittency & Lifecycle")
-    drill = tr_f.groupby(["Product_Family", "SKU_ID", "Region", "Customer_Name"], as_index=False).agg(
-        Total_Unconstrained=("Unconstrained_Demand", "sum"),
-        Total_Shipped=("Units_Sold_Imputed", "sum"),
-        Total_Revenue=("Revenue_USD", "sum"),
-        Zero_Months=("Unconstrained_Demand", lambda s: int((s == 0).sum())),
-        Active_Months=("Date", "count"),
-    )
-    drill["Zero_Pct"] = (drill["Zero_Months"] / drill["Active_Months"] * 100.0).round(1)
-    st.dataframe(drill.sort_values("Total_Unconstrained", ascending=False).head(250), width="stretch", hide_index=True)
+    if tr_f.empty:
+        st.info("No historical records match the current filter selection.")
+    else:
+        drill = tr_f.groupby(["Product_Family", "SKU_ID", "Region", "Customer_Name"], as_index=False).agg(
+            Total_Unconstrained=("Unconstrained_Demand", "sum"),
+            Total_Shipped=("Units_Sold_Imputed", "sum"),
+            Total_Revenue=("Revenue_USD", "sum"),
+            Zero_Months=("Unconstrained_Demand", lambda s: int((s == 0).sum())),
+            Active_Months=("Date", "count"),
+        )
+        drill["Zero_Pct"] = (drill["Zero_Months"] / drill["Active_Months"] * 100.0).round(1)
+        sku_lc = data["sku"][["SKU_ID", "Lifecycle_Status", "Launch_Date", "EOL_Date", "Replaces_SKU"]].drop_duplicates("SKU_ID")
+        drill = drill.merge(sku_lc, on="SKU_ID", how="left")
+        st.dataframe(drill.sort_values("Total_Unconstrained", ascending=False).head(250), width="stretch", hide_index=True)
 
-    c1, c2 = st.columns(2)
-    with c1:
-        seas = tr_f.groupby(["Product_Family", "Month"], as_index=False)["Unconstrained_Demand"].mean()
-        seas_piv = seas.pivot(index="Product_Family", columns="Month", values="Unconstrained_Demand")
-        seas_norm = seas_piv.div(seas_piv.mean(axis=1), axis=0)
-        st.plotly_chart(px.imshow(seas_norm, text_auto=".2f", color_continuous_scale="RdYlBu_r", title="Seasonality Index (Mean = 1.0) by Family & Month"), width="stretch")
-    with c2:
-        int_f = apply_shared_filters(data["interm"], sel_fams, sel_skus, sel_regs, [], [])
-        if not int_f.empty:
-            st.plotly_chart(
-                px.scatter(
-                    int_f, x="ADI", y="CV2", color="Intermittency_Class",
-                    hover_data=["SKU_ID", "Region", "Zero_Month_Pct"],
-                    title="Syntetos-Boylan Intermittency Classification (ADI vs CV²)",
-                    log_x=True,
-                ),
-                width="stretch",
-            )
+        c1, c2 = st.columns(2)
+        with c1:
+            seas = tr_f.groupby(["Product_Family", "Month"], as_index=False)["Unconstrained_Demand"].mean()
+            seas_piv = seas.pivot(index="Product_Family", columns="Month", values="Unconstrained_Demand")
+            seas_norm = seas_piv.div(seas_piv.mean(axis=1), axis=0)
+            st.plotly_chart(px.imshow(seas_norm, text_auto=".2f", color_continuous_scale="RdYlBu_r", title="Seasonality Index (Mean = 1.0) by Family & Month"), width="stretch")
+        with c2:
+            int_f = apply_shared_filters(data["interm_enriched"], sel_fams, sel_skus, sel_regs, sel_chans, sel_custs)
+            if not int_f.empty:
+                st.plotly_chart(
+                    px.scatter(
+                        int_f, x="ADI", y="CV2", color="Intermittency_Class",
+                        hover_data=["SKU_ID", "Region", "Zero_Month_Pct"],
+                        title="Syntetos-Boylan Intermittency Classification (ADI vs CV²)",
+                        log_x=True,
+                    ),
+                    width="stretch",
+                )
 
 # ---------------- VIEW 4: Anomaly Monitor ----------------
 elif selected_view.startswith("4."):
@@ -376,11 +405,38 @@ elif selected_view.startswith("4."):
     non_norm = anom_f[anom_f["Category"] != "Data Error"].groupby(["Date", "Anomaly_Type"], as_index=False)["Unconstrained_Demand"].sum()
     if len(sel_skus) == 1 and len(sel_regs) == 1:
         pts = anom_f
-        fig.add_trace(go.Scatter(x=pts["Date"], y=pts["Unconstrained_Demand"], mode="markers", text=pts["Anomaly_Type"] + ": " + pts["Reason"], name="Flagged Anomalies", marker=dict(size=10, color="#ef4444", symbol="diamond")))
+        fig.add_trace(
+            go.Scatter(
+                x=pts["Date"],
+                y=pts["Unconstrained_Demand"],
+                mode="markers",
+                text=pts["Anomaly_Type"] + ": " + pts["Reason"] + "<br>Action: " + pts["Action_Taken"],
+                hovertemplate="%{x}<br>Units: %{y}<br>%{text}<extra></extra>",
+                name="Flagged Anomalies",
+                marker=dict(size=10, color="#ef4444", symbol="diamond"),
+            )
+        )
     else:
-        ev_dates = non_norm.groupby("Date", as_index=False)["Anomaly_Type"].agg(lambda s: ", ".join(sorted(set(s))[:2]))
-        ev_m = tot_ts.merge(ev_dates, on="Date", how="inner")
-        fig.add_trace(go.Scatter(x=ev_m["Date"], y=ev_m["Unconstrained"], mode="markers", text=ev_m["Anomaly_Type"], name="Months with Major Events/Stockouts", marker=dict(size=8, color="#ef4444")))
+        ev_dates = non_norm.groupby("Date", as_index=False).agg(
+            Anomaly_Type=("Anomaly_Type", lambda s: ", ".join(sorted(set(s))[:2]))
+        )
+        act_dates = (
+            anom_f[anom_f["Category"] != "Data Error"]
+            .groupby("Date", as_index=False)["Action_Taken"]
+            .agg(lambda s: ", ".join(sorted(set(s))[:2]))
+        )
+        ev_m = tot_ts.merge(ev_dates, on="Date", how="inner").merge(act_dates, on="Date", how="left")
+        fig.add_trace(
+            go.Scatter(
+                x=ev_m["Date"],
+                y=ev_m["Unconstrained"],
+                mode="markers",
+                text=ev_m["Anomaly_Type"] + "<br>Action: " + ev_m["Action_Taken"].fillna(""),
+                hovertemplate="%{x}<br>Units: %{y}<br>%{text}<extra></extra>",
+                name="Months with Major Events/Stockouts",
+                marker=dict(size=8, color="#ef4444"),
+            )
+        )
     fig.update_layout(height=380, title="Time Series with Flagged Anomalies & Stockout Reconstruction", hovermode="x unified")
     st.plotly_chart(fig, width="stretch")
 
@@ -390,34 +446,62 @@ elif selected_view.startswith("4."):
         show_anom = anom_f[anom_f["Category"].isin(cat_sel)] if cat_sel else anom_f
         st.dataframe(show_anom.head(500), width="stretch", hide_index=True)
     with tab2:
-        beh_f = apply_shared_filters(data["beh"], [], sel_skus, sel_regs, [], [])
+        beh_f = apply_shared_filters(data["beh_enriched"], sel_fams, sel_skus, sel_regs, sel_chans, sel_custs)
         st.dataframe(beh_f, width="stretch", hide_index=True)
 
 # ---------------- VIEW 5: Forecast & Accuracy ----------------
 elif selected_view.startswith("5."):
     st.subheader("Forecast & Accuracy — 19-Month Rolling-Origin Backtest & Future Horizon")
 
-    # Compute dynamic WAPE and Bias on filtered bt_f
-    if not bt_f.empty:
+    if bt_f.empty:
+        st.info("No backtest predictions match the current filter selection.")
+    else:
         model_cols = [
             ("Seasonal Naive", "Pred_Seasonal_Naive"),
             ("Moving Average (6M)", "Pred_MA6"),
             ("SBA Intermittent", "Pred_SBA"),
-            ("Global LightGBM", "Pred_ML"),
+            ("Global LightGBM (Raw)", "Pred_ML"),
             ("Hybrid (LGBM + SBA)", "Pred_Hybrid"),
         ]
+        if "Pred_Final_Pipeline" in bt_f.columns:
+            model_cols.append(("Final Pipeline (Reconciled)", "Pred_Final_Pipeline"))
+
         m_rows = []
         for m_name, col in model_cols:
             w, b = compute_wape_bias(bt_f["Actual"].values, bt_f[col].values)
-            m_rows.append({"Model": m_name, "WAPE_Pct": round(w, 2), "Bias_Pct": round(b, 2)})
+            f1 = bt_f[bt_f["Fold"] == 1]
+            f2 = bt_f[bt_f["Fold"] == 2]
+            w1, b1 = compute_wape_bias(f1["Actual"].values, f1[col].values) if not f1.empty else (0.0, 0.0)
+            w2, b2 = compute_wape_bias(f2["Actual"].values, f2[col].values) if not f2.empty else (0.0, 0.0)
+            m_rows.append({
+                "Model": m_name,
+                "WAPE_Pct": round(w, 2),
+                "Bias_Pct": round(b, 2),
+                "Fold1_WAPE": round(w1, 2),
+                "Fold1_Bias": round(b1, 2),
+                "Fold2_WAPE": round(w2, 2),
+                "Fold2_Bias": round(b2, 2),
+            })
         m_df = pd.DataFrame(m_rows)
         best_row = m_df.sort_values("WAPE_Pct").iloc[0]
 
-        c1, c2, c3, c4 = st.columns(4)
+        c1, c2, c3, c4, c5 = st.columns(5)
         c1.metric("Best Model (Filtered)", best_row["Model"])
         c2.metric("Backtest WAPE (19M Avg)", f"{best_row['WAPE_Pct']:.2f}%")
-        c3.metric("Backtest Bias", f"{best_row['Bias_Pct']:+.2f}%")
-        c4.metric("Hierarchy Recon Max Diff", f"{data['fc_sum']['hierarchy_reconciliation_max_diff']}")
+        c3.metric("Fold 1 Bias (2023-09)", f"{best_row['Fold1_Bias']:+.2f}%")
+        c4.metric("Fold 2 Bias (2025-03)", f"{best_row['Fold2_Bias']:+.2f}%")
+        c5.metric("Hierarchy Recon Max Diff", f"{data['fc_sum']['hierarchy_reconciliation_max_diff']}")
+
+        st.dataframe(m_df.sort_values("WAPE_Pct"), width="stretch", hide_index=True)
+
+        eval_col = "Pred_Final_Pipeline" if "Pred_Final_Pipeline" in bt_f.columns else "Pred_ML"
+        if "Target_Type" in bt_f.columns:
+            st.markdown("#### Accuracy by Target Provenance (Observed vs Known Stockout vs Reconstructed)")
+            tt_rows = []
+            for tt, g in bt_f.groupby("Target_Type"):
+                wt, bt_v = compute_wape_bias(g["Actual"].values, g[eval_col].values)
+                tt_rows.append({"Target_Type": tt, "Rows": len(g), "WAPE_Pct": round(wt, 2), "Bias_Pct": round(bt_v, 2)})
+            st.dataframe(pd.DataFrame(tt_rows), width="stretch", hide_index=True)
 
         col_a, col_b = st.columns(2)
         with col_a:
@@ -425,14 +509,13 @@ elif selected_view.startswith("5."):
         with col_b:
             h_rows = []
             for h, g in bt_f.groupby("Horizon"):
-                w_ml, b_ml = compute_wape_bias(g["Actual"].values, g["Pred_ML"].values)
+                w_ml, b_ml = compute_wape_bias(g["Actual"].values, g[eval_col].values)
                 w_sn, _ = compute_wape_bias(g["Actual"].values, g["Pred_Seasonal_Naive"].values)
-                h_rows.append({"Horizon": int(h), "Global_LGBM_WAPE": w_ml, "SeasonalNaive_WAPE": w_sn, "Global_LGBM_Bias": b_ml})
+                h_rows.append({"Horizon": int(h), "Final_Pipeline_WAPE": w_ml, "SeasonalNaive_WAPE": w_sn, "Final_Pipeline_Bias": b_ml})
             h_df = pd.DataFrame(h_rows).sort_values("Horizon")
-            fig_h = px.line(h_df, x="Horizon", y=["Global_LGBM_WAPE", "SeasonalNaive_WAPE"], markers=True, title="WAPE (%) by Forecast Horizon (Months 1–19)")
+            fig_h = px.line(h_df, x="Horizon", y=["Final_Pipeline_WAPE", "SeasonalNaive_WAPE"], markers=True, title="WAPE (%) by Forecast Horizon (Months 1–19)")
             st.plotly_chart(fig_h, width="stretch")
 
-        # Multi-level Hierarchy Accuracy Ladder
         st.markdown("#### Forecast Accuracy Across Hierarchy Levels (19-Month Rolling Backtest)")
         ladder_specs = [
             ("SKU × Region × Month (Row Grain)", ["Fold", "Date", "SKU_ID", "Region"]),
@@ -445,32 +528,36 @@ elif selected_view.startswith("5."):
         ladder_rows = []
         for lvl_name, grp_cols in ladder_specs:
             if all(c in bt_f.columns for c in grp_cols):
-                g_lvl = bt_f.groupby(grp_cols, as_index=False)[["Actual", "Pred_ML", "Pred_Seasonal_Naive"]].sum()
-                w_ml, b_ml = compute_wape_bias(g_lvl["Actual"].values, g_lvl["Pred_ML"].values)
+                g_lvl = bt_f.groupby(grp_cols, as_index=False)[["Actual", eval_col, "Pred_Seasonal_Naive"]].sum()
+                w_ml, b_ml = compute_wape_bias(g_lvl["Actual"].values, g_lvl[eval_col].values)
                 w_sn, _ = compute_wape_bias(g_lvl["Actual"].values, g_lvl["Pred_Seasonal_Naive"].values)
                 ladder_rows.append({
                     "Aggregation Level": lvl_name,
-                    "Global LightGBM WAPE (%)": round(w_ml, 2),
-                    "Accuracy (1 - WAPE)": f"{100 - w_ml:.2f}%",
+                    "Final Pipeline WAPE (%)": round(w_ml, 2),
                     "Bias (%)": round(b_ml, 2),
                     "Seasonal Naive WAPE (%)": round(w_sn, 2),
                 })
         st.dataframe(pd.DataFrame(ladder_rows), width="stretch", hide_index=True)
 
-        # WAPE & Bias by Family and Region
-        col_c, col_d = st.columns(2)
+        col_c, col_d, col_e = st.columns(3)
         with col_c:
             fam_acc = [
-                {"Product_Family": fam, **dict(zip(["WAPE_Pct", "Bias_Pct"], compute_wape_bias(g["Actual"].values, g["Pred_ML"].values)))}
+                {"Product_Family": fam, **dict(zip(["WAPE_Pct", "Bias_Pct"], compute_wape_bias(g["Actual"].values, g[eval_col].values)))}
                 for fam, g in bt_f.groupby("Product_Family")
             ]
             st.dataframe(pd.DataFrame(fam_acc).sort_values("WAPE_Pct").round(2), width="stretch", hide_index=True)
         with col_d:
             reg_acc = [
-                {"Region": reg, **dict(zip(["WAPE_Pct", "Bias_Pct"], compute_wape_bias(g["Actual"].values, g["Pred_ML"].values)))}
+                {"Region": reg, **dict(zip(["WAPE_Pct", "Bias_Pct"], compute_wape_bias(g["Actual"].values, g[eval_col].values)))}
                 for reg, g in bt_f.groupby("Region")
             ]
             st.dataframe(pd.DataFrame(reg_acc).sort_values("WAPE_Pct").round(2), width="stretch", hide_index=True)
+        with col_e:
+            int_acc = [
+                {"Intermittency_Class": ic, **dict(zip(["WAPE_Pct", "Bias_Pct"], compute_wape_bias(g["Actual"].values, g[eval_col].values)))}
+                for ic, g in bt_f.groupby("Intermittency_Class")
+            ]
+            st.dataframe(pd.DataFrame(int_acc).sort_values("WAPE_Pct").round(2), width="stretch", hide_index=True)
 
     # Continuous History + Backtest Fold 2 + Forecast Timeline
     hist_tot = tr_f.groupby("Date", as_index=False)["Unconstrained_Demand"].sum()
@@ -512,8 +599,11 @@ elif selected_view.startswith("6."):
 
 # ---------------- VIEW 7: What-If Scenario Simulator ----------------
 elif selected_view.startswith("7."):
-    st.subheader("What-If Scenario Simulator — Macro & Price Sensitivity")
-    st.info("Adjust macro assumptions below to simulate demand and revenue sensitivity across the 19-month forecast horizon (2026-11 → 2028-05).")
+    st.subheader("What-If Scenario Simulator — Illustrative Macro & Price Sensitivity")
+    st.warning(
+        "Scenario assumptions below apply signed, user-configurable elasticity multipliers around the baseline P50 forecast. "
+        "These are illustrative planning sensitivities, not a full LightGBM re-run."
+    )
 
     c1, c2, c3, c4 = st.columns(4)
     pmi_delta = c1.slider("ISM Manufacturing PMI (Δ pts)", -8.0, 8.0, -3.0, 0.5)
@@ -521,45 +611,54 @@ elif selected_view.startswith("7."):
     ev_delta = c3.slider("EV Adoption Index (Δ pts)", -10.0, 15.0, 0.0, 1.0)
     price_delta = c4.slider("Extra Price Hike / Surcharge (%)", -5.0, 10.0, 0.0, 0.5)
 
-    # Compute sensitivity multiplier from empirical macro correlations
+    with st.expander("Assumed Elasticity Parameters (Editable)"):
+        ec1, ec2, ec3, ec4 = st.columns(4)
+        pmi_elast = ec1.number_input("PMI Sensitivity / pt", value=0.012, step=0.002, format="%.3f")
+        ord_elast = ec2.number_input("Orders Sensitivity / pt", value=0.005, step=0.001, format="%.3f")
+        ev_elast = ec3.number_input("EV Adoption Sensitivity / pt", value=0.015, step=0.002, format="%.3f")
+        price_elast = ec4.number_input("Price Volume Elasticity", value=-0.35, step=0.05, format="%.2f")
+
     stab_df = data["stab"]
     pmi_corr = stab_df[stab_df["Indicator"] == "ISM_Manufacturing_PMI"].set_index("Product_Family")["Overall_Corr"].to_dict()
     ord_corr = stab_df[stab_df["Indicator"] == "New_Vehicle_Orders_Index"].set_index("Product_Family")["Overall_Corr"].to_dict()
 
     sim_df = fc_f.copy()
-    # Approximate standardized elasticity per family
-    fam_pmi_mult = sim_df["Product_Family"].map(lambda f: 1.0 + 0.012 * pmi_delta * max(0.2, abs(pmi_corr.get(f, 0.5))))
-    fam_ord_mult = sim_df["Product_Family"].map(lambda f: 1.0 + 0.005 * orders_delta * max(0.2, abs(ord_corr.get(f, 0.5))))
-    ev_mult = np.where(
-        sim_df["Powertrain_Application"] == "EV",
-        1.0 + 0.015 * ev_delta,
-        np.where(sim_df["Powertrain_Application"] == "ICE", 1.0 - 0.008 * ev_delta, 1.0),
-    )
-    # Mild price elasticity (-0.35)
-    price_vol_mult = 1.0 - 0.0035 * price_delta
+    if sim_df.empty:
+        st.info("No forecast rows match the current filter selection.")
+    else:
+        # Preserve signed correlation direction (do not discard sign with abs)
+        fam_pmi_mult = sim_df["Product_Family"].map(lambda f: 1.0 + pmi_elast * pmi_delta * float(pmi_corr.get(f, 0.5)))
+        fam_ord_mult = sim_df["Product_Family"].map(lambda f: 1.0 + ord_elast * orders_delta * float(ord_corr.get(f, 0.5)))
+        ev_mult = np.where(
+            sim_df["Powertrain_Application"] == "EV",
+            1.0 + ev_elast * ev_delta,
+            np.where(sim_df["Powertrain_Application"] == "ICE", 1.0 - (ev_elast * 0.5) * ev_delta, 1.0),
+        )
+        price_vol_mult = 1.0 + (price_elast / 100.0) * price_delta
 
-    sim_df["Scenario_Units"] = np.round(
-        sim_df["P50_Forecast"] * fam_pmi_mult * fam_ord_mult * ev_mult * price_vol_mult
-    ).clip(lower=0).astype(int)
-    sim_df["Scenario_Revenue"] = sim_df["Scenario_Units"] * sim_df["Unit_Price_USD_Est"] * (1.0 + price_delta / 100.0)
+        sim_df["Scenario_Units"] = np.round(
+            sim_df["P50_Forecast"] * fam_pmi_mult * fam_ord_mult * ev_mult * price_vol_mult
+        ).clip(lower=0).astype(int)
+        sim_df["Scenario_Revenue"] = sim_df["Scenario_Units"] * sim_df["Unit_Price_USD_Est"] * (1.0 + price_delta / 100.0)
 
-    base_u = int(sim_df["P50_Forecast"].sum())
-    scen_u = int(sim_df["Scenario_Units"].sum())
-    base_r = float(sim_df["Revenue_P50_USD"].sum())
-    scen_r = float(sim_df["Scenario_Revenue"].sum())
+        base_u = int(sim_df["P50_Forecast"].sum())
+        scen_u = int(sim_df["Scenario_Units"].sum())
+        base_r = float(sim_df["Revenue_P50_USD"].sum())
+        scen_r = float(sim_df["Scenario_Revenue"].sum())
 
-    m1, m2, m3 = st.columns(3)
-    m1.metric("Baseline 19M Units (P50)", f"{base_u:,}")
-    m2.metric("Scenario 19M Units", f"{scen_u:,}", f"{scen_u - base_u:+,} ({(scen_u/max(base_u,1)-1)*100:+.2f}%)")
-    m3.metric("Scenario 19M Revenue", f"${scen_r/1e6:,.2f}M", f"${(scen_r-base_r)/1e6:+.2f}M")
+        m1, m2, m3 = st.columns(3)
+        m1.metric("Baseline 19M Units (P50)", f"{base_u:,}")
+        m2.metric("Scenario 19M Units", f"{scen_u:,}", f"{scen_u - base_u:+,} ({(scen_u/max(base_u,1)-1)*100:+.2f}%)")
+        m3.metric("Scenario 19M Revenue", f"${scen_r/1e6:,.2f}M", f"${(scen_r-base_r)/1e6:+.2f}M")
 
-    comp_m = sim_df.groupby("Date", as_index=False)[["P50_Forecast", "Scenario_Units"]].sum()
-    fig_s = px.line(comp_m, x="Date", y=["P50_Forecast", "Scenario_Units"], markers=True, title="Baseline P50 vs What-If Scenario Monthly Trajectory")
-    st.plotly_chart(fig_s, width="stretch")
+        comp_m = sim_df.groupby("Date", as_index=False)[["P50_Forecast", "Scenario_Units"]].sum()
+        fig_s = px.line(comp_m, x="Date", y=["P50_Forecast", "Scenario_Units"], markers=True, title="Baseline P50 vs What-If Scenario Monthly Trajectory")
+        st.plotly_chart(fig_s, width="stretch")
 
 # ---------------- VIEW 8: Procurement Plan (P90) ----------------
 elif selected_view.startswith("8."):
-    st.subheader("Procurement & Capacity Plan — P50 Base vs P90 Safety Buffer")
+    st.subheader("Procurement & Capacity Plan — P50 Base vs SKU-Level P90 Procurement Buffer")
+    st.caption("Note: Summed row-level P90 values represent a SKU-level procurement buffer, not a calibrated aggregate portfolio quantile.")
     proc_m = fc_f.groupby("Date", as_index=False).agg(
         P50_Units=("P50_Forecast", "sum"),
         P90_Units=("P90_Forecast", "sum"),
@@ -570,7 +669,7 @@ elif selected_view.startswith("8."):
 
     c1, c2, c3 = st.columns(3)
     c1.metric("19M Base Procurement (P50)", f"{int(proc_m['P50_Units'].sum()):,}")
-    c2.metric("19M Risk-Buffered (P90)", f"{int(proc_m['P90_Units'].sum()):,}")
+    c2.metric("19M Buffered Sum (Row P90)", f"{int(proc_m['P90_Units'].sum()):,}")
     c3.metric("Total Safety Buffer Units", f"{int(proc_m['Safety_Buffer_Units'].sum()):,}")
 
     st.plotly_chart(px.bar(proc_m, x="Date", y=["P50_Units", "Safety_Buffer_Units"], title="Monthly Procurement Schedule: Base P50 + P90 Buffer"), width="stretch")
@@ -604,7 +703,7 @@ elif selected_view.startswith("9."):
 # ---------------- VIEW 10: Stockouts & Lost Sales ----------------
 elif selected_view.startswith("10."):
     st.subheader("Supply Constraints — Known Stockouts vs Inferred Unlisted Stockouts")
-    st_f = apply_shared_filters(data["stock"], [], sel_skus, sel_regs, [], [])
+    st_f = apply_shared_filters(data["stock_enriched"], sel_fams, sel_skus, sel_regs, sel_chans, sel_custs)
     c1, c2, c3, c4 = st.columns(4)
     c1.metric("Known Stockout Events", f"{int(tr_f['Is_Known_Stockout'].sum()):,}")
     c2.metric("Inferred Unlisted Stockouts", f"{int(tr_f['Is_Unlisted_Stockout'].sum()):,}")
@@ -625,7 +724,7 @@ elif selected_view.startswith("11."):
     col_a, col_b = st.columns(2)
     with col_a:
         st.markdown("#### Behavioral Shifts (Lost Accounts, Cycle Changes, Customer Switches)")
-        beh_f = apply_shared_filters(data["beh"], [], sel_skus, sel_regs, [], [])
+        beh_f = apply_shared_filters(data["beh_enriched"], sel_fams, sel_skus, sel_regs, sel_chans, sel_custs)
         st.dataframe(beh_f, width="stretch", hide_index=True)
     with col_b:
         st.markdown("#### Upcoming Forecast-Window Business Events")

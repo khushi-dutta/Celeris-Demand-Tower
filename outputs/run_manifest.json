@@ -1,0 +1,40 @@
+{
+  "timestamp_utc": "2026-11-29T09:15:43.502706+00:00",
+  "elapsed_seconds": 8832.76,
+  "git_revision": "9f061f5",
+  "skip_cleaning": false,
+  "preprocessing_code_hash": "cf51e4ad0e7b9acc29819561629ac8bd2dd48bf500f7a451f654912b6350a8fc",
+  "input_hashes": {
+    "events_calendar.csv": "bf45c00afcf946eee0339037348f930d847a55cc3f1cd2c461fdffb9eaf77942",
+    "inventory_stockouts.csv": "eaa92ac8336523b2f28e3c5684b67db2069f1191eefdb3725eb262fbd668cb3c",
+    "macro_indicators.csv": "f6fd249574436affbbdf07e56483899e4143307c5eb6f0a5e427c73a71ee0d26",
+    "sample_submission.csv": "1d12013567bb1d4373cf610db757f56e908d012326042252f9758effaca9247f",
+    "sku_master.csv": "95664b05e0b7d1a03f346b2ece5e0f2c420c12ec9acb461634ea6254c9816a98",
+    "test.csv": "25dc8d435f44a3fa34706f605c56aa75916a79895cadc33698c00934bd5df18e",
+    "train.csv": "2bfc753f147f61c65e701d003332833eb0a582540d9f0fb3d1fc43153c8a0bc4"
+  },
+  "config": {
+    "TRAIN_START": "2019-01",
+    "TRAIN_END": "2026-10",
+    "TEST_START": "2026-11",
+    "TEST_END": "2028-05",
+    "FORECAST_HORIZON": 19,
+    "backtest_cutoffs": [
+      "2023-09",
+      "2025-03"
+    ],
+    "seeds": {
+      "lgbm_l1": 11,
+      "lgbm_tweedie": 42,
+      "lgbm_quantile": 42,
+      "bootstrap": 42
+    }
+  },
+  "dependencies": {
+    "python": "3.13.5",
+    "pandas": "3.0.3",
+    "numpy": "2.4.6",
+    "lightgbm": "4.6.0",
+    "scikit_learn": "1.9.0"
+  }
+}

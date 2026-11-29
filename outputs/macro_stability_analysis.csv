@@ -1,57 +1,57 @@
 Product_Family,Indicator,Overall_Best_Lag,Overall_Corr,Early_Best_Lag_2019_2022,Early_Corr,Late_Best_Lag_2023_2026,Late_Corr,Lag_Shift_Months,Stability_Class
-Brake & Safety Systems,ISM_Manufacturing_PMI,6,-0.308,1,0.5252,6,0.0789,5,Lag-Shifted
-Brake & Safety Systems,Auto_Production_YoY_Pct,1,0.5481,1,0.6807,0,-0.1457,1,Sign-Flip / Regime Shift
-Brake & Safety Systems,Vehicle_Inventory_Days,0,-0.1116,0,-0.4547,0,-0.3869,0,Stable
-Brake & Safety Systems,Raw_Material_Cost_Index,6,-0.1384,0,0.3383,0,-0.4415,0,Sign-Flip / Regime Shift
-Brake & Safety Systems,New_Vehicle_Orders_Index,0,0.2651,0,0.5454,6,0.3987,6,Lag-Shifted
-Brake & Safety Systems,Industrial_Util_Rate_Pct,0,0.244,6,-0.4897,2,0.3576,4,Sign-Flip / Regime Shift
-Brake & Safety Systems,Fuel_Price_Index,6,0.1629,0,0.1682,2,-0.6974,2,Sign-Flip / Regime Shift
-Brake & Safety Systems,EV_Adoption_Index,0,0.743,0,0.4724,0,0.3119,0,Stable
-Chassis & Structural,ISM_Manufacturing_PMI,6,-0.2789,3,0.4279,2,0.3731,1,Stable
-Chassis & Structural,Auto_Production_YoY_Pct,2,0.5485,2,0.7837,0,-0.5666,2,Sign-Flip / Regime Shift
-Chassis & Structural,Vehicle_Inventory_Days,2,0.2754,5,-0.1919,6,0.6814,1,Sign-Flip / Regime Shift
-Chassis & Structural,Raw_Material_Cost_Index,6,-0.29,6,-0.1715,6,-0.4531,0,Stable
-Chassis & Structural,New_Vehicle_Orders_Index,3,0.2953,0,0.4544,4,0.3867,4,Lag-Shifted
-Chassis & Structural,Industrial_Util_Rate_Pct,0,0.3555,6,-0.2719,0,0.285,6,Sign-Flip / Regime Shift
-Chassis & Structural,Fuel_Price_Index,6,0.0995,4,0.1115,5,-0.7022,1,Sign-Flip / Regime Shift
-Chassis & Structural,EV_Adoption_Index,5,0.7626,5,0.1318,0,0.7744,5,Lag-Shifted
-Electrical Assemblies,ISM_Manufacturing_PMI,3,0.1523,4,0.7869,0,0.7302,4,Lag-Shifted
-Electrical Assemblies,Auto_Production_YoY_Pct,4,0.4656,3,0.5524,5,-0.4219,2,Sign-Flip / Regime Shift
-Electrical Assemblies,Vehicle_Inventory_Days,5,-0.1413,5,-0.8491,6,0.8445,1,Sign-Flip / Regime Shift
-Electrical Assemblies,Raw_Material_Cost_Index,3,0.2024,0,0.7661,0,-0.2516,0,Sign-Flip / Regime Shift
-Electrical Assemblies,New_Vehicle_Orders_Index,3,0.6088,2,0.8473,3,0.7759,1,Stable
-Electrical Assemblies,Industrial_Util_Rate_Pct,0,0.6241,0,0.5241,0,0.6429,0,Stable
-Electrical Assemblies,Fuel_Price_Index,4,0.2986,0,0.6547,1,-0.5579,1,Sign-Flip / Regime Shift
-Electrical Assemblies,EV_Adoption_Index,0,0.827,5,0.7239,0,0.7632,5,Lag-Shifted
-Hydraulic Systems,ISM_Manufacturing_PMI,3,0.4597,3,0.8351,2,0.7726,1,Stable
-Hydraulic Systems,Auto_Production_YoY_Pct,4,0.3883,4,0.4835,5,-0.3964,1,Sign-Flip / Regime Shift
-Hydraulic Systems,Vehicle_Inventory_Days,0,-0.3073,5,-0.8438,6,0.8119,1,Sign-Flip / Regime Shift
-Hydraulic Systems,Raw_Material_Cost_Index,1,0.3848,0,0.7818,0,-0.2881,0,Sign-Flip / Regime Shift
-Hydraulic Systems,New_Vehicle_Orders_Index,2,0.7246,2,0.852,3,0.7287,1,Stable
-Hydraulic Systems,Industrial_Util_Rate_Pct,0,0.6177,0,0.5622,1,0.5855,1,Stable
-Hydraulic Systems,Fuel_Price_Index,0,0.3084,0,0.6339,0,-0.5175,0,Sign-Flip / Regime Shift
-Hydraulic Systems,EV_Adoption_Index,0,0.585,6,0.6717,0,0.734,6,Lag-Shifted
-Powertrain Components,ISM_Manufacturing_PMI,4,0.2797,4,0.6348,0,0.5022,4,Lag-Shifted
-Powertrain Components,Auto_Production_YoY_Pct,3,0.7464,3,0.8247,2,0.1819,1,Lag-Shifted
-Powertrain Components,Vehicle_Inventory_Days,6,-0.2665,6,-0.5793,6,0.4332,0,Sign-Flip / Regime Shift
-Powertrain Components,Raw_Material_Cost_Index,3,0.2259,0,0.4654,3,0.2153,3,Lag-Shifted
-Powertrain Components,New_Vehicle_Orders_Index,4,0.6773,4,0.7432,3,0.625,1,Stable
-Powertrain Components,Industrial_Util_Rate_Pct,1,0.6681,2,0.627,1,0.6053,1,Stable
-Powertrain Components,Fuel_Price_Index,4,0.3896,3,0.5184,1,-0.2678,2,Sign-Flip / Regime Shift
-Powertrain Components,EV_Adoption_Index,5,0.4841,6,0.4472,0,0.3053,6,Lag-Shifted
-Precision Machined Parts,ISM_Manufacturing_PMI,3,0.2308,3,0.6074,2,0.7165,1,Stable
-Precision Machined Parts,Auto_Production_YoY_Pct,3,0.5973,3,0.7074,0,-0.1341,3,Sign-Flip / Regime Shift
-Precision Machined Parts,Vehicle_Inventory_Days,5,-0.1994,5,-0.6524,6,0.5775,1,Sign-Flip / Regime Shift
-Precision Machined Parts,Raw_Material_Cost_Index,6,0.1548,0,0.415,0,-0.3591,0,Sign-Flip / Regime Shift
-Precision Machined Parts,New_Vehicle_Orders_Index,3,0.586,3,0.6805,5,0.6995,2,Lag-Shifted
-Precision Machined Parts,Industrial_Util_Rate_Pct,1,0.6623,1,0.5687,2,0.6983,1,Stable
-Precision Machined Parts,Fuel_Price_Index,5,0.3131,3,0.5153,3,-0.4208,0,Sign-Flip / Regime Shift
-Precision Machined Parts,EV_Adoption_Index,6,0.6181,6,0.559,0,0.5063,6,Lag-Shifted
-Thermal Management,ISM_Manufacturing_PMI,2,0.3221,2,0.5737,2,0.4551,0,Stable
-Thermal Management,Auto_Production_YoY_Pct,1,0.5975,1,0.7394,5,-0.3679,4,Sign-Flip / Regime Shift
-Thermal Management,Vehicle_Inventory_Days,2,0.1285,0,-0.1269,6,0.5635,6,Sign-Flip / Regime Shift
-Thermal Management,Raw_Material_Cost_Index,6,-0.2794,6,-0.2546,0,-0.3572,6,Lag-Shifted
-Thermal Management,New_Vehicle_Orders_Index,0,0.4383,0,0.5312,3,0.4522,3,Lag-Shifted
-Thermal Management,Industrial_Util_Rate_Pct,6,-0.2057,6,-0.5122,1,0.4481,5,Sign-Flip / Regime Shift
-Thermal Management,Fuel_Price_Index,5,-0.2576,6,-0.3176,3,-0.6686,3,Lag-Shifted
-Thermal Management,EV_Adoption_Index,6,0.3317,2,-0.1038,0,0.5657,2,Sign-Flip / Regime Shift
+Brake & Safety Systems,ISM_Manufacturing_PMI,6,-0.2859,1,0.5353,6,0.0839,5,Lag-Shifted
+Brake & Safety Systems,Auto_Production_YoY_Pct,1,0.5458,1,0.6708,5,-0.1181,4,Sign-Flip / Regime Shift
+Brake & Safety Systems,Vehicle_Inventory_Days,0,-0.127,0,-0.4654,0,-0.4079,0,Stable
+Brake & Safety Systems,Raw_Material_Cost_Index,6,-0.1195,0,0.361,0,-0.43,0,Sign-Flip / Regime Shift
+Brake & Safety Systems,New_Vehicle_Orders_Index,0,0.2697,0,0.5552,6,0.3858,6,Lag-Shifted
+Brake & Safety Systems,Industrial_Util_Rate_Pct,0,0.2531,6,-0.4786,1,0.3752,5,Sign-Flip / Regime Shift
+Brake & Safety Systems,Fuel_Price_Index,6,0.1611,0,0.1767,2,-0.6558,2,Sign-Flip / Regime Shift
+Brake & Safety Systems,EV_Adoption_Index,0,0.7287,0,0.4712,1,0.2683,1,Stable
+Chassis & Structural,ISM_Manufacturing_PMI,6,-0.2852,3,0.4127,2,0.3579,1,Stable
+Chassis & Structural,Auto_Production_YoY_Pct,2,0.5427,2,0.7681,5,-0.5583,3,Sign-Flip / Regime Shift
+Chassis & Structural,Vehicle_Inventory_Days,2,0.2813,5,-0.176,6,0.6562,1,Sign-Flip / Regime Shift
+Chassis & Structural,Raw_Material_Cost_Index,6,-0.2912,6,-0.1792,6,-0.4339,0,Stable
+Chassis & Structural,New_Vehicle_Orders_Index,3,0.2881,0,0.4403,3,0.3813,3,Lag-Shifted
+Chassis & Structural,Industrial_Util_Rate_Pct,0,0.3579,6,-0.2718,0,0.3077,6,Sign-Flip / Regime Shift
+Chassis & Structural,Fuel_Price_Index,6,0.0959,4,0.0964,5,-0.6938,1,Sign-Flip / Regime Shift
+Chassis & Structural,EV_Adoption_Index,6,0.7542,5,0.1137,0,0.7544,5,Lag-Shifted
+Electrical Assemblies,ISM_Manufacturing_PMI,3,0.186,4,0.8005,0,0.7046,4,Lag-Shifted
+Electrical Assemblies,Auto_Production_YoY_Pct,4,0.4714,3,0.5575,5,-0.4236,2,Sign-Flip / Regime Shift
+Electrical Assemblies,Vehicle_Inventory_Days,0,-0.1763,5,-0.8555,6,0.8175,1,Sign-Flip / Regime Shift
+Electrical Assemblies,Raw_Material_Cost_Index,3,0.2289,0,0.7894,0,-0.2649,0,Sign-Flip / Regime Shift
+Electrical Assemblies,New_Vehicle_Orders_Index,3,0.6262,2,0.8557,3,0.7506,1,Stable
+Electrical Assemblies,Industrial_Util_Rate_Pct,0,0.6201,0,0.5109,0,0.6375,0,Stable
+Electrical Assemblies,Fuel_Price_Index,4,0.2996,0,0.6548,1,-0.551,1,Sign-Flip / Regime Shift
+Electrical Assemblies,EV_Adoption_Index,0,0.8119,5,0.7308,0,0.7492,5,Lag-Shifted
+Hydraulic Systems,ISM_Manufacturing_PMI,4,0.4477,4,0.821,2,0.7359,2,Lag-Shifted
+Hydraulic Systems,Auto_Production_YoY_Pct,4,0.3774,4,0.4721,5,-0.3848,1,Sign-Flip / Regime Shift
+Hydraulic Systems,Vehicle_Inventory_Days,0,-0.3189,5,-0.8378,6,0.7615,1,Sign-Flip / Regime Shift
+Hydraulic Systems,Raw_Material_Cost_Index,1,0.384,0,0.7774,0,-0.3096,0,Sign-Flip / Regime Shift
+Hydraulic Systems,New_Vehicle_Orders_Index,2,0.7045,2,0.8355,3,0.6904,1,Stable
+Hydraulic Systems,Industrial_Util_Rate_Pct,0,0.6094,0,0.553,1,0.5809,1,Stable
+Hydraulic Systems,Fuel_Price_Index,0,0.3176,0,0.6407,1,-0.4951,1,Sign-Flip / Regime Shift
+Hydraulic Systems,EV_Adoption_Index,0,0.577,6,0.6683,0,0.7093,6,Lag-Shifted
+Powertrain Components,ISM_Manufacturing_PMI,4,0.272,4,0.633,0,0.4818,4,Lag-Shifted
+Powertrain Components,Auto_Production_YoY_Pct,4,0.7218,4,0.799,2,0.1597,2,Lag-Shifted
+Powertrain Components,Vehicle_Inventory_Days,6,-0.2685,6,-0.5889,6,0.441,0,Sign-Flip / Regime Shift
+Powertrain Components,Raw_Material_Cost_Index,3,0.2217,0,0.458,3,0.2134,3,Lag-Shifted
+Powertrain Components,New_Vehicle_Orders_Index,4,0.6753,4,0.7403,3,0.6384,1,Stable
+Powertrain Components,Industrial_Util_Rate_Pct,1,0.6769,2,0.6365,1,0.6253,1,Stable
+Powertrain Components,Fuel_Price_Index,4,0.3891,3,0.5226,1,-0.3008,2,Sign-Flip / Regime Shift
+Powertrain Components,EV_Adoption_Index,6,0.4933,6,0.4571,0,0.329,6,Lag-Shifted
+Precision Machined Parts,ISM_Manufacturing_PMI,3,0.2452,3,0.6073,2,0.7008,1,Stable
+Precision Machined Parts,Auto_Production_YoY_Pct,3,0.5815,3,0.6901,0,-0.1173,3,Sign-Flip / Regime Shift
+Precision Machined Parts,Vehicle_Inventory_Days,5,-0.213,6,-0.6553,6,0.5461,0,Sign-Flip / Regime Shift
+Precision Machined Parts,Raw_Material_Cost_Index,6,0.1696,0,0.4224,0,-0.3842,0,Sign-Flip / Regime Shift
+Precision Machined Parts,New_Vehicle_Orders_Index,3,0.5822,3,0.6755,5,0.6784,2,Lag-Shifted
+Precision Machined Parts,Industrial_Util_Rate_Pct,1,0.6616,1,0.5722,2,0.6945,1,Stable
+Precision Machined Parts,Fuel_Price_Index,5,0.3047,3,0.5116,3,-0.4263,0,Sign-Flip / Regime Shift
+Precision Machined Parts,EV_Adoption_Index,6,0.5977,6,0.5633,0,0.4949,6,Lag-Shifted
+Thermal Management,ISM_Manufacturing_PMI,2,0.3252,2,0.5643,2,0.4616,0,Stable
+Thermal Management,Auto_Production_YoY_Pct,1,0.596,1,0.7273,5,-0.3533,4,Sign-Flip / Regime Shift
+Thermal Management,Vehicle_Inventory_Days,2,0.1319,0,-0.1253,6,0.5572,6,Sign-Flip / Regime Shift
+Thermal Management,Raw_Material_Cost_Index,6,-0.2854,6,-0.261,0,-0.3647,6,Lag-Shifted
+Thermal Management,New_Vehicle_Orders_Index,0,0.4356,0,0.5225,3,0.4499,3,Lag-Shifted
+Thermal Management,Industrial_Util_Rate_Pct,6,-0.2121,6,-0.5135,1,0.4493,5,Sign-Flip / Regime Shift
+Thermal Management,Fuel_Price_Index,5,-0.2591,6,-0.3156,3,-0.6548,3,Lag-Shifted
+Thermal Management,EV_Adoption_Index,6,0.3205,2,-0.1049,0,0.5628,2,Sign-Flip / Regime Shift

@@ -259,6 +259,16 @@ def attach_static_and_exogenous_features(
     df["Cos_Month"] = np.cos(2 * np.pi * df["Month"] / 12.0)
     df["Sin_Month2"] = np.sin(4 * np.pi * df["Month"] / 12.0)
     df["Cos_Month2"] = np.cos(4 * np.pi * df["Month"] / 12.0)
+    # --- NEW: Higher Fourier harmonics for quarterly / sub-quarterly seasonality ---
+    df["Sin_Month3"] = np.sin(6 * np.pi * df["Month"] / 12.0)
+    df["Cos_Month3"] = np.cos(6 * np.pi * df["Month"] / 12.0)
+    df["Sin_Month4"] = np.sin(8 * np.pi * df["Month"] / 12.0)
+    df["Cos_Month4"] = np.cos(8 * np.pi * df["Month"] / 12.0)
+    # --- NEW: Business calendar indicators ---
+    df["Is_Q4"] = (df["Month"] >= 10).astype(int)
+    df["Is_Summer_Shutdown"] = (
+        df["Region"].isin(["Europe", "North America"]) & df["Month"].isin([7, 8])
+    ).astype(int)
     df["Time_Index"] = (df["Year"] - 2019) * 12 + (df["Month"] - 1)
 
     sku_cols = sku_df[
@@ -275,8 +285,12 @@ def attach_static_and_exogenous_features(
         month_diff(ed, d) if pd.notna(ed) else 120
         for d, ed in zip(df["Date"], df["EOL_Date"])
     ]
-    df["Is_Post_EOL"] = (df["EOL_Date"].notna() & (df["Date"] > df["EOL_Date"])).astype(int)
-    df["Is_Pre_Launch"] = (df["Launch_Date"].notna() & (df["Date"] < df["Launch_Date"])).astype(int)
+    df["Is_Post_EOL"] = (
+        df["EOL_Date"].notna() & (df["Date"].astype(str) > df["EOL_Date"].fillna("").astype(str))
+    ).astype(int)
+    df["Is_Pre_Launch"] = (
+        df["Launch_Date"].notna() & (df["Date"].astype(str) < df["Launch_Date"].fillna("").astype(str))
+    ).astype(int)
     df["Is_EV"] = (df["Powertrain_Application"] == "EV").astype(int)
     df["Is_ICE"] = (df["Powertrain_Application"] == "ICE").astype(int)
 
@@ -322,9 +336,11 @@ def attach_static_and_exogenous_features(
         (df["Sales_Channel"] == "Export") & df["Date"].between("2024-01", "2024-03")
     ).astype(int)
 
-    # EV adoption interactions
+    # EV adoption & time-regime interactions
     df["EV_Adoption_x_Is_EV"] = df["EV_Adoption_Index_lag1"] * df["Is_EV"]
     df["EV_Adoption_x_Is_ICE"] = df["EV_Adoption_Index_lag1"] * df["Is_ICE"]
+    df["Time_Index_x_Is_EV"] = df["Time_Index"] * df["Is_EV"]
+    df["Time_Index_x_Is_ICE"] = df["Time_Index"] * df["Is_ICE"]
     return df
 
 

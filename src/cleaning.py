@@ -62,6 +62,7 @@ def clean_macro_indicators(data_dir: Path = DATA_DIR) -> tuple[pd.DataFrame, dic
 
     # Fix ISM_Manufacturing_PMI decimal shift (e.g. 4.79 -> 47.90 where PMI < 15)
     pmi_bad = df["ISM_Manufacturing_PMI"] < 15.0
+    issues["decimal_shift_count"] = int(pmi_bad.sum())
     if pmi_bad.any():
         issues["decimal_shift_errors_fixed"]["ISM_Manufacturing_PMI_x10"] = (
             df.loc[pmi_bad, ["Date", "ISM_Manufacturing_PMI"]].to_dict(orient="records")
@@ -78,6 +79,8 @@ def clean_macro_indicators(data_dir: Path = DATA_DIR) -> tuple[pd.DataFrame, dic
             interpolated_cells += n_na
             df[col] = df[col].interpolate(method="linear").bfill().ffill().round(3)
     issues["interpolated_cells"] = interpolated_cells
+    issues["raw_null_cells"] = int(sum(issues["raw_nulls"].values()))
+    issues["total_scale_errors_fixed"] = int(sum(issues["scale_errors_fixed"].values()))
     issues["clean_rows"] = int(len(df))
     issues["clean_nulls"] = int(df.isnull().sum().sum())
     return df, issues
@@ -206,6 +209,82 @@ def _parse_units_series(s: pd.Series) -> tuple[pd.Series, dict[str, int]]:
     return num, stats
 
 
+def _impute_missing_units_cycle_aware(merged: pd.DataFrame) -> pd.Series:
+    """Impute missing Units_Sold respecting lifecycle status and ordering cycles."""
+    out = merged["Units_Sold"].astype(float).copy()
+    is_post_eol = merged["Post_EOL_Contradiction"].fillna(False).values
+    is_pre_launch = merged["Pre_Launch_Contradiction"].fillna(False).values
+
+    for (_, _), idx in merged.groupby(["SKU_ID", "Region"], sort=False).groups.items():
+        idx_arr = np.array(list(idx))
+        vals = out.iloc[idx_arr].values.copy()
+        na_mask = np.isnan(vals)
+        if not na_mask.any():
+            continue
+        obs = vals[~na_mask]
+        if len(obs) == 0:
+            out.iloc[idx_arr] = 0.0
+            continue
+
+        zero_pct = float(np.mean(obs == 0))
+        months = merged["Month"].iloc[idx_arr].values
+
+        if zero_pct >= 0.30:
+            # Intermittent / cyclic series: use same-calendar-month observed median, or 0 if neighbors are 0
+            for pos in np.where(na_mask)[0]:
+                if is_post_eol[idx_arr[pos]] or is_pre_launch[idx_arr[pos]]:
+                    vals[pos] = 0.0
+                    continue
+                same_m = vals[(months == months[pos]) & (~np.isnan(vals))]
+                if len(same_m) > 0:
+                    vals[pos] = float(np.median(same_m))
+                else:
+                    left = vals[pos - 1] if pos > 0 and not np.isnan(vals[pos - 1]) else np.nan
+                    right = vals[pos + 1] if pos + 1 < len(vals) and not np.isnan(vals[pos + 1]) else np.nan
+                    if (not np.isnan(left) and left == 0) or (not np.isnan(right) and right == 0):
+                        vals[pos] = 0.0
+                    else:
+                        vals[pos] = float(np.median(obs))
+        else:
+            # Smooth series: linear interpolation for internal gaps, trailing median for trailing gaps
+            s_vals = pd.Series(vals)
+            interp = s_vals.interpolate(method="linear", limit_area="inside")
+            # For trailing/leading NaNs, use trailing 6-month median (or overall median)
+            tail_med = float(np.median(obs[-min(6, len(obs)):]))
+            vals = interp.fillna(tail_med).to_numpy(dtype=float, copy=True)
+            for pos in np.where(na_mask)[0]:
+                if is_post_eol[idx_arr[pos]] or is_pre_launch[idx_arr[pos]]:
+                    vals[pos] = 0.0
+
+        out.iloc[idx_arr] = vals
+
+    return np.round(out).clip(lower=0).astype(int)
+
+
+def _evaluate_imputation_by_masking(merged: pd.DataFrame, sample_frac: float = 0.02, seed: int = 42) -> dict[str, Any]:
+    """Mask a deterministic sample of observed rows and evaluate cycle-aware imputation accuracy."""
+    obs_idx = merged.index[~merged["Is_Missing_Units"] & ~merged["Post_EOL_Contradiction"]].to_numpy()
+    if len(obs_idx) < 50:
+        return {"masked_rows": 0, "wape_pct": 0.0, "mae": 0.0}
+    rng = np.random.RandomState(seed)
+    n_mask = min(1000, max(50, int(len(obs_idx) * sample_frac)))
+    masked_idx = rng.choice(obs_idx, size=n_mask, replace=False)
+
+    test_df = merged.copy()
+    y_true = test_df.loc[masked_idx, "Units_Sold"].values.astype(float)
+    test_df.loc[masked_idx, "Units_Sold"] = np.nan
+    y_imp = _impute_missing_units_cycle_aware(test_df).loc[masked_idx].values.astype(float)
+
+    denom = float(np.sum(np.abs(y_true)))
+    wape = float(np.sum(np.abs(y_true - y_imp)) / denom * 100.0) if denom > 0 else 0.0
+    mae = float(np.mean(np.abs(y_true - y_imp)))
+    return {
+        "masked_rows": int(n_mask),
+        "wape_pct": round(wape, 2),
+        "mae": round(mae, 2),
+    }
+
+
 def clean_train_data(
     sku_df: pd.DataFrame,
     test_df: pd.DataFrame,
@@ -266,18 +345,11 @@ def clean_train_data(
     df = df.sort_values(["Date", "SKU_ID", "Region"], na_position="last").reset_index(drop=True)
     issues["duplicate_record_ids_removed"] = dup_rec_ids
 
-    # 5. Impute missing Region using deterministic key deduction
-    # For each (Date, SKU_ID) with missing Region, find which region from SKU's active regions is absent
+    # 5. Impute missing Region with full provenance & ambiguity tracking (no test-set peeking)
     sku_all_regs = (
         df.dropna(subset=["Region"])
         .groupby("SKU_ID")["Region"]
         .apply(set)
-        .to_dict()
-    )
-    # Also incorporate test.csv regions per (SKU_ID, Customer_Name)
-    test_sc_reg = (
-        test_df.groupby(["SKU_ID", "Customer_Name"])["Region"]
-        .agg(lambda s: s.iloc[0] if s.nunique() == 1 else np.nan)
         .to_dict()
     )
     train_sc_reg = (
@@ -292,22 +364,22 @@ def clean_train_data(
         .apply(set)
         .to_dict()
     )
-    # First date each SKU appears in MEA (opened 2022-01) or globally
-    sku_first_reg_date = (
-        df.dropna(subset=["Region"])
-        .groupby(["SKU_ID", "Region"])["Date"]
-        .min()
-        .to_dict()
-    )
-
     cust_regs_map = (
         df.dropna(subset=["Region"])
         .groupby("Customer_Name")["Region"]
         .apply(set)
         .to_dict()
     )
+
+    df["Region_Inference_Method"] = np.where(df["Region"].notna(), "Observed", "")
+    df["Region_Inference_Confidence"] = np.where(df["Region"].notna(), "Observed", "")
+    df["Region_Candidates"] = np.where(df["Region"].notna(), df["Region"].astype(str), "")
+    df["Region_Candidate_Count"] = np.where(df["Region"].notna(), 1, 0)
+    df["Is_Region_Ambiguous"] = False
+
     null_reg_idx = df.index[df["Region"].isna()]
     imputed_region_count = 0
+    ambiguous_region_count = 0
     for idx in null_reg_idx:
         d = df.at[idx, "Date"]
         s = df.at[idx, "SKU_ID"]
@@ -319,33 +391,71 @@ def clean_train_data(
         present = present_ds_regs.get((d, s), set())
         missing = active_regs - present
         chosen = None
+        method = "Unresolved"
+        confidence = "Low"
+        candidates: list[str] = []
+        is_ambig = False
+
         if len(missing) == 1:
             chosen = next(iter(missing))
-        elif (s, c) in test_sc_reg and pd.notna(test_sc_reg[(s, c)]) and test_sc_reg[(s, c)] not in present:
-            chosen = test_sc_reg[(s, c)]
+            candidates = [chosen]
+            method = "Unique Missing Region (Date, SKU)"
+            confidence = "High"
         elif (s, c) in train_sc_reg and pd.notna(train_sc_reg[(s, c)]) and train_sc_reg[(s, c)] not in present:
             chosen = train_sc_reg[(s, c)]
+            candidates = [chosen]
+            method = "Unique (SKU, Customer) in Train"
+            confidence = "Medium"
         elif len(missing) > 1:
-            # Disambiguate using customer's valid regions
             cust_regs = cust_regs_map.get(c, set())
-            cand = missing & cust_regs
+            cand = sorted(missing & cust_regs)
             if len(cand) == 1:
-                chosen = next(iter(cand))
+                chosen = cand[0]
+                candidates = cand
+                method = "Customer-Region Intersection"
+                confidence = "Medium"
             elif len(cand) > 1:
-                chosen = sorted(cand)[0]
+                chosen = cand[0]
+                candidates = cand
+                method = "Ambiguous Customer-Region Candidates"
+                confidence = "Ambiguous"
+                is_ambig = True
             else:
-                chosen = sorted(missing)[0]
+                candidates = sorted(missing)
+                chosen = candidates[0]
+                method = "Ambiguous Missing SKU Regions"
+                confidence = "Ambiguous"
+                is_ambig = True
         else:
-            # Fallback to canonical regions not yet present for (Date, SKU)
-            cand_all = [r for r in CANONICAL_REGIONS if (r != "Middle East & Africa" or d >= "2022-01") and r not in present]
+            cand_all = [
+                r for r in CANONICAL_REGIONS
+                if (r != "Middle East & Africa" or d >= "2022-01") and r not in present
+            ]
             cust_regs = cust_regs_map.get(c, set())
             cand_cust = [r for r in cand_all if r in cust_regs]
-            chosen = cand_cust[0] if cand_cust else (cand_all[0] if cand_all else CANONICAL_REGIONS[0])
+            candidates = cand_cust if cand_cust else (cand_all if cand_all else [CANONICAL_REGIONS[0]])
+            chosen = candidates[0]
+            if len(candidates) == 1:
+                method = "Single Remaining Canonical Region"
+                confidence = "Medium"
+            else:
+                method = "Fallback Ambiguous Canonical Region"
+                confidence = "Ambiguous"
+                is_ambig = True
+
         if chosen is not None:
             df.at[idx, "Region"] = chosen
+            df.at[idx, "Region_Inference_Method"] = method
+            df.at[idx, "Region_Inference_Confidence"] = confidence
+            df.at[idx, "Region_Candidates"] = "; ".join(candidates)
+            df.at[idx, "Region_Candidate_Count"] = len(candidates)
+            df.at[idx, "Is_Region_Ambiguous"] = is_ambig
             present_ds_regs.setdefault((d, s), set()).add(chosen)
             imputed_region_count += 1
+            if is_ambig:
+                ambiguous_region_count += 1
     issues["missing_regions_imputed"] = imputed_region_count
+    issues["ambiguous_region_imputations"] = ambiguous_region_count
     issues["remaining_null_regions"] = int(df["Region"].isna().sum())
 
     # Check if any duplicate (Date, SKU_ID, Region) remains after region imputation
@@ -356,14 +466,21 @@ def clean_train_data(
         )
     issues["duplicate_date_sku_region_removed"] = dup_keys
 
-    # 6. Parse Units_Sold & fix sign-flips
+    # 6. Parse Units_Sold & validate sign-flips against Revenue_USD
     u_num, u_stats = _parse_units_series(df["Units_Sold"])
     issues.update(u_stats)
 
-    # Negative units with matching negative Revenue are sign-flip errors
+    rev_raw_for_sign = pd.to_numeric(df["Revenue_USD"], errors="coerce")
     neg_mask = u_num < 0
+    neg_confirmed = neg_mask & (rev_raw_for_sign < 0)
+    neg_unconfirmed = neg_mask & (~(rev_raw_for_sign < 0))
+    issues["negative_units_confirmed_by_revenue"] = int(neg_confirmed.sum())
+    issues["negative_units_unconfirmed"] = int(neg_unconfirmed.sum())
     df["Units_Raw_Parsed"] = u_num
-    u_abs = u_num.abs()
+    df["Revenue_Raw"] = rev_raw_for_sign
+    df["Sign_Flip_Validated"] = neg_confirmed
+    u_abs = np.where(neg_unconfirmed & rev_raw_for_sign.gt(0), np.nan, u_num.abs())
+    u_abs = pd.Series(u_abs, index=df.index, dtype=float)
 
     # 7. Canonical Price & Price Error Fixing (0.00, 100x cents, 10x, 0.89x EUR)
     df["Canonical_Price_USD"] = _compute_canonical_prices(df)
@@ -464,7 +581,6 @@ def clean_train_data(
     df["Was_Recovered_From_Revenue"] = mask_na_rev_pos
 
     # 9. Expand internal missing rows (Rule 3: missing row != 0)
-    # Check active span per (SKU_ID, Region) and insert explicit NaN rows for internal missing months
     all_months = month_range(TRAIN_START, TRAIN_END)
     m_to_idx = {m: i for i, m in enumerate(all_months)}
     meta_cols = (
@@ -480,8 +596,8 @@ def clean_train_data(
             last_date=("Date", "max"),
         )
     )
-    # Build expected grid between first_date and last_date (and up to min(EOL, 2026-10) if active)
     sku_eol = sku_df.set_index("SKU_ID")["EOL_Date"].to_dict()
+    sku_launch = sku_df.set_index("SKU_ID")["Launch_Date"].to_dict()
     expected_rows = []
     for row in meta_cols.itertuples(index=False):
         i0 = m_to_idx[row.first_date]
@@ -496,37 +612,64 @@ def clean_train_data(
     missing_row_mask = merged["Record_ID"].isna()
     issues["missing_internal_rows_inserted"] = int(missing_row_mask.sum())
 
-    # Backfill static / latest metadata on inserted missing rows
+    # Backfill static metadata on inserted missing rows
     merged["Year"] = merged["Date"].str[:4].astype(int)
     merged["Month"] = merged["Date"].str[5:7].astype(int)
     merged["Is_Missing_Row"] = missing_row_mask
     merged["Is_Missing_Units"] = merged["Is_Missing_Units"].fillna(True).astype(bool)
-    for bcol in ["Was_Negative_Units", "Was_Unit_Scale_Fixed", "Was_Recovered_From_Revenue"]:
+    for bcol in ["Was_Negative_Units", "Was_Unit_Scale_Fixed", "Was_Recovered_From_Revenue", "Sign_Flip_Validated", "Is_Region_Ambiguous"]:
         merged[bcol] = merged[bcol].fillna(False).astype(bool)
+    merged["Region_Inference_Method"] = merged["Region_Inference_Method"].fillna("Inserted Missing Row")
+    merged["Region_Inference_Confidence"] = merged["Region_Inference_Confidence"].fillna("Observed")
     for col in ["Product_Family", "Business_Unit", "SKU_Description"]:
         merged[col] = merged["SKU_ID"].map(sku_lookup[col])
 
-    # Forward/backward fill Customer_Name, Sales_Channel, and Canonical_Price_USD within group
+    # Group-local forward/backward fill for Customer_Name and Sales_Channel (never cross-series!)
     merged = merged.sort_values(["SKU_ID", "Region", "Date"]).reset_index(drop=True)
-    merged["Customer_Name"] = merged.groupby(["SKU_ID", "Region"])["Customer_Name"].ffill().bfill()
-    merged["Sales_Channel"] = merged.groupby(["SKU_ID", "Region"])["Sales_Channel"].ffill().bfill()
+    merged["Customer_Name"] = merged.groupby(["SKU_ID", "Region"])["Customer_Name"].transform(
+        lambda s: s.ffill().bfill()
+    )
+    merged["Sales_Channel"] = merged.groupby(["SKU_ID", "Region"])["Sales_Channel"].transform(
+        lambda s: s.ffill().bfill()
+    )
+    wholly_missing_cust = int(merged["Customer_Name"].isna().sum())
+    wholly_missing_chan = int(merged["Sales_Channel"].isna().sum())
+    issues["wholly_missing_customer_groups"] = wholly_missing_cust
+    issues["wholly_missing_channel_groups"] = wholly_missing_chan
+    if wholly_missing_cust > 0:
+        merged["Customer_Name"] = merged["Customer_Name"].fillna("Unknown")
+    if wholly_missing_chan > 0:
+        merged["Sales_Channel"] = merged["Sales_Channel"].fillna("Unknown")
+
     merged["Unit_Price_USD"] = _compute_canonical_prices(merged)
 
-    # Impute missing Units_Sold (from ERP migration or missing rows) using local seasonal/median interpolation
-    # Keep Is_Missing_Units flag so anomaly monitor & models know which points were imputed!
-    grp_u = merged.groupby(["SKU_ID", "Region"])["Units_Sold"]
-    u_interp = grp_u.transform(lambda s: s.interpolate(method="linear", limit_direction="both"))
-    merged["Units_Sold_Imputed"] = np.round(u_interp).clip(lower=0).astype(int)
-    merged["Revenue_USD"] = (merged["Units_Sold_Imputed"] * merged["Unit_Price_USD"]).round(2)
-
-    # Flag pre-launch master-data contradictions (BSS-018)
-    sku_launch = sku_df.set_index("SKU_ID")["Launch_Date"].to_dict()
+    # Flag pre-launch and post-EOL before imputation so imputation respects lifecycle
     merged["Master_Launch_Date"] = merged["SKU_ID"].map(sku_launch)
     merged["Master_EOL_Date"] = merged["SKU_ID"].map(sku_eol)
     merged["Pre_Launch_Contradiction"] = merged["Date"] < merged["Master_Launch_Date"]
     merged["Post_EOL_Contradiction"] = merged["Master_EOL_Date"].notna() & (
         merged["Date"] > merged["Master_EOL_Date"]
     )
+
+    # Classify missingness type
+    last_obs_map = meta_cols.set_index(["SKU_ID", "Region"])["last_date"].to_dict()
+    last_obs_series = pd.MultiIndex.from_arrays([merged["SKU_ID"], merged["Region"]]).map(last_obs_map)
+    merged["Missingness_Type"] = np.where(
+        ~merged["Is_Missing_Units"],
+        "Observed",
+        np.where(
+            ~merged["Is_Missing_Row"],
+            "ERP_Migration_Gap",
+            np.where(merged["Date"] > last_obs_series, "Trailing_Missing", "Internal_Gap"),
+        ),
+    )
+
+    # Lifecycle- and cycle-aware imputation
+    merged["Units_Sold_Imputed"] = _impute_missing_units_cycle_aware(merged)
+    merged["Revenue_USD"] = (merged["Units_Sold_Imputed"] * merged["Unit_Price_USD"]).round(2)
+
+    # Evaluate imputation accuracy by masking a deterministic sample of observed rows
+    issues["imputation_validation"] = _evaluate_imputation_by_masking(merged)
 
     issues["pre_launch_contradictions"] = int(merged["Pre_Launch_Contradiction"].sum())
     issues["post_eol_contradictions"] = int(merged["Post_EOL_Contradiction"].sum())

@@ -1,16 +1,31 @@
 {
   "train_enriched_rows": 245538,
   "known_stockouts": 5830,
-  "unlisted_stockouts_detected": 15656,
-  "total_unmet_units_reconstructed": 870853,
-  "anomaly_register_rows": 40482,
+  "unlisted_stockouts_detected": 4733,
+  "unlisted_stockouts_on_zero_months": 3029,
+  "carryover_deducted_rows": 4139,
+  "carryover_deducted_units": 108200,
+  "confirmed_shortage_units": 95997,
+  "suspected_shortage_units": 187792,
+  "imputed_missing_units": 62419,
+  "total_unmet_units_reconstructed": 283789,
+  "pct_total_demand_from_estimation": 2.9,
+  "shortage_inference_validation": {
+    "known_stockout_masked_count": 5830,
+    "baseline_reconstruction_wape_pct": 47.05,
+    "baseline_reconstruction_bias_pct": 6.59,
+    "intermittent_series_rows_checked": 59466,
+    "intermittent_false_positive_pct": 0.2
+  },
+  "anomaly_register_rows": 37945,
   "anomaly_counts_by_type": {
-    "Unlisted Stockout (Inferred)": 15656,
-    "One-Off Demand Spike": 6316,
+    "One-Off Demand Spike": 10357,
     "Known Stockout": 5830,
     "COVID-19 Lockdown": 5723,
-    "Post-Price Hike Trough": 1666,
-    "Early Buying (Pre-Price Hike)": 1595,
+    "Unlisted Stockout (Inferred)": 4733,
+    "Backorder Carryover Adjustment": 4139,
+    "Post-Price Hike Trough": 1893,
+    "Early Buying (Pre-Price Hike)": 1574,
     "Logistics Disruption": 1321,
     "Missing Record Row": 972,
     "Negative Units Sign-Flip": 491,
@@ -20,9 +35,9 @@
     "Capacity Step-Up": 65,
     "Pre-Launch Transactions": 16
   },
-  "behavioral_shifts_rows": 110,
+  "behavioral_shifts_rows": 160,
   "behavioral_shifts_by_type": {
-    "Ordering-Cycle Change": 57,
+    "Ordering-Cycle Change": 107,
     "Customer Switch": 37,
     "Lost / Dormant Account": 16
   }

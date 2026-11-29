@@ -1,111 +1,161 @@
-SKU_ID,Region,Shift_Type,Effective_Date,Detail,Pre_Mean_Units,Post_Mean_Units
-BSS-001,Asia Pacific,Customer Switch,2022-09,Helios Auto Parts -> Crestline Manufacturing,74.5,53.2
-BSS-014,Europe,Ordering-Cycle Change,2022-12,Median order interval shifted from every 3.0 mo to 1.0 mo,69.7,70.8
-BSS-024,Asia Pacific,Customer Switch,2024-04,Solaris Automotive -> Meridian Assembly,39.8,84.8
-BSS-034,North America,Lost / Dormant Account,2025-12,Zero orders for >=6 trailing months through 2026-10 (prior avg 62.5/mo),62.5,0.0
-BSS-050,North America,Ordering-Cycle Change,2022-12,Median order interval shifted from every 3.0 mo to 1.0 mo,53.0,59.1
-BSS-054,Middle East & Africa,Ordering-Cycle Change,2024-06,Median order interval shifted from every 2.0 mo to 1.0 mo,13.8,17.6
-BSS-069,Asia Pacific,Ordering-Cycle Change,2023-08,Median order interval shifted from every 3.0 mo to 1.0 mo,33.6,62.7
-BSS-071,India,Ordering-Cycle Change,2024-12,Median order interval shifted from every 1.0 mo to 2.0 mo,45.4,56.4
-BSS-081,North America,Customer Switch,2025-01,Nexon Motor Group -> Apex Tier One,51.0,28.5
-BSS-082,Asia Pacific,Ordering-Cycle Change,2022-12,Median order interval shifted from every 1.0 mo to 3.0 mo,62.2,81.7
-BSS-082,India,Lost / Dormant Account,2025-12,Zero orders for >=6 trailing months through 2026-10 (prior avg 71.4/mo),71.4,0.0
-CSS-045,India,Lost / Dormant Account,2025-10,Zero orders for >=6 trailing months through 2026-10 (prior avg 72.9/mo),72.9,0.0
-CSS-054,India,Ordering-Cycle Change,2025-11,Median order interval shifted from every 1.0 mo to 2.0 mo,39.7,31.7
-CSS-059,Asia Pacific,Ordering-Cycle Change,2022-12,Median order interval shifted from every 3.0 mo to 1.0 mo,28.9,34.0
-CSS-062,Asia Pacific,Lost / Dormant Account,2025-09,Zero orders for >=6 trailing months through 2026-10 (prior avg 42.6/mo),42.6,0.0
-CSS-066,Latin America,Customer Switch,2024-12,Helios Auto Parts -> Apex Tier One,46.8,56.0
-CSS-085,Europe,Lost / Dormant Account,2025-11,Zero orders for >=6 trailing months through 2026-10 (prior avg 47.1/mo),47.1,0.0
-CSS-085,India,Customer Switch,2022-07,Crestline Manufacturing -> Helios Auto Parts,29.7,25.0
-ELA-003,Europe,Ordering-Cycle Change,2022-12,Median order interval shifted from every 2.0 mo to 3.0 mo,138.4,131.6
-ELA-005,India,Ordering-Cycle Change,2024-03,Median order interval shifted from every 2.0 mo to 1.0 mo,18.3,47.5
-ELA-009,India,Ordering-Cycle Change,2022-12,Median order interval shifted from every 2.0 mo to 1.0 mo,25.6,24.9
-ELA-011,Europe,Ordering-Cycle Change,2022-12,Median order interval shifted from every 2.0 mo to 1.0 mo,30.3,46.4
-ELA-014,Latin America,Ordering-Cycle Change,2021-04,Median order interval shifted from every 3.0 mo to 2.0 mo,47.0,48.1
-ELA-019,Latin America,Ordering-Cycle Change,2022-12,Median order interval shifted from every 2.0 mo to 1.0 mo,55.4,68.2
-ELA-020,Asia Pacific,Customer Switch,2019-10,Quantum Drive Systems -> Crestline Manufacturing,18.8,14.2
-ELA-020,Asia Pacific,Customer Switch,2019-11,Crestline Manufacturing -> Quantum Drive Systems,21.2,11.2
-ELA-023,Europe,Customer Switch,2024-11,Apex Tier One -> Quantum Drive Systems,24.2,35.2
-ELA-024,Asia Pacific,Ordering-Cycle Change,2022-12,Median order interval shifted from every 2.0 mo to 1.0 mo,35.2,25.2
-ELA-027,India,Ordering-Cycle Change,2023-10,Median order interval shifted from every 2.0 mo to 3.0 mo,51.1,91.2
-ELA-027,North America,Ordering-Cycle Change,2023-10,Median order interval shifted from every 2.0 mo to 3.0 mo,24.9,25.4
-ELA-029,Latin America,Ordering-Cycle Change,2024-10,Median order interval shifted from every 2.0 mo to 1.0 mo,22.7,39.4
-ELA-032,Latin America,Ordering-Cycle Change,2022-12,Median order interval shifted from every 2.0 mo to 1.0 mo,33.4,33.3
-ELA-035,Europe,Ordering-Cycle Change,2022-12,Median order interval shifted from every 3.0 mo to 1.0 mo,36.4,42.4
-ELA-035,India,Ordering-Cycle Change,2022-12,Median order interval shifted from every 2.0 mo to 1.0 mo,53.6,66.7
-ELA-040,North America,Lost / Dormant Account,2025-07,Zero orders for >=6 trailing months through 2026-10 (prior avg 37.0/mo),37.0,0.0
-ELA-046,Middle East & Africa,Ordering-Cycle Change,2024-06,Median order interval shifted from every 2.0 mo to 1.0 mo,13.8,20.7
-ELA-046,North America,Ordering-Cycle Change,2022-12,Median order interval shifted from every 2.0 mo to 1.0 mo,56.4,56.7
-ELA-049,North America,Ordering-Cycle Change,2022-12,Median order interval shifted from every 2.0 mo to 1.0 mo,26.6,22.2
-ELA-052,North America,Ordering-Cycle Change,2022-12,Median order interval shifted from every 2.0 mo to 1.0 mo,74.3,88.1
-ELA-053,India,Ordering-Cycle Change,2023-11,Median order interval shifted from every 3.0 mo to 1.0 mo,50.3,46.7
-ELA-054,Asia Pacific,Ordering-Cycle Change,2022-12,Median order interval shifted from every 2.0 mo to 1.0 mo,31.7,44.1
-ELA-055,Europe,Ordering-Cycle Change,2022-12,Median order interval shifted from every 2.0 mo to 3.0 mo,82.2,49.3
-ELA-055,Latin America,Lost / Dormant Account,2025-12,Zero orders for >=6 trailing months through 2026-10 (prior avg 35.8/mo),35.8,0.0
-ELA-056,Middle East & Africa,Ordering-Cycle Change,2024-06,Median order interval shifted from every 2.0 mo to 1.0 mo,22.8,28.4
-ELA-058,Europe,Ordering-Cycle Change,2022-12,Median order interval shifted from every 3.0 mo to 1.0 mo,40.2,39.9
-ELA-063,India,Customer Switch,2024-06,Quantum Drive Systems -> Apex Tier One,9.8,15.3
-ELA-066,India,Ordering-Cycle Change,2023-10,Median order interval shifted from every 2.0 mo to 1.0 mo,13.7,30.6
-ELA-066,Latin America,Ordering-Cycle Change,2023-10,Median order interval shifted from every 2.0 mo to 3.0 mo,10.1,19.8
-ELA-075,Asia Pacific,Ordering-Cycle Change,2023-07,Median order interval shifted from every 2.0 mo to 1.0 mo,68.7,84.9
-ELA-075,Europe,Ordering-Cycle Change,2023-07,Median order interval shifted from every 1.5 mo to 3.0 mo,84.0,46.1
-ELA-083,Asia Pacific,Ordering-Cycle Change,2023-12,Median order interval shifted from every 2.0 mo to 1.0 mo,61.9,69.2
-ELA-084,India,Lost / Dormant Account,2025-10,Zero orders for >=6 trailing months through 2026-10 (prior avg 22.3/mo),22.3,0.0
-ELA-086,Latin America,Ordering-Cycle Change,2022-12,Median order interval shifted from every 3.0 mo to 1.0 mo,33.0,34.6
-ELA-086,North America,Ordering-Cycle Change,2022-12,Median order interval shifted from every 2.0 mo to 1.0 mo,48.0,45.9
-ELA-087,North America,Ordering-Cycle Change,2022-12,Median order interval shifted from every 2.0 mo to 1.0 mo,27.9,44.7
-HYD-001,Asia Pacific,Customer Switch,2024-05,Meridian Assembly -> Orion Driveline,12.0,26.2
-HYD-001,North America,Ordering-Cycle Change,2022-12,Median order interval shifted from every 2.0 mo to 1.0 mo,11.8,11.5
-HYD-002,North America,Ordering-Cycle Change,2022-12,Median order interval shifted from every 1.0 mo to 2.0 mo,32.6,29.6
-HYD-009,Europe,Customer Switch,2024-05,Nexon Motor Group -> Apex Tier One,34.2,40.0
-HYD-013,India,Ordering-Cycle Change,2022-12,Median order interval shifted from every 2.0 mo to 1.0 mo,15.8,21.7
-HYD-013,North America,Customer Switch,2022-10,Nexon Motor Group -> Crestline Manufacturing,40.2,25.7
-HYD-016,Latin America,Ordering-Cycle Change,2022-12,Median order interval shifted from every 1.0 mo to 3.0 mo,29.6,35.9
-HYD-034,India,Ordering-Cycle Change,2025-02,Median order interval shifted from every 1.0 mo to 2.0 mo,33.6,43.7
-HYD-050,Middle East & Africa,Ordering-Cycle Change,2025-10,Median order interval shifted from every 2.0 mo to 1.0 mo,10.7,18.7
-HYD-055,Asia Pacific,Customer Switch,2022-09,Orion Driveline -> Helios Auto Parts,23.0,40.2
-HYD-059,India,Customer Switch,2024-10,Crestline Manufacturing -> Vantara Auto,14.7,36.8
-HYD-061,Europe,Lost / Dormant Account,2025-10,Zero orders for >=6 trailing months through 2026-10 (prior avg 63.4/mo),63.4,0.0
-HYD-063,Asia Pacific,Ordering-Cycle Change,2026-01,Median order interval shifted from every 2.0 mo to 1.0 mo,14.0,44.2
-HYD-074,Asia Pacific,Customer Switch,2020-02,Apex Tier One -> Meridian Assembly,32.7,21.3
-HYD-074,Asia Pacific,Customer Switch,2020-03,Meridian Assembly -> Apex Tier One,25.8,24.8
-HYD-074,North America,Customer Switch,2020-02,Meridian Assembly -> Apex Tier One,52.3,24.5
-HYD-074,North America,Customer Switch,2020-03,Apex Tier One -> Meridian Assembly,51.5,26.2
-HYD-081,North America,Lost / Dormant Account,2025-03,Zero orders for >=6 trailing months through 2026-10 (prior avg 66.6/mo),66.6,0.0
-PMP-009,Asia Pacific,Ordering-Cycle Change,2022-12,Median order interval shifted from every 3.0 mo to 1.0 mo,179.3,172.1
-PMP-015,Europe,Customer Switch,2025-04,Crestline Manufacturing -> Apex Tier One,96.0,69.8
-PMP-022,India,Lost / Dormant Account,2025-12,Zero orders for >=6 trailing months through 2026-10 (prior avg 49.6/mo),49.6,0.0
-PMP-032,Europe,Customer Switch,2023-09,Solaris Automotive -> Quantum Drive Systems,69.2,70.3
-PMP-040,India,Ordering-Cycle Change,2022-12,Median order interval shifted from every 3.0 mo to 1.0 mo,29.0,17.3
-PMP-047,North America,Customer Switch,2023-01,Vantara Auto -> Solaris Automotive,117.8,63.8
-PMP-074,India,Ordering-Cycle Change,2022-12,Median order interval shifted from every 3.0 mo to 1.0 mo,84.6,122.3
-PMP-074,Latin America,Customer Switch,2023-12,Orion Driveline -> Apex Tier One,34.0,39.3
-PMP-076,India,Lost / Dormant Account,2025-10,Zero orders for >=6 trailing months through 2026-10 (prior avg 39.1/mo),39.1,0.0
-PMP-083,Latin America,Ordering-Cycle Change,2022-12,Median order interval shifted from every 3.0 mo to 1.0 mo,76.1,91.4
-PTC-002,North America,Lost / Dormant Account,2025-05,Zero orders for >=6 trailing months through 2026-10 (prior avg 116.2/mo),116.2,0.0
-PTC-003,Europe,Lost / Dormant Account,2025-10,Zero orders for >=6 trailing months through 2026-10 (prior avg 114.9/mo),114.9,0.0
-PTC-010,Europe,Ordering-Cycle Change,2022-12,Median order interval shifted from every 2.0 mo to 1.0 mo,8.3,16.6
-PTC-025,North America,Ordering-Cycle Change,2020-04,Median order interval shifted from every 1.0 mo to 2.0 mo,48.9,28.1
-PTC-031,Asia Pacific,Customer Switch,2021-12,Nexon Motor Group -> Solaris Automotive,42.7,40.5
-PTC-031,Asia Pacific,Customer Switch,2022-01,Solaris Automotive -> Nexon Motor Group,37.8,41.0
-PTC-034,India,Customer Switch,2024-05,Nexon Motor Group -> Meridian Assembly,56.7,61.0
-PTC-038,North America,Lost / Dormant Account,2025-10,Zero orders for >=6 trailing months through 2026-10 (prior avg 59.3/mo),59.3,0.0
-PTC-050,Europe,Customer Switch,2025-05,Helios Auto Parts -> Quantum Drive Systems,45.2,23.8
-PTC-060,Latin America,Customer Switch,2023-10,Orion Driveline -> Meridian Assembly,46.8,34.3
-PTC-060,Latin America,Customer Switch,2023-11,Meridian Assembly -> Orion Driveline,38.5,43.3
-PTC-082,Europe,Ordering-Cycle Change,2022-12,Median order interval shifted from every 1.0 mo to 3.0 mo,27.8,33.9
-THM-003,Latin America,Customer Switch,2025-01,Meridian Assembly -> Solaris Automotive,15.0,20.2
-THM-009,India,Ordering-Cycle Change,2021-01,Median order interval shifted from every 2.0 mo to 3.0 mo,68.9,62.8
-THM-009,Middle East & Africa,Ordering-Cycle Change,2022-07,Median order interval shifted from every 1.0 mo to 2.0 mo,25.3,17.5
-THM-015,North America,Lost / Dormant Account,2025-06,Zero orders for >=6 trailing months through 2026-10 (prior avg 43.9/mo),43.9,0.0
-THM-017,Europe,Customer Switch,2023-01,Solaris Automotive -> Nexon Motor Group,27.2,59.0
-THM-020,India,Customer Switch,2025-01,Orion Driveline -> Crestline Manufacturing,95.3,63.7
-THM-026,Latin America,Customer Switch,2023-05,Vantara Auto -> Quantum Drive Systems,63.3,102.3
-THM-028,Asia Pacific,Customer Switch,2023-03,Apex Tier One -> Nexon Motor Group,38.3,40.8
-THM-028,Asia Pacific,Customer Switch,2023-04,Nexon Motor Group -> Apex Tier One,38.3,40.8
-THM-028,Latin America,Customer Switch,2023-03,Nexon Motor Group -> Apex Tier One,30.5,32.3
-THM-028,Latin America,Customer Switch,2023-04,Apex Tier One -> Nexon Motor Group,29.8,35.2
-THM-044,Latin America,Ordering-Cycle Change,2022-12,Median order interval shifted from every 3.0 mo to 1.0 mo,94.2,53.5
-THM-047,Europe,Ordering-Cycle Change,2022-12,Median order interval shifted from every 2.0 mo to 1.0 mo,79.0,69.1
-THM-047,India,Customer Switch,2025-01,Apex Tier One -> Helios Auto Parts,48.5,67.0
-THM-063,North America,Ordering-Cycle Change,2024-10,Median order interval shifted from every 2.0 mo to 1.0 mo,20.7,33.6
+SKU_ID,Region,Shift_Type,Effective_Date,Detail,Pre_Mean_Units,Post_Mean_Units,Confidence
+BSS-001,Asia Pacific,Customer Switch,2022-09,Helios Auto Parts -> Crestline Manufacturing,67.5,53.2,Observed
+BSS-008,India,Ordering-Cycle Change,2023-07,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2023-07,116.0,127.5,Medium
+BSS-014,Europe,Ordering-Cycle Change,2022-06,Rolling median order interval shifted from 3.0 mo to 1.0 mo at 2022-06,64.7,73.4,High
+BSS-019,India,Ordering-Cycle Change,2023-05,Rolling median order interval shifted from 3.0 mo to 1.0 mo at 2023-05,27.9,69.9,High
+BSS-024,Asia Pacific,Customer Switch,2024-04,Solaris Automotive -> Meridian Assembly,39.8,84.8,Observed
+BSS-034,North America,Lost / Dormant Account,2025-12,"10 trailing zero months through 2026-10 (max prior gap 2 mo, prior avg 61.5/mo)",61.5,0.0,High
+BSS-049,North America,Ordering-Cycle Change,2023-04,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-04,48.5,47.9,Medium
+BSS-050,North America,Ordering-Cycle Change,2022-04,Rolling median order interval shifted from 3.0 mo to 1.0 mo at 2022-04,47.1,61.1,High
+BSS-069,Asia Pacific,Ordering-Cycle Change,2023-05,Rolling median order interval shifted from 3.0 mo to 1.0 mo at 2023-05,27.1,65.0,High
+BSS-073,North America,Ordering-Cycle Change,2023-06,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2023-06,72.8,84.4,Medium
+BSS-074,India,Ordering-Cycle Change,2020-09,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2020-09,86.3,67.3,Medium
+BSS-074,North America,Ordering-Cycle Change,2023-05,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-05,106.9,100.2,Medium
+BSS-079,India,Ordering-Cycle Change,2024-11,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2024-11,42.0,34.5,Medium
+BSS-081,North America,Customer Switch,2025-01,Nexon Motor Group -> Apex Tier One,51.0,28.5,Observed
+BSS-082,Asia Pacific,Ordering-Cycle Change,2022-05,Rolling median order interval shifted from 1.0 mo to 3.0 mo at 2022-05,63.5,77.8,High
+BSS-082,India,Lost / Dormant Account,2025-12,"10 trailing zero months through 2026-10 (max prior gap 2 mo, prior avg 74.8/mo)",74.8,0.0,High
+CSS-017,Asia Pacific,Ordering-Cycle Change,2024-07,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2024-07,39.0,44.1,Medium
+CSS-020,North America,Ordering-Cycle Change,2022-04,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2022-04,36.4,42.3,Medium
+CSS-028,India,Ordering-Cycle Change,2021-06,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2021-06,45.7,40.4,Medium
+CSS-036,Europe,Ordering-Cycle Change,2020-02,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2020-02,119.2,83.4,Medium
+CSS-036,Middle East & Africa,Ordering-Cycle Change,2023-09,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-09,25.9,36.7,Medium
+CSS-041,North America,Ordering-Cycle Change,2025-03,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2025-03,64.8,57.5,Medium
+CSS-045,India,Lost / Dormant Account,2025-10,"12 trailing zero months through 2026-10 (max prior gap 2 mo, prior avg 75.2/mo)",75.2,0.0,High
+CSS-056,Asia Pacific,Ordering-Cycle Change,2022-10,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2022-10,98.5,108.7,Medium
+CSS-059,Asia Pacific,Ordering-Cycle Change,2023-07,Rolling median order interval shifted from 3.0 mo to 1.0 mo at 2023-07,27.5,35.1,High
+CSS-059,India,Ordering-Cycle Change,2020-05,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2020-05,30.1,37.9,Medium
+CSS-060,Latin America,Ordering-Cycle Change,2022-06,Rolling median order interval shifted from 3.0 mo to 1.0 mo at 2022-06,72.4,90.1,High
+CSS-062,Asia Pacific,Lost / Dormant Account,2025-09,"13 trailing zero months through 2026-10 (max prior gap 1 mo, prior avg 46.3/mo)",46.3,0.0,High
+CSS-063,Middle East & Africa,Ordering-Cycle Change,2023-04,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-04,13.6,20.5,Medium
+CSS-066,Europe,Ordering-Cycle Change,2025-02,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2025-02,74.8,73.5,Medium
+CSS-066,Latin America,Customer Switch,2024-12,Helios Auto Parts -> Apex Tier One,31.2,35.5,Observed
+CSS-081,Europe,Ordering-Cycle Change,2025-09,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2025-09,34.3,35.1,Medium
+CSS-085,Europe,Lost / Dormant Account,2025-11,"11 trailing zero months through 2026-10 (max prior gap 1 mo, prior avg 49.8/mo)",49.8,0.0,High
+CSS-085,India,Customer Switch,2022-07,Crestline Manufacturing -> Helios Auto Parts,24.7,25.0,Observed
+CSS-085,Latin America,Ordering-Cycle Change,2022-12,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2022-12,75.0,68.8,Medium
+ELA-003,Asia Pacific,Ordering-Cycle Change,2021-01,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2021-01,75.2,104.2,Medium
+ELA-003,Middle East & Africa,Ordering-Cycle Change,2024-05,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2024-05,72.4,92.5,Medium
+ELA-005,North America,Ordering-Cycle Change,2023-03,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-03,16.9,34.9,Medium
+ELA-011,Asia Pacific,Ordering-Cycle Change,2021-05,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2021-05,21.8,24.1,Medium
+ELA-020,Asia Pacific,Customer Switch,2019-10,Quantum Drive Systems -> Crestline Manufacturing,18.8,14.2,Observed
+ELA-020,Asia Pacific,Customer Switch,2019-11,Crestline Manufacturing -> Quantum Drive Systems,21.2,11.2,Observed
+ELA-022,North America,Ordering-Cycle Change,2020-01,Rolling median order interval shifted from 3.0 mo to 2.0 mo at 2020-01,45.1,33.0,Medium
+ELA-023,Europe,Customer Switch,2024-11,Apex Tier One -> Quantum Drive Systems,24.2,35.2,Observed
+ELA-031,Latin America,Ordering-Cycle Change,2020-08,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2020-08,28.9,29.9,Medium
+ELA-031,North America,Ordering-Cycle Change,2021-03,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2021-03,24.3,30.4,Medium
+ELA-033,Middle East & Africa,Ordering-Cycle Change,2023-02,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2023-02,16.7,17.4,Medium
+ELA-035,Europe,Ordering-Cycle Change,2023-09,Rolling median order interval shifted from 3.0 mo to 1.0 mo at 2023-09,32.9,41.7,High
+ELA-035,Middle East & Africa,Ordering-Cycle Change,2023-03,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-03,5.1,6.9,Medium
+ELA-037,Asia Pacific,Ordering-Cycle Change,2020-08,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2020-08,43.8,52.7,Medium
+ELA-039,Middle East & Africa,Ordering-Cycle Change,2023-01,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2023-01,34.4,42.6,Medium
+ELA-040,Asia Pacific,Ordering-Cycle Change,2021-10,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2021-10,31.0,38.9,Medium
+ELA-040,North America,Lost / Dormant Account,2025-07,"15 trailing zero months through 2026-10 (max prior gap 1 mo, prior avg 41.2/mo)",41.2,0.0,High
+ELA-041,Asia Pacific,Ordering-Cycle Change,2021-09,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2021-09,29.6,28.5,Medium
+ELA-044,North America,Ordering-Cycle Change,2021-09,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2021-09,41.5,29.1,Medium
+ELA-045,Middle East & Africa,Ordering-Cycle Change,2023-01,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2023-01,17.8,13.0,Medium
+ELA-047,Asia Pacific,Ordering-Cycle Change,2021-07,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2021-07,35.4,29.5,Medium
+ELA-051,Middle East & Africa,Ordering-Cycle Change,2023-01,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2023-01,9.6,13.7,Medium
+ELA-053,Asia Pacific,Ordering-Cycle Change,2022-05,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2022-05,42.8,38.2,Medium
+ELA-053,India,Ordering-Cycle Change,2023-09,Rolling median order interval shifted from 3.0 mo to 1.0 mo at 2023-09,44.5,50.7,High
+ELA-055,Latin America,Lost / Dormant Account,2025-12,"10 trailing zero months through 2026-10 (max prior gap 1 mo, prior avg 37.5/mo)",37.5,0.0,High
+ELA-058,Europe,Ordering-Cycle Change,2022-11,Rolling median order interval shifted from 3.0 mo to 1.0 mo at 2022-11,36.7,41.6,High
+ELA-059,Middle East & Africa,Ordering-Cycle Change,2024-04,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2024-04,16.7,19.6,Medium
+ELA-063,India,Customer Switch,2024-06,Quantum Drive Systems -> Apex Tier One,8.0,11.3,Observed
+ELA-068,Asia Pacific,Ordering-Cycle Change,2022-11,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2022-11,7.7,20.0,Medium
+ELA-068,Europe,Ordering-Cycle Change,2022-08,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2022-08,5.0,19.8,Medium
+ELA-078,Latin America,Ordering-Cycle Change,2021-12,Rolling median order interval shifted from 3.0 mo to 1.0 mo at 2021-12,28.8,15.7,High
+ELA-081,North America,Ordering-Cycle Change,2020-07,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2020-07,41.0,52.4,Medium
+ELA-084,India,Lost / Dormant Account,2025-10,"12 trailing zero months through 2026-10 (max prior gap 2 mo, prior avg 23.9/mo)",23.9,0.0,High
+ELA-085,Latin America,Ordering-Cycle Change,2021-05,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2021-05,25.8,32.4,Medium
+ELA-086,Latin America,Ordering-Cycle Change,2022-02,Rolling median order interval shifted from 3.0 mo to 1.0 mo at 2022-02,31.0,35.0,High
+ELA-087,Asia Pacific,Ordering-Cycle Change,2024-12,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2024-12,18.5,21.4,Medium
+HYD-001,Asia Pacific,Customer Switch,2024-05,Meridian Assembly -> Orion Driveline,12.0,26.2,Observed
+HYD-005,Europe,Ordering-Cycle Change,2021-05,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2021-05,96.1,160.0,Medium
+HYD-009,Europe,Customer Switch,2024-05,Nexon Motor Group -> Apex Tier One,34.2,37.7,Observed
+HYD-012,Latin America,Ordering-Cycle Change,2023-03,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-03,22.2,23.6,Medium
+HYD-013,North America,Customer Switch,2022-10,Nexon Motor Group -> Crestline Manufacturing,34.8,25.7,Observed
+HYD-016,Latin America,Ordering-Cycle Change,2022-12,Rolling median order interval shifted from 1.0 mo to 3.0 mo at 2022-12,29.6,35.9,High
+HYD-019,India,Ordering-Cycle Change,2020-05,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2020-05,33.6,32.9,Medium
+HYD-024,Latin America,Ordering-Cycle Change,2022-02,Rolling median order interval shifted from 3.0 mo to 1.0 mo at 2022-02,18.5,20.7,High
+HYD-030,Europe,Ordering-Cycle Change,2023-08,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-08,19.5,22.9,Medium
+HYD-035,Europe,Ordering-Cycle Change,2023-03,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-03,30.5,32.1,Medium
+HYD-036,India,Ordering-Cycle Change,2020-05,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2020-05,35.8,38.6,Medium
+HYD-037,Europe,Ordering-Cycle Change,2022-07,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2022-07,34.9,33.6,Medium
+HYD-045,Asia Pacific,Ordering-Cycle Change,2025-10,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2025-10,51.0,52.7,Medium
+HYD-055,Asia Pacific,Customer Switch,2022-09,Orion Driveline -> Helios Auto Parts,21.5,40.2,Observed
+HYD-059,India,Customer Switch,2024-10,Crestline Manufacturing -> Vantara Auto,14.7,36.8,Observed
+HYD-061,Europe,Lost / Dormant Account,2025-10,"12 trailing zero months through 2026-10 (max prior gap 1 mo, prior avg 68.0/mo)",68.0,0.0,High
+HYD-062,Latin America,Ordering-Cycle Change,2024-10,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2024-10,28.3,38.6,Medium
+HYD-068,Asia Pacific,Ordering-Cycle Change,2023-04,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-04,41.9,50.0,Medium
+HYD-074,Asia Pacific,Customer Switch,2020-02,Apex Tier One -> Meridian Assembly,28.8,21.3,Observed
+HYD-074,Asia Pacific,Customer Switch,2020-03,Meridian Assembly -> Apex Tier One,22.0,24.8,Observed
+HYD-074,North America,Customer Switch,2020-02,Meridian Assembly -> Apex Tier One,41.2,24.5,Observed
+HYD-074,North America,Customer Switch,2020-03,Apex Tier One -> Meridian Assembly,45.2,20.5,Observed
+HYD-074,North America,Ordering-Cycle Change,2020-01,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2020-01,84.8,65.2,Medium
+HYD-080,Asia Pacific,Ordering-Cycle Change,2023-03,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-03,35.4,30.1,Medium
+HYD-081,North America,Lost / Dormant Account,2025-03,"19 trailing zero months through 2026-10 (max prior gap 1 mo, prior avg 78.1/mo)",78.1,0.0,High
+PMP-004,Middle East & Africa,Ordering-Cycle Change,2023-09,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-09,37.4,46.2,Medium
+PMP-009,Asia Pacific,Ordering-Cycle Change,2023-11,Rolling median order interval shifted from 3.0 mo to 1.0 mo at 2023-11,178.6,167.1,High
+PMP-015,Europe,Customer Switch,2025-04,Crestline Manufacturing -> Apex Tier One,96.0,60.7,Observed
+PMP-016,Asia Pacific,Ordering-Cycle Change,2024-07,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2024-07,90.4,85.6,Medium
+PMP-022,India,Lost / Dormant Account,2025-12,"10 trailing zero months through 2026-10 (max prior gap 2 mo, prior avg 50.8/mo)",50.8,0.0,High
+PMP-024,Middle East & Africa,Ordering-Cycle Change,2023-09,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-09,19.4,21.5,Medium
+PMP-032,Europe,Customer Switch,2023-09,Solaris Automotive -> Quantum Drive Systems,69.2,70.3,Observed
+PMP-040,India,Ordering-Cycle Change,2022-07,Rolling median order interval shifted from 3.0 mo to 1.0 mo at 2022-07,27.8,18.7,High
+PMP-040,Middle East & Africa,Ordering-Cycle Change,2023-02,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2023-02,13.6,12.3,Medium
+PMP-043,North America,Ordering-Cycle Change,2023-03,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-03,62.0,65.5,Medium
+PMP-047,North America,Customer Switch,2023-01,Vantara Auto -> Solaris Automotive,102.3,63.8,Observed
+PMP-051,Middle East & Africa,Ordering-Cycle Change,2023-01,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-01,7.5,11.0,Medium
+PMP-059,India,Ordering-Cycle Change,2023-04,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-04,35.4,43.6,Medium
+PMP-072,North America,Ordering-Cycle Change,2023-07,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-07,43.8,95.5,Medium
+PMP-073,Asia Pacific,Ordering-Cycle Change,2025-08,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2025-08,22.3,29.2,Medium
+PMP-074,India,Ordering-Cycle Change,2023-04,Rolling median order interval shifted from 3.0 mo to 1.0 mo at 2023-04,85.5,122.2,High
+PMP-074,Latin America,Customer Switch,2023-12,Orion Driveline -> Apex Tier One,34.0,39.3,Observed
+PMP-076,India,Lost / Dormant Account,2025-10,"12 trailing zero months through 2026-10 (max prior gap 1 mo, prior avg 41.8/mo)",41.8,0.0,High
+PMP-083,Asia Pacific,Ordering-Cycle Change,2024-12,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2024-12,67.0,71.5,Medium
+PMP-083,Latin America,Ordering-Cycle Change,2023-08,Rolling median order interval shifted from 3.0 mo to 1.0 mo at 2023-08,70.9,100.7,High
+PTC-002,North America,Lost / Dormant Account,2025-05,"17 trailing zero months through 2026-10 (max prior gap 2 mo, prior avg 99.4/mo)",99.4,0.0,High
+PTC-003,Europe,Lost / Dormant Account,2025-10,"12 trailing zero months through 2026-10 (max prior gap 2 mo, prior avg 118.4/mo)",118.4,0.0,High
+PTC-007,North America,Ordering-Cycle Change,2022-06,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2022-06,81.0,58.1,Medium
+PTC-012,Europe,Ordering-Cycle Change,2020-10,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2020-10,40.6,44.2,Medium
+PTC-016,Europe,Ordering-Cycle Change,2021-09,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2021-09,51.9,55.2,Medium
+PTC-019,Asia Pacific,Ordering-Cycle Change,2020-01,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2020-01,62.8,45.6,Medium
+PTC-019,Middle East & Africa,Ordering-Cycle Change,2023-09,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-09,25.3,27.1,Medium
+PTC-020,Europe,Ordering-Cycle Change,2021-09,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2021-09,34.4,38.7,Medium
+PTC-020,Latin America,Ordering-Cycle Change,2023-05,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-05,18.4,17.1,Medium
+PTC-020,North America,Ordering-Cycle Change,2020-02,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2020-02,55.2,54.1,Medium
+PTC-027,Latin America,Ordering-Cycle Change,2023-05,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-05,20.2,55.9,Medium
+PTC-030,Middle East & Africa,Ordering-Cycle Change,2023-09,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-09,15.3,15.5,Medium
+PTC-031,Asia Pacific,Customer Switch,2021-12,Nexon Motor Group -> Solaris Automotive,42.7,40.5,Observed
+PTC-031,Asia Pacific,Customer Switch,2022-01,Solaris Automotive -> Nexon Motor Group,37.8,41.0,Observed
+PTC-034,India,Customer Switch,2024-05,Nexon Motor Group -> Meridian Assembly,56.7,59.7,Observed
+PTC-038,North America,Lost / Dormant Account,2025-10,"12 trailing zero months through 2026-10 (max prior gap 2 mo, prior avg 50.9/mo)",50.9,0.0,High
+PTC-041,Europe,Ordering-Cycle Change,2023-03,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-03,22.0,15.0,Medium
+PTC-046,Asia Pacific,Ordering-Cycle Change,2020-12,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2020-12,32.3,29.7,Medium
+PTC-050,Europe,Customer Switch,2025-05,Helios Auto Parts -> Quantum Drive Systems,45.2,23.8,Observed
+PTC-054,Europe,Ordering-Cycle Change,2020-02,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2020-02,65.2,48.2,Medium
+PTC-058,Latin America,Ordering-Cycle Change,2022-01,Rolling median order interval shifted from 3.0 mo to 1.0 mo at 2022-01,54.4,56.9,High
+PTC-060,Latin America,Customer Switch,2023-10,Orion Driveline -> Meridian Assembly,40.2,21.7,Observed
+PTC-060,Latin America,Customer Switch,2023-11,Meridian Assembly -> Orion Driveline,31.8,30.7,Observed
+PTC-062,India,Ordering-Cycle Change,2020-01,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2020-01,54.8,70.4,Medium
+PTC-073,Middle East & Africa,Ordering-Cycle Change,2024-04,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2024-04,10.9,19.6,Medium
+PTC-074,Asia Pacific,Ordering-Cycle Change,2024-08,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2024-08,49.2,33.5,Medium
+PTC-082,Europe,Ordering-Cycle Change,2022-06,Rolling median order interval shifted from 1.0 mo to 3.0 mo at 2022-06,28.3,32.8,High
+PTC-085,India,Ordering-Cycle Change,2023-05,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-05,47.3,68.0,Medium
+THM-003,Asia Pacific,Ordering-Cycle Change,2023-05,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-05,34.5,39.2,Medium
+THM-003,India,Ordering-Cycle Change,2024-03,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2024-03,59.4,53.7,Medium
+THM-003,Latin America,Customer Switch,2025-01,Meridian Assembly -> Solaris Automotive,15.0,18.0,Observed
+THM-003,Middle East & Africa,Ordering-Cycle Change,2023-09,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2023-09,12.3,19.0,Medium
+THM-015,North America,Lost / Dormant Account,2025-06,"16 trailing zero months through 2026-10 (max prior gap 1 mo, prior avg 49.5/mo)",49.5,0.0,High
+THM-017,Europe,Customer Switch,2023-01,Solaris Automotive -> Nexon Motor Group,27.2,59.0,Observed
+THM-020,India,Customer Switch,2025-01,Orion Driveline -> Crestline Manufacturing,95.3,63.7,Observed
+THM-025,Europe,Ordering-Cycle Change,2020-03,Rolling median order interval shifted from 1.0 mo to 2.0 mo at 2020-03,41.9,40.7,Medium
+THM-026,Latin America,Customer Switch,2023-05,Vantara Auto -> Quantum Drive Systems,63.3,102.3,Observed
+THM-028,Asia Pacific,Customer Switch,2023-03,Apex Tier One -> Nexon Motor Group,38.3,40.8,Observed
+THM-028,Asia Pacific,Customer Switch,2023-04,Nexon Motor Group -> Apex Tier One,38.3,40.8,Observed
+THM-028,Latin America,Customer Switch,2023-03,Nexon Motor Group -> Apex Tier One,30.5,30.2,Observed
+THM-028,Latin America,Customer Switch,2023-04,Apex Tier One -> Nexon Motor Group,29.8,33.0,Observed
+THM-044,Latin America,Ordering-Cycle Change,2022-12,Rolling median order interval shifted from 3.0 mo to 1.0 mo at 2022-12,91.6,51.7,High
+THM-047,India,Customer Switch,2025-01,Apex Tier One -> Helios Auto Parts,31.5,55.3,Observed
+THM-073,North America,Ordering-Cycle Change,2025-04,Rolling median order interval shifted from 2.0 mo to 1.0 mo at 2025-04,50.0,71.4,Medium

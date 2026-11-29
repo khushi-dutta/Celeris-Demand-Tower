@@ -19,11 +19,14 @@
     "region_standardized": 5992,
     "duplicate_record_ids_removed": 3682,
     "missing_regions_imputed": 942,
+    "ambiguous_region_imputations": 8,
     "remaining_null_regions": 0,
     "duplicate_date_sku_region_removed": 0,
     "comma_formatted_units": 44,
     "dash_placeholder_units": 217,
     "negative_units": 491,
+    "negative_units_confirmed_by_revenue": 491,
+    "negative_units_unconfirmed": 0,
     "price_fixes": {
       "zero_price_on_positive_units": 295,
       "cents_100x_error": 614,
@@ -40,6 +43,13 @@
       "remaining_missing_units_erp_migration": 380
     },
     "missing_internal_rows_inserted": 972,
+    "wholly_missing_customer_groups": 0,
+    "wholly_missing_channel_groups": 0,
+    "imputation_validation": {
+      "masked_rows": 1000,
+      "wape_pct": 38.57,
+      "mae": 18.42
+    },
     "pre_launch_contradictions": 16,
     "post_eol_contradictions": 0,
     "clean_rows": 245538,
@@ -72,7 +82,10 @@
     "duplicate_date_values": [
       "2022-06"
     ],
+    "decimal_shift_count": 1,
     "interpolated_cells": 5,
+    "raw_null_cells": 5,
+    "total_scale_errors_fixed": 12,
     "clean_rows": 113,
     "clean_nulls": 0
   },

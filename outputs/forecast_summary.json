@@ -3,42 +3,156 @@
   "test_rows_expected": 58219,
   "nulls_in_submission": 0,
   "min_forecast": 0,
-  "max_forecast": 552,
-  "total_19m_units_p50": 2940636,
-  "total_19m_units_p10": 1645486,
-  "total_19m_units_p90": 4596969,
-  "total_19m_revenue_p50_usd": 2656487660.67,
+  "max_forecast": 509,
+  "total_19m_units_p50": 2838075,
+  "procurement_buffer_sum_p10_units": 1664515,
+  "procurement_buffer_sum_p90_units": 4160870,
+  "aggregate_calibrated_p10": 2834975,
+  "aggregate_calibrated_p90": 2984106,
+  "total_19m_revenue_p50_usd": 2550354421.45,
   "hierarchy_reconciliation_max_diff": 0,
   "backtest_summary": {
-    "Global LightGBM": {
-      "WAPE_Pct": 32.296,
-      "Bias_Pct": -3.711
+    "Final Pipeline (Reconciled)": {
+      "WAPE_Pct": 29.106,
+      "Bias_Pct": -1.976
+    },
+    "Global LightGBM (Raw)": {
+      "WAPE_Pct": 29.478,
+      "Bias_Pct": -1.015
     },
     "Hybrid (LGBM + SBA)": {
-      "WAPE_Pct": 32.97,
-      "Bias_Pct": -3.866
+      "WAPE_Pct": 31.12,
+      "Bias_Pct": -1.388
     },
     "Moving Average (6M)": {
-      "WAPE_Pct": 44.984,
-      "Bias_Pct": -0.809
+      "WAPE_Pct": 49.488,
+      "Bias_Pct": 0.188
     },
     "SBA Intermittent": {
-      "WAPE_Pct": 43.334,
-      "Bias_Pct": -10.689
+      "WAPE_Pct": 47.982,
+      "Bias_Pct": -10.344
     },
     "Seasonal Naive": {
-      "WAPE_Pct": 41.244,
-      "Bias_Pct": -2.436
+      "WAPE_Pct": 37.8,
+      "Bias_Pct": -1.464
     }
   },
+  "backtest_by_fold": {
+    "Fold_1": {
+      "Seasonal Naive": {
+        "WAPE_Pct": 38.305,
+        "Bias_Pct": -7.297
+      },
+      "Moving Average (6M)": {
+        "WAPE_Pct": 49.082,
+        "Bias_Pct": -5.017
+      },
+      "SBA Intermittent": {
+        "WAPE_Pct": 48.475,
+        "Bias_Pct": -14.698
+      },
+      "Global LightGBM (Raw)": {
+        "WAPE_Pct": 29.034,
+        "Bias_Pct": -9.3
+      },
+      "Hybrid (LGBM + SBA)": {
+        "WAPE_Pct": 30.909,
+        "Bias_Pct": -9.507
+      },
+      "Final Pipeline (Reconciled)": {
+        "WAPE_Pct": 28.885,
+        "Bias_Pct": -8.447
+      }
+    },
+    "Fold_2": {
+      "Seasonal Naive": {
+        "WAPE_Pct": 37.295,
+        "Bias_Pct": 4.369
+      },
+      "Moving Average (6M)": {
+        "WAPE_Pct": 49.893,
+        "Bias_Pct": 5.394
+      },
+      "SBA Intermittent": {
+        "WAPE_Pct": 47.49,
+        "Bias_Pct": -5.989
+      },
+      "Global LightGBM (Raw)": {
+        "WAPE_Pct": 29.921,
+        "Bias_Pct": 7.27
+      },
+      "Hybrid (LGBM + SBA)": {
+        "WAPE_Pct": 31.332,
+        "Bias_Pct": 6.73
+      },
+      "Final Pipeline (Reconciled)": {
+        "WAPE_Pct": 29.327,
+        "Bias_Pct": 4.494
+      }
+    }
+  },
+  "backtest_by_target_type": {
+    "All": {
+      "WAPE_Pct": 29.106,
+      "Bias_Pct": -1.976
+    },
+    "Known_Stockout": {
+      "WAPE_Pct": 29.959,
+      "Bias_Pct": -1.874
+    },
+    "Observed": {
+      "WAPE_Pct": 29.24,
+      "Bias_Pct": -1.616
+    },
+    "Reconstructed": {
+      "WAPE_Pct": 25.612,
+      "Bias_Pct": -10.984
+    }
+  },
+  "interval_calibration": {
+    "nominal_coverage_pct": 80.0,
+    "empirical_p10_p90_coverage_pct": 82.11,
+    "mean_interval_width_units": 41.59,
+    "pinball_loss_p10": 2.6826,
+    "pinball_loss_p50": 6.9533,
+    "pinball_loss_p90": 3.8754
+  },
+  "cold_start_backtest": {
+    "pairs_evaluated": [
+      "ELA-014->ELA-015",
+      "HYD-020->HYD-021",
+      "PMP-017->PMP-018",
+      "PTC-025->PTC-027",
+      "PTC-026->PTC-028",
+      "THM-009->THM-010"
+    ],
+    "rows_evaluated": 174,
+    "wape_pct": 97.061,
+    "bias_pct": 20.528
+  },
+  "reconciliation_validation": {
+    "global_monthly_before_recon_wape": 8.614,
+    "global_monthly_before_recon_bias": -0.953,
+    "global_monthly_after_recon_wape": 7.282,
+    "global_monthly_after_recon_bias": -1.928
+  },
+  "orion_shutdown_multiplier": 0.294,
   "replacement_curve_learned": {
     "ramp_by_month_since_launch": {
-      "0": 0.177,
-      "1": 0.456,
-      "2": 0.766,
-      "3": 0.792,
-      "4": 0.822,
-      "5": 1.03
-    }
+      "0": 0.19,
+      "1": 0.57,
+      "2": 0.951,
+      "3": 1.007,
+      "4": 1.007,
+      "5": 1.409
+    },
+    "pairs_used": [
+      "ELA-014->ELA-015",
+      "HYD-020->HYD-021",
+      "PMP-017->PMP-018",
+      "PTC-025->PTC-027",
+      "PTC-026->PTC-028",
+      "THM-009->THM-010"
+    ]
   }
 }
