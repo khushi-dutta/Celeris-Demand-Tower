@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-11-29T09:15:43.502706+00:00",
-  "elapsed_seconds": 8832.76,
-  "git_revision": "9f061f5",
-  "skip_cleaning": false,
+  "timestamp_utc": "2026-11-29T14:30:56.781625+00:00",
+  "elapsed_seconds": 4078.44,
+  "git_revision": "876a8f0",
+  "skip_cleaning": true,
   "preprocessing_code_hash": "cf51e4ad0e7b9acc29819561629ac8bd2dd48bf500f7a451f654912b6350a8fc",
   "input_hashes": {
     "events_calendar.csv": "bf45c00afcf946eee0339037348f930d847a55cc3f1cd2c461fdffb9eaf77942",

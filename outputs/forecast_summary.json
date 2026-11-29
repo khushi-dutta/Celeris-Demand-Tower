@@ -3,26 +3,26 @@
   "test_rows_expected": 58219,
   "nulls_in_submission": 0,
   "min_forecast": 0,
-  "max_forecast": 509,
-  "total_19m_units_p50": 2838075,
-  "procurement_buffer_sum_p10_units": 1664515,
-  "procurement_buffer_sum_p90_units": 4160870,
-  "aggregate_calibrated_p10": 2834975,
-  "aggregate_calibrated_p90": 2984106,
-  "total_19m_revenue_p50_usd": 2550354421.45,
+  "max_forecast": 654,
+  "total_19m_units_p50": 2817671,
+  "procurement_buffer_sum_p10_units": 1643399,
+  "procurement_buffer_sum_p90_units": 4116214,
+  "aggregate_calibrated_p10": 2763992,
+  "aggregate_calibrated_p90": 2945396,
+  "total_19m_revenue_p50_usd": 2525636910.59,
   "hierarchy_reconciliation_max_diff": 0,
   "backtest_summary": {
     "Final Pipeline (Reconciled)": {
-      "WAPE_Pct": 29.106,
-      "Bias_Pct": -1.976
+      "WAPE_Pct": 29.84,
+      "Bias_Pct": -0.36
     },
     "Global LightGBM (Raw)": {
-      "WAPE_Pct": 29.478,
-      "Bias_Pct": -1.015
+      "WAPE_Pct": 30.694,
+      "Bias_Pct": 1.14
     },
     "Hybrid (LGBM + SBA)": {
-      "WAPE_Pct": 31.12,
-      "Bias_Pct": -1.388
+      "WAPE_Pct": 32.208,
+      "Bias_Pct": 0.691
     },
     "Moving Average (6M)": {
       "WAPE_Pct": 49.488,
@@ -52,16 +52,16 @@
         "Bias_Pct": -14.698
       },
       "Global LightGBM (Raw)": {
-        "WAPE_Pct": 29.034,
-        "Bias_Pct": -9.3
+        "WAPE_Pct": 29.153,
+        "Bias_Pct": -10.686
       },
       "Hybrid (LGBM + SBA)": {
-        "WAPE_Pct": 30.909,
-        "Bias_Pct": -9.507
+        "WAPE_Pct": 31.119,
+        "Bias_Pct": -10.81
       },
       "Final Pipeline (Reconciled)": {
-        "WAPE_Pct": 28.885,
-        "Bias_Pct": -8.447
+        "WAPE_Pct": 28.858,
+        "Bias_Pct": -9.486
       }
     },
     "Fold_2": {
@@ -78,44 +78,45 @@
         "Bias_Pct": -5.989
       },
       "Global LightGBM (Raw)": {
-        "WAPE_Pct": 29.921,
-        "Bias_Pct": 7.27
+        "WAPE_Pct": 32.236,
+        "Bias_Pct": 12.966
       },
       "Hybrid (LGBM + SBA)": {
-        "WAPE_Pct": 31.332,
-        "Bias_Pct": 6.73
+        "WAPE_Pct": 33.298,
+        "Bias_Pct": 12.192
       },
       "Final Pipeline (Reconciled)": {
-        "WAPE_Pct": 29.327,
-        "Bias_Pct": 4.494
+        "WAPE_Pct": 30.822,
+        "Bias_Pct": 8.766
       }
     }
   },
   "backtest_by_target_type": {
     "All": {
-      "WAPE_Pct": 29.106,
-      "Bias_Pct": -1.976
+      "WAPE_Pct": 29.84,
+      "Bias_Pct": -0.36
     },
     "Known_Stockout": {
-      "WAPE_Pct": 29.959,
-      "Bias_Pct": -1.874
+      "WAPE_Pct": 31.088,
+      "Bias_Pct": -0.022
     },
     "Observed": {
-      "WAPE_Pct": 29.24,
-      "Bias_Pct": -1.616
+      "WAPE_Pct": 29.958,
+      "Bias_Pct": 0.036
     },
     "Reconstructed": {
-      "WAPE_Pct": 25.612,
-      "Bias_Pct": -10.984
+      "WAPE_Pct": 26.68,
+      "Bias_Pct": -10.267
     }
   },
   "interval_calibration": {
     "nominal_coverage_pct": 80.0,
-    "empirical_p10_p90_coverage_pct": 82.11,
-    "mean_interval_width_units": 41.59,
-    "pinball_loss_p10": 2.6826,
-    "pinball_loss_p50": 6.9533,
-    "pinball_loss_p90": 3.8754
+    "empirical_p10_p90_coverage_pct": 81.36,
+    "mean_interval_width_units": 41.66,
+    "uncertainty_rho": 0.104,
+    "pinball_loss_p10": 2.7356,
+    "pinball_loss_p50": 7.13,
+    "pinball_loss_p90": 3.9746
   },
   "cold_start_backtest": {
     "pairs_evaluated": [
@@ -127,24 +128,24 @@
       "THM-009->THM-010"
     ],
     "rows_evaluated": 174,
-    "wape_pct": 97.061,
-    "bias_pct": 20.528
+    "wape_pct": 90.009,
+    "bias_pct": 9.126
   },
   "reconciliation_validation": {
-    "global_monthly_before_recon_wape": 8.614,
-    "global_monthly_before_recon_bias": -0.953,
-    "global_monthly_after_recon_wape": 7.282,
-    "global_monthly_after_recon_bias": -1.928
+    "global_monthly_before_recon_wape": 12.062,
+    "global_monthly_before_recon_bias": 1.229,
+    "global_monthly_after_recon_wape": 9.369,
+    "global_monthly_after_recon_bias": -0.291
   },
   "orion_shutdown_multiplier": 0.294,
   "replacement_curve_learned": {
     "ramp_by_month_since_launch": {
-      "0": 0.19,
-      "1": 0.57,
-      "2": 0.951,
-      "3": 1.007,
-      "4": 1.007,
-      "5": 1.409
+      "0": 0.185,
+      "1": 0.544,
+      "2": 0.925,
+      "3": 1.01,
+      "4": 1.01,
+      "5": 1.05
     },
     "pairs_used": [
       "ELA-014->ELA-015",

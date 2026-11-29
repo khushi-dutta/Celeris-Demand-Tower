@@ -20,16 +20,16 @@
 <table>
 <tr>
 <td align="center" width="200">
-<h2><b>29.11%</b></h2>
-<sub>19M Backtest WAPE<br/>vs 37.80% Seasonal Naive</sub>
+<h2><b>29.84%</b></h2>
+<sub>19M Backtest WAPE<br/>-0.36% Bias (vs 37.80% Naive)</sub>
 </td>
 <td align="center" width="200">
 <h2><b>283,789</b></h2>
 <sub>Unmet Units Recovered<br/>5,830 known + 4,733 unlisted</sub>
 </td>
 <td align="center" width="200">
-<h2><b>82.11%</b></h2>
-<sub>Empirical P10–P90<br/>calibrated 80% coverage</sub>
+<h2><b>81.36%</b></h2>
+<sub>Empirical P10–P90<br/>ρ=0.104 portfolio calibration</sub>
 </td>
 <td align="center" width="200">
 <h2><b>58,219</b></h2>
@@ -38,7 +38,13 @@
 </tr>
 </table>
 
-**[Open Live Control Tower](https://celeris-demand-tower-me6kkvdqz9gbhjpb2kklfk.streamlit.app/)** (Deployed Streamlit App, or run locally via `streamlit run app.py`)
+**[Open Live Control Tower](https://celeris-demand-tower-me6kkvdqz9gbhjpb2kklfk.streamlit.app/)** (Deployed Streamlit App, or run locally via `streamlit run app.py`) · **[Watch Full Demo Video (MP4)](Celeris_Demand_Tower_Demo.mp4)**
+
+<br/>
+
+[![Celeris Control Tower Dashboard Preview](assets/dashboard_preview.gif)](Celeris_Demand_Tower_Demo.mp4)
+
+<sub>Click the preview GIF above to open [Celeris_Demand_Tower_Demo.mp4](Celeris_Demand_Tower_Demo.mp4)</sub>
 
 </div>
 
@@ -55,7 +61,7 @@ Across **Celeris Automobili Industrial** (601 SKUs, 7 product families, 6 region
 - **Regime & Lifecycle Shifts**: Models EV-vs-ICE structural divergence, shifting macro lead-lags (`0–6M`), historical replacement ramps (`Replaces_SKU`), and strict `EOL` cutoffs.
 - **Risk-Aware S&OP Execution**: Pairs multi-origin point forecasts with calibrated `P10/P50/P90` procurement buffers and exact integer top-down hierarchy reconciliation.
 
-> **Core Innovation:** Data reconstruction is the highest-leverage modeling step. Separating genuine demand from supply failures strictly inside rolling-origin folds cuts 19-month forecast error by **8.69 percentage points** over Seasonal Naive while guaranteeing zero hierarchy reconciliation error.
+> **Core Innovation:** Data reconstruction is the highest-leverage modeling step. Separating genuine demand from supply failures strictly inside rolling-origin folds cuts 19-month forecast error by **7.96 percentage points** over Seasonal Naive (with **-0.36%** overall bias) while guaranteeing zero hierarchy reconciliation error.
 
 ---
 
@@ -65,14 +71,14 @@ Evaluated across two 19-month out-of-sample cutoffs (`2023-09` and `2025-03`) wi
 
 | Model | Avg WAPE (%) | Avg Bias (%) | Fold 1 WAPE / Bias | Fold 2 WAPE / Bias |
 |---|---:|---:|---:|---:|
-| **Final Pipeline (Reconciled)** | **29.11%** | **-1.98%** | `28.89% / -8.45%` | `29.33% / +4.49%` |
-| Global LightGBM (Raw) | 29.48% | -1.01% | `29.03% / -9.30%` | `29.92% / +7.27%` |
-| Hybrid (LGBM + SBA) | 31.12% | -1.39% | `30.91% / -9.51%` | `31.33% / +6.73%` |
+| **Final Pipeline (Reconciled)** | **29.84%** | **-0.36%** | `28.86% / -9.49%` | `30.82% / +8.77%` |
+| Global LightGBM (Raw) | 30.69% | +1.14% | `29.15% / -10.69%` | `32.24% / +12.97%` |
+| Hybrid (LGBM + SBA) | 32.21% | +0.69% | `31.12% / -10.81%` | `33.30% / +12.19%` |
 | Seasonal Naive (`t - 12`) | 37.80% | -1.46% | `38.31% / -7.30%` | `37.30% / +4.37%` |
 | SBA Intermittent | 47.98% | -10.34% | `48.48% / -14.70%` | `47.49% / -5.99%` |
 | Moving Average (6M) | 49.49% | +0.19% | `49.08% / -5.02%` | `49.89% / +5.39%` |
 
-**Accuracy by Target Provenance (`Final Pipeline`):** Observed `29.24%` WAPE (`-1.62%` Bias) · Known Stockout `29.96%` WAPE (`-1.87%` Bias) · Reconstructed `25.61%` WAPE (`-10.98%` Bias).
+**Accuracy by Target Provenance (`Final Pipeline`):** Observed `29.96%` WAPE (`+0.04%` Bias) · Known Stockout `31.09%` WAPE (`-0.02%` Bias) · Reconstructed `26.68%` WAPE (`-10.27%` Bias).
 
 ---
 
@@ -109,9 +115,9 @@ flowchart LR
 
     subgraph SERVE["4. Calibration, Outputs + Control Tower"]
         direction TB
-        W4C["Uncertainty + Recon\nConformal P10/P90 (82.11%) · Ridge"]:::core
-        OUT["outputs/submission.csv · backtest\n58,219 rows · 29.11% WAPE · 0 Diff"]:::out
-        UI["Control Tower (app.py) + pytest\n12 Views · Stockout Proof · What-If"]:::core
+        W4C["Uncertainty + Recon\nConformal P10/P90 (81.36%) · ρ=0.104 · Ridge"]:::core
+        OUT["outputs/submission.csv · backtest\n58,219 rows · 29.84% WAPE · 0 Diff"]:::out
+        UI["Control Tower (app.py) + pytest\n12 Views · TreeSHAP · 28 AppTest/Unit"]:::core
         W4C --> OUT --> UI
     end
 
@@ -157,8 +163,8 @@ Logged in [outputs/data_quality_report.json](outputs/data_quality_report.json). 
 - **Inferred Unlisted Stockouts**: Detected `4,733` event-window shortages (`187,792` suspected unmet units) restricted to `EV-019` (Semiconductor Allocation) and `EV-039` (Red Sea Export) plus continuous drop-rebounds, preserving normal intermittent zeros (`0.20%` false-positive rate across `59,466` intermittent rows).
 - **Backorder Carryover Deduction**: Deducted `108,200` carryover units across `4,139` post-shortage rows to prevent double-counting catch-up shipments (`2.90%` total estimation share; `37,945` anomaly events and `160` behavioral shifts logged).
 - **Intermittency & Macro Stability (`src/features.py`)**: Profiled `3,083` series (`2,205` Smooth, `743` Intermittent, `94` Erratic, `41` Lumpy) and `392` family-indicator-lag pairs (`13` Stable, `17` Lag-Shifted, `26` Regime/Sign-Flip), capturing EV growth vs. ICE decline.
-- **Cold-Start, Events & Reconciliation (`src/forecasting.py`)**: Learned empirical replacement ramp (`0.190 -> 0.570 -> 0.951 -> 1.007 -> 1.007 -> 1.409`) across 6 historical pairs and transferred to `PMP-020`, `PTC-029`, `THM-012`; applied `0.294` multiplier from `EV-038` to `EV-062` Orion Driveline North America shutdown (`2027-07..2027-08`); enforced strict `0` outside `[Launch_Date, EOL_Date]`.
-- **Submission ([outputs/submission.csv](outputs/submission.csv))**: `2,838,075` P50 units (`$2,550.35M`), calibrated aggregate `P10–P90` range `2,834,975 – 2,984,106` units, SKU-level procurement buffer sum `1,664,515 – 4,160,870` units, hierarchy reconciliation max diff `= 0`.
+- **Cold-Start, Events & Reconciliation (`src/forecasting.py`)**: Learned empirical replacement ramp (`0.185 -> 0.544 -> 0.925 -> 1.010 -> 1.010 -> 1.050`) across 6 historical pairs and transferred to `PMP-020`, `PTC-029`, `THM-012`; applied `0.294` multiplier from `EV-038` to `EV-062` Orion Driveline North America shutdown (`2027-07..2027-08`); enforced strict `0` outside `[Launch_Date, EOL_Date]`.
+- **Explainability & Submission ([outputs/submission.csv](outputs/submission.csv))**: `2,817,671` P50 units (`$2,525.64M`), calibrated aggregate `P10–P90` range `2,763,992 – 2,945,396` units, SKU-level procurement buffer sum `1,643,399 – 4,116,214` units, portfolio correlation `ρ = 0.104`, per-SKU TreeSHAP driver attributions in [outputs/forecast_drivers.csv](outputs/forecast_drivers.csv), and hierarchy reconciliation max diff `= 0`.
 
 </details>
 
@@ -171,7 +177,7 @@ Reads precomputed `outputs/` via `@st.cache_resource` with column-pruned CSV loa
 2. **Data Health & Audit**: Before-vs-after cleaning scorecard and 15-category issue breakdown.
 3. **Demand Explorer**: Seasonality index heatmap, Syntetos-Boylan intermittency scatter (`ADI` vs `CV2`), and SKU-Region drilldown.
 4. **Anomaly Monitor**: Flagged anomaly timeline, category breakdown, and Anomaly Register + Behavioral Shifts.
-5. **Forecast & Accuracy**: 6-model backtest table, horizon `1–19` WAPE decay, hierarchy accuracy ladder, provenance breakdown, and Top 15 LightGBM drivers.
+5. **Forecast & Accuracy**: 6-model backtest table, horizon `1–19` WAPE decay, hierarchy accuracy ladder, provenance breakdown, Top 15 LightGBM drivers, and **Per-SKU TreeSHAP Driver Waterfall (`pred_contrib`)** with correlated `ρ=0.104` P10–P90 bands.
 6. **Macro Lead/Lag & EV Shift**: Optimal lead-time matrix (`0–6M`), split-half stability (`2019–22` vs `2023–26`), and EV vs. ICE transition.
 7. **What-If Scenario Simulator**: Live macro/pricing elasticity sliders with 4 one-click scenario presets.
 8. **Procurement Plan P90**: Base P50 vs. SKU-level P90 safety buffer schedule.
@@ -205,7 +211,13 @@ streamlit run app.py            # Launch 12-view Control Tower at http://localho
 
 ```text
 Celeris-Demand-Tower/
-├── app.py                              # 12-view Streamlit Control Tower
+├── app.py                              # Control Tower entrypoint, filters & view router
+├── app_views/                          # Modular 12-view Streamlit UI components
+│   ├── helpers.py                      # Plotly theme, correlated rho intervals & charts
+│   ├── overview.py                     # Views 1–2: Executive Overview & Data Health
+│   ├── eda.py                          # Views 3, 4 & 10: Explorer, Anomalies & Stockouts
+│   ├── forecast.py                     # Views 5–7: Accuracy, TreeSHAP, Macro & What-If
+│   └── planning.py                     # Views 8, 9, 11 & 12: P90, Lifecycle, Exceptions
 ├── run_pipeline.py                     # End-to-end pipeline with run_manifest.json lineage
 ├── requirements.txt                    # Python dependencies
 ├── pytest.ini                          # Pytest configuration
@@ -216,9 +228,14 @@ Celeris-Demand-Tower/
 │   ├── cleaning.py                     # Workstream 1: Quality gate & cycle-aware imputation
 │   ├── anomalies.py                    # Workstream 2: Stockout reconstruction & carryover
 │   ├── features.py                     # Workstream 3: ADI/CV2, macro lead-lag & EV shift
-│   └── forecasting.py                  # Workstream 4: Backtesting, LGBM ensemble & reconciliation
+│   ├── forecasting.py                  # Workstream 4: Backtesting, LGBM ensemble & TreeSHAP
+│   └── postprocess.py                  # Cold-start ramps, Ridge targets & integer recon
 ├── tests/
-│   └── test_pipeline.py                # Unit, invariant, and output verification suite
+│   ├── test_pipeline.py                # Unit, invariant, and output verification suite
+│   └── test_app_and_upgrades.py        # 12-view Streamlit AppTest, TreeSHAP & rho tests
+├── assets/
+│   └── dashboard_preview.gif           # Animated Control Tower preview
+├── Celeris_Demand_Tower_Demo.mp4       # Full interactive walkthrough video
 ├── student_data/                       # Raw ERP & external CSV inputs
 └── outputs/                            # Cleaned data, backtests, manifest & submission.csv
 ```
