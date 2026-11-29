@@ -38,13 +38,11 @@
 </tr>
 </table>
 
-**[Open Live Control Tower](https://celeris-demand-tower-me6kkvdqz9gbhjpb2kklfk.streamlit.app/)** (Deployed Streamlit App, or run locally via `streamlit run app.py`) · **[Watch Full Demo Video (MP4)](Celeris_Demand_Tower_Demo.mp4)**
+**[Open Live Control Tower](https://celeris-demand-tower-me6kkvdqz9gbhjpb2kklfk.streamlit.app/)** (Deployed Streamlit App, or run locally via `streamlit run app.py`)
 
 <br/>
 
-[![Celeris Control Tower Dashboard Preview](assets/dashboard_preview.gif)](Celeris_Demand_Tower_Demo.mp4)
-
-<sub>Click the preview GIF above to open [Celeris_Demand_Tower_Demo.mp4](Celeris_Demand_Tower_Demo.mp4)</sub>
+![Celeris Control Tower Dashboard Preview](assets/dashboard_preview.gif)
 
 </div>
 
@@ -235,7 +233,6 @@ Celeris-Demand-Tower/
 │   └── test_app_and_upgrades.py        # 12-view Streamlit AppTest, TreeSHAP & rho tests
 ├── assets/
 │   └── dashboard_preview.gif           # Animated Control Tower preview
-├── Celeris_Demand_Tower_Demo.mp4       # Full interactive walkthrough video
 ├── student_data/                       # Raw ERP & external CSV inputs
 └── outputs/                            # Cleaned data, backtests, manifest & submission.csv
 ```
