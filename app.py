@@ -136,6 +136,133 @@ def style_plotly(fig: go.Figure, height: int | None = None, hovermode: str | Non
     return fig
 
 
+def build_shipments_vs_reconstructed_chart(
+    train_df: pd.DataFrame,
+    stock_df: pd.DataFrame,
+    sku_id: str,
+    region: str,
+) -> go.Figure:
+    """Plot raw ERP shipments vs. unconstrained reconstructed demand for a single SKU-Region."""
+    sub = train_df[(train_df["SKU_ID"] == sku_id) & (train_df["Region"] == region)].copy()
+    if sub.empty:
+        return style_plotly(go.Figure().update_layout(title=f"{sku_id} ({region}) — No data"), height=400)
+
+    sub = sub.sort_values("Date").merge(
+        stock_df[["Date", "SKU_ID", "Region", "Backordered_Units", "Lost_Units", "Reason", "Stockout_Days"]],
+        on=["Date", "SKU_ID", "Region"],
+        how="left",
+    )
+    shipped = float(sub["Units_Sold_Imputed"].sum())
+    reconstructed = float(sub["Unconstrained_Demand"].sum())
+    unmet = float(sub["Estimated_Lost_Or_Unmet_Units"].sum())
+    uplift_pct = (unmet / max(shipped, 1.0)) * 100.0
+    known_n = int(sub["Is_Known_Stockout"].sum())
+    unlisted_n = int(sub["Is_Unlisted_Stockout"].sum())
+
+    fig = go.Figure()
+    fig.add_trace(
+        go.Scatter(
+            x=sub["Date"],
+            y=sub["Units_Sold_Imputed"],
+            name="Raw ERP Shipments",
+            line=dict(color="#94a3b8", width=2, dash="dot"),
+            hovertemplate="Date: %{x}<br>ERP Shipped: %{y:,.0f} units<extra></extra>",
+        )
+    )
+    fig.add_trace(
+        go.Scatter(
+            x=sub["Date"],
+            y=sub["Unconstrained_Demand"],
+            name="Reconstructed Demand",
+            fill="tonexty",
+            fillcolor="rgba(249, 115, 22, 0.22)",
+            line=dict(color="#10b981", width=2.6),
+            hovertemplate="Date: %{x}<br>Reconstructed Demand: %{y:,.0f} units<extra></extra>",
+        )
+    )
+
+    known_pts = sub[sub["Is_Known_Stockout"] == True]
+    if not known_pts.empty:
+        hover_known = [
+            (
+                f"<b>Known Stockout</b> ({r['Date']})<br>"
+                f"Reason: {r['Reason'] if pd.notna(r['Reason']) else 'Recorded stockout'}<br>"
+                f"ERP Shipped: {int(r['Units_Sold_Imputed']):,}<br>"
+                f"Reconstructed: {int(r['Unconstrained_Demand']):,}<br>"
+                f"Backordered: {int(r['Backordered_Units']) if pd.notna(r['Backordered_Units']) else 0:,} | "
+                f"Lost: {int(r['Lost_Units']) if pd.notna(r['Lost_Units']) else 0:,}"
+            )
+            for _, r in known_pts.iterrows()
+        ]
+        fig.add_trace(
+            go.Scatter(
+                x=known_pts["Date"],
+                y=known_pts["Unconstrained_Demand"],
+                mode="markers",
+                name=f"Known Stockout / Backorder ({known_n})",
+                marker=dict(symbol="diamond", size=9, color="#f59e0b", line=dict(color="#0f172a", width=1)),
+                text=hover_known,
+                hovertemplate="%{text}<extra></extra>",
+            )
+        )
+
+    unlisted_pts = sub[sub["Is_Unlisted_Stockout"] == True]
+    if not unlisted_pts.empty:
+        hover_unl = [
+            (
+                f"<b>Inferred Unlisted Stockout</b> ({r['Date']})<br>"
+                f"ERP Shipped: {int(r['Units_Sold_Imputed']):,}<br>"
+                f"Reconstructed: {int(r['Unconstrained_Demand']):,}<br>"
+                f"Recovered Unmet: +{int(r['Estimated_Lost_Or_Unmet_Units']):,} units"
+            )
+            for _, r in unlisted_pts.iterrows()
+        ]
+        fig.add_trace(
+            go.Scatter(
+                x=unlisted_pts["Date"],
+                y=unlisted_pts["Unconstrained_Demand"],
+                mode="markers",
+                name=f"Inferred Unlisted Stockout ({unlisted_n})",
+                marker=dict(symbol="x", size=9, color="#ef4444", line=dict(color="#fca5a5", width=1)),
+                text=hover_unl,
+                hovertemplate="%{text}<extra></extra>",
+            )
+        )
+
+    peak_idx = sub["Estimated_Lost_Or_Unmet_Units"].idxmax()
+    peak_row = sub.loc[peak_idx]
+    if peak_row["Estimated_Lost_Or_Unmet_Units"] > 0:
+        peak_tag = (
+            str(peak_row["Reason"])
+            if pd.notna(peak_row["Reason"])
+            else ("Unlisted stockout" if bool(peak_row["Is_Unlisted_Stockout"]) else "Unmet gap")
+        )
+        fig.add_annotation(
+            x=peak_row["Date"],
+            y=float(peak_row["Unconstrained_Demand"]),
+            text=f"+{int(peak_row['Estimated_Lost_Or_Unmet_Units']):,}u ({peak_tag})",
+            showarrow=True,
+            arrowhead=2,
+            arrowcolor="#f97316",
+            ax=0,
+            ay=-34,
+            bgcolor="rgba(15, 23, 42, 0.88)",
+            bordercolor="#f97316",
+            borderwidth=1,
+            font=dict(color="#fdba74", size=11),
+        )
+
+    fig.update_layout(
+        title=(
+            f"<b>{sku_id} ({region})</b> — Shipments ({int(shipped):,}) vs. "
+            f"Reconstructed ({int(reconstructed):,}) · +{int(unmet):,}u (+{uplift_pct:.1f}%)"
+        ),
+        legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1),
+    )
+    fig.update_yaxes(title_text="Monthly Units")
+    return style_plotly(fig, height=420, hovermode="x unified")
+
+
 _TRAIN_COLS = [
     "Date",
     "Month",
@@ -1193,6 +1320,41 @@ elif selected_view.startswith("10."):
     c2.metric("Inferred Unlisted Stockouts", f"{int(tr_f['Is_Unlisted_Stockout'].sum()):,}")
     c3.metric("Reported Lost Units", f"{int(st_f['Lost_Units'].sum()):,}")
     c4.metric("Total Reconstructed Unmet Units", f"{int(tr_f['Estimated_Lost_Or_Unmet_Units'].sum()):,}")
+
+    st.markdown("### Shipments vs. Reconstructed Demand — Real SKU Proof")
+    st.caption(
+        "Raw ERP shipment history (dotted gray) is distorted downward during stockouts and backorders. "
+        "Shaded orange gaps show the unmet demand recovered by the reconstruction pipeline (green) across "
+        "recorded stockout/backorder events (amber diamonds) and inferred unlisted stockouts (red crosses)."
+    )
+    sp_l, sp_r = st.columns(2)
+    with sp_l:
+        fig_sp1 = build_shipments_vs_reconstructed_chart(
+            data["train"], data["stock"], "ELA-008", "Europe"
+        )
+        st.plotly_chart(fig_sp1, width="stretch")
+    with sp_r:
+        fig_sp2 = build_shipments_vs_reconstructed_chart(
+            data["train"], data["stock"], "THM-068", "Asia Pacific"
+        )
+        st.plotly_chart(fig_sp2, width="stretch")
+
+    with st.expander("Inspect Any Filtered SKU-Region Series"):
+        sr_rank = (
+            tr_f.groupby(["SKU_ID", "Region"], as_index=False)["Estimated_Lost_Or_Unmet_Units"]
+            .sum()
+            .sort_values("Estimated_Lost_Or_Unmet_Units", ascending=False)
+        )
+        if sr_rank.empty:
+            st.info("No SKU-Region series match the current filters.")
+        else:
+            sr_opts = [f"{r['SKU_ID']} | {r['Region']} (+{int(r['Estimated_Lost_Or_Unmet_Units']):,}u)" for _, r in sr_rank.iterrows()]
+            chosen = st.selectbox("Select SKU | Region (sorted by reconstructed unmet units)", sr_opts, index=0)
+            c_sku, c_reg = chosen.split(" | ")[0], chosen.split(" | ")[1].rsplit(" (+", 1)[0]
+            st.plotly_chart(
+                build_shipments_vs_reconstructed_chart(data["train"], data["stock"], c_sku, c_reg),
+                width="stretch",
+            )
 
     col_a, col_b, col_c = st.columns(3)
     with col_a:

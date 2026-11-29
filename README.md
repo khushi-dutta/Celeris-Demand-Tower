@@ -101,7 +101,7 @@ The Streamlit Control Tower reads directly from `outputs/`, uses `@st.cache_reso
 7. **What-If Scenario Simulator**: Live macro & pricing elasticity sliders (PMI, Vehicle Orders, EV Adoption, Price Surcharge), editable elasticity parameters, 4 one-click scenario presets (**Reset Baseline**, **Macro Recession**, **EV Adoption Boom**, **Price Inflation Shock**), monthly trajectory comparison, and family-level impact chart.
 8. **Procurement Plan P90**: Base P50 vs SKU-level P90 safety buffer KPIs, monthly stacked schedule, safety buffer by product family chart, and top SKU-region buffer table.
 9. **Lifecycle & Launches**: Portfolio lifecycle status donut chart, interactive EOL-to-New-Launch transition chart (`PMP-003 -> PMP-020`, `PTC-005 -> PTC-029`, `THM-001 -> THM-012`), and replacement SKU table.
-10. **Stockouts & Lost Sales**: Known vs inferred unlisted stockout KPIs, root-cause bar chart, unmet units by region chart, and monthly reconstructed unmet demand area chart.
+10. **Stockouts & Lost Sales**: Known vs inferred unlisted stockout KPIs, **Shipments vs. Reconstructed Demand** spotlight charts (`ELA-008` in Europe and `THM-068` in Asia Pacific) with shaded unmet-demand gaps, stockout/backorder markers, and an interactive SKU-Region inspector, plus root-cause bar chart, unmet units by region chart, and monthly reconstructed unmet demand area chart.
 11. **Planner Exception List**: Behavioral shifts by type chart, Top 12 highest-uncertainty SKU-regions chart, upcoming forecast-window business events, and full exception tables.
 12. **Data & Report Download**: Submission-readiness scorecard (rows, nulls, min value, reconciliation diff) and 2-column download grid for all CSV/JSON deliverables.
 
