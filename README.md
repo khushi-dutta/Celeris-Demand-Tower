@@ -35,55 +35,60 @@ An end-to-end demand forecasting, data-quality auditing, unconstrained demand re
 
 ```mermaid
 flowchart TD
+    classDef stage fill:#0f172a,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
+    classDef out fill:#064e3b,stroke:#10b981,stroke-width:1.5px,color:#ecfdf5
+
     subgraph RAW["1. Raw ERP & External Data (student_data/)"]
-        R1["train.csv (248,248 rows)"]
-        R2["test.csv (58,219 rows)"]
-        R3["macro_indicators.csv (114 rows)"]
-        R4["sku_master.csv (601 SKUs)"]
-        R5["events_calendar.csv (68 events)"]
-        R6["inventory_stockouts.csv (5,830 rows)"]
+        direction LR
+        R1["ERP History & Horizon\ntrain.csv (248,248) · test.csv (58,219)"]:::stage
+        R2["Master & Supply Context\nsku_master (601) · stockouts (5,830)"]:::stage
+        R3["Macro & Event Calendar\nmacro (114) · events (68)"]:::stage
     end
 
     subgraph W1["2. Workstream 1: Data Cleaning & Quality Gate (src/cleaning.py)"]
-        C1["Date/Year/Month & SKU_ID Normalization"]
-        C2["Group-Local Channel/Customer Fill & Provenance-Tracked Region Imputation"]
-        C3["Record_ID Dedup (Latest Load_Timestamp)"]
-        C4["Canonical USD Pricing & Validated Sign-Flip / Units x Price Reconciliation"]
-        C5["Lifecycle- & Cycle-Aware Missing Row Imputation + Masking Validation"]
-        C6["outputs/data_quality_report.json"]
+        direction LR
+        C1["Schema & Dedup\nRecord_ID · Date/SKU · Region"]:::stage
+        C2["Price & Unit Reconciliation\nUSD · Sign-Flip · 10x/100x Fixes"]:::stage
+        C3["Imputation & Audit\ndata_quality_report.json"]:::out
+        C1 --> C2 --> C3
     end
 
     subgraph W2["3. Workstream 2: Anomaly & Unconstrained Demand (src/anomalies.py)"]
-        A1["Known Stockout Replacement (Requested_Units) & Backorder Carryover Deduction"]
-        A2["Conservative Supply-Event Stockout Inference (Intermittent Zeros Preserved)"]
-        A3["MAD-Z Outlier & Event Classification + Shortage Validation"]
-        A4["Rolling Change-Point Ordering Cycles, Customer Switches & Dormant Accounts"]
-        A5["outputs/train_enriched.csv & anomaly_register.csv"]
+        direction LR
+        A1["Known Stockouts\nRequested_Units + Carryover"]:::stage
+        A2["Unlisted Stockout Inference\nEvent-Window · Zeros Preserved"]:::stage
+        A3["Outliers & Shifts\ntrain_enriched.csv · anomaly_register.csv"]:::out
+        A1 --> A2 --> A3
     end
 
-    subgraph W3["4. Workstream 3: Drivers, Intermittency & Macro Stability (src/features.py)"]
-        F1["Syntetos-Boylan Segmentation (ADI vs CV2)"]
-        F2["Family x Macro Lead-Lag Cross-Correlation (0-6m)"]
-        F3["Regime Stability Split-Half Test (2019-22 vs 2023-26) & EV Shift"]
-        F4["Rolling-Origin Anchors & P2/P3/P4 Cycle Phases"]
+    subgraph W3["4. Workstream 3: Drivers, Intermittency & Macro (src/features.py)"]
+        direction LR
+        F1["Intermittency & Cycles\nSyntetos-Boylan (ADI/CV2) · P2–P4"]:::stage
+        F2["Macro Lead-Lag & Regime\n0–6M Cross-Corr · EV Shift"]:::stage
+        F1 --> F2
     end
 
     subgraph W4["5. Workstream 4: Forecasting, Uncertainty & Reconciliation (src/forecasting.py)"]
-        M1["In-Fold 2-Fold 19M Rolling Backtest (Chronological Inner Early Stopping + Refit)"]
-        M2["Direct Multi-Origin Global LightGBM (L1 + Tweedie + Poisson Ensemble)"]
-        M3["Cold-Start Launches (Replaces_SKU Ramp), Orion Shutdown Transfer & Strict EOL=0"]
-        M4["Calibrated Conformal + Quantile P10/P50/P90 & Empirical Coverage Check"]
-        M5["Top-Down Ridge + Exact Integer Largest-Remainder Reconciliation"]
-        M6["outputs/submission.csv, forecast_detailed.csv & run_manifest.json"]
+        direction LR
+        M1["2-Fold 19M Backtest\nL1 + Tweedie + Poisson Ensemble"]:::stage
+        M2["Lifecycle & Events\nCold-Start Ramp · Orion · EOL=0"]:::stage
+        M3["Intervals & Reconciliation\nConformal P10/P90 · Top-Down Ridge"]:::stage
+        M4["Final Outputs\nsubmission.csv · forecast_detailed.csv"]:::out
+        M1 --> M2 --> M3 --> M4
     end
 
     subgraph W5["6. Workstream 5: Planning Control Tower (app.py + tests/)"]
-        D1["Streamlit 12-View Interactive Control Tower"]
-        D2["5 Shared Global Filters + 1-Click Reset & Scenario Presets"]
-        D3["Automated pytest Verification Suite (tests/test_pipeline.py)"]
+        direction LR
+        D1["12-View Streamlit App\n5 Global Filters · What-If Presets"]:::stage
+        D2["Verification\npytest (tests/test_pipeline.py)"]:::out
+        D1 --> D2
     end
 
-    RAW --> W1 --> W2 --> W3 --> W4 --> W5
+    R2 --> C1
+    C3 --> A1
+    A3 --> F1
+    F2 --> M1
+    M4 --> D1
 ```
 
 ---
