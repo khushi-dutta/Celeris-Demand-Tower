@@ -7,7 +7,7 @@
 
 [![Live Control Tower](https://img.shields.io/badge/Live_Control_Tower-Launch_App-10B981?style=for-the-badge&logo=streamlit&logoColor=white)](https://celeris-demand-tower-me6kkvdqz9gbhjpb2kklfk.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![LightGBM](https://img.shields.io/badge/Model-LightGBM_Ensemble-02569B?style=for-the-badge)
+![Ensemble](https://img.shields.io/badge/Model-LGBM_%C2%B7_CatBoost_%C2%B7_XGBoost-02569B?style=for-the-badge)
 ![Streamlit](https://img.shields.io/badge/Control_Tower-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Visuals-Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Tests-Pytest_Verified-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
@@ -20,16 +20,16 @@
 <table>
 <tr>
 <td align="center" width="200">
-<h2><b>29.84%</b></h2>
-<sub>19M Backtest WAPE<br/>-0.36% Bias (vs 37.80% Naive)</sub>
+<h2><b>29.70%</b></h2>
+<sub>19M Backtest WAPE<br/>-0.89% Bias (vs 37.80% Naive)</sub>
 </td>
 <td align="center" width="200">
 <h2><b>283,789</b></h2>
 <sub>Unmet Units Recovered<br/>5,830 known + 4,733 unlisted</sub>
 </td>
 <td align="center" width="200">
-<h2><b>81.36%</b></h2>
-<sub>Empirical P10–P90<br/>ρ=0.104 portfolio calibration</sub>
+<h2><b>81.38%</b></h2>
+<sub>Empirical P10–P90<br/>ρ=0.099 portfolio calibration</sub>
 </td>
 <td align="center" width="200">
 <h2><b>58,219</b></h2>
@@ -59,7 +59,7 @@ Across **Celeris Automobili Industrial** (601 SKUs, 7 product families, 6 region
 - **Regime & Lifecycle Shifts**: Models EV-vs-ICE structural divergence, shifting macro lead-lags (`0–6M`), historical replacement ramps (`Replaces_SKU`), and strict `EOL` cutoffs.
 - **Risk-Aware S&OP Execution**: Pairs multi-origin point forecasts with calibrated `P10/P50/P90` procurement buffers and exact integer top-down hierarchy reconciliation.
 
-> **Core Innovation:** Data reconstruction is the highest-leverage modeling step. Separating genuine demand from supply failures strictly inside rolling-origin folds cuts 19-month forecast error by **7.96 percentage points** over Seasonal Naive (with **-0.36%** overall bias) while guaranteeing zero hierarchy reconciliation error.
+> **Core Innovation:** Data reconstruction is the highest-leverage modeling step. Separating genuine demand from supply failures strictly inside rolling-origin folds and pairing it with a WAPE-optimal multi-model ensemble cuts 19-month forecast error by **8.10 percentage points** over Seasonal Naive (with **-0.89%** overall bias) while guaranteeing zero hierarchy reconciliation error.
 
 ---
 
@@ -69,14 +69,14 @@ Evaluated across two 19-month out-of-sample cutoffs (`2023-09` and `2025-03`) wi
 
 | Model | Avg WAPE (%) | Avg Bias (%) | Fold 1 WAPE / Bias | Fold 2 WAPE / Bias |
 |---|---:|---:|---:|---:|
-| **Final Pipeline (Reconciled)** | **29.84%** | **-0.36%** | `28.86% / -9.49%` | `30.82% / +8.77%` |
-| Global LightGBM (Raw) | 30.69% | +1.14% | `29.15% / -10.69%` | `32.24% / +12.97%` |
-| Hybrid (LGBM + SBA) | 32.21% | +0.69% | `31.12% / -10.81%` | `33.30% / +12.19%` |
+| **Final Pipeline (Reconciled)** | **29.70%** | **-0.89%** | `28.76% / -9.89%` | `30.64% / +8.11%` |
+| Global LightGBM (Raw) | 30.49% | +0.43% | `29.07% / -11.23%` | `31.91% / +12.09%` |
+| Hybrid (LGBM + SBA) | 32.01% | -0.03% | `31.02% / -11.38%` | `33.00% / +11.33%` |
 | Seasonal Naive (`t - 12`) | 37.80% | -1.46% | `38.31% / -7.30%` | `37.30% / +4.37%` |
 | SBA Intermittent | 47.98% | -10.34% | `48.48% / -14.70%` | `47.49% / -5.99%` |
 | Moving Average (6M) | 49.49% | +0.19% | `49.08% / -5.02%` | `49.89% / +5.39%` |
 
-**Accuracy by Target Provenance (`Final Pipeline`):** Observed `29.96%` WAPE (`+0.04%` Bias) · Known Stockout `31.09%` WAPE (`-0.02%` Bias) · Reconstructed `26.68%` WAPE (`-10.27%` Bias).
+**Accuracy by Target Provenance (`Final Pipeline`):** Observed `29.81%` WAPE (`-0.48%` Bias) · Known Stockout `30.70%` WAPE (`-0.57%` Bias) · Reconstructed `26.78%` WAPE (`-11.28%` Bias).
 
 ---
 
@@ -106,15 +106,15 @@ flowchart LR
     subgraph MODEL["3. Features + Multi-Origin Modeling"]
         direction TB
         W3["Drivers (features.py)\nADI/CV2 · Macro Lags (0-6M) · EV Shift"]:::core
-        W4A["LGBM Ensemble (forecasting.py)\n0.45 L1 + 0.30 Tweedie + 0.25 Poisson"]:::core
+        W4A["Diverse Ensemble (forecasting.py)\nLGBM (L1/Tw/Poi) + Hurdle + CatBoost + XGB"]:::core
         W4B["Lifecycle + Events\nReplaces_SKU Ramp · Orion 0.294 · EOL=0"]:::core
         W3 --> W4A --> W4B
     end
 
     subgraph SERVE["4. Calibration, Outputs + Control Tower"]
         direction TB
-        W4C["Uncertainty + Recon\nConformal P10/P90 (81.36%) · ρ=0.104 · Ridge"]:::core
-        OUT["outputs/submission.csv · backtest\n58,219 rows · 29.84% WAPE · 0 Diff"]:::out
+        W4C["Uncertainty + Recon\nConformal P10/P90 (81.38%) · ρ=0.099 · Ridge"]:::core
+        OUT["outputs/submission.csv · backtest\n58,219 rows · 29.70% WAPE · 0 Diff"]:::out
         UI["Control Tower (app.py) + pytest\n12 Views · TreeSHAP · 28 AppTest/Unit"]:::core
         W4C --> OUT --> UI
     end
@@ -161,8 +161,9 @@ Logged in [outputs/data_quality_report.json](outputs/data_quality_report.json). 
 - **Inferred Unlisted Stockouts**: Detected `4,733` event-window shortages (`187,792` suspected unmet units) restricted to `EV-019` (Semiconductor Allocation) and `EV-039` (Red Sea Export) plus continuous drop-rebounds, preserving normal intermittent zeros (`0.20%` false-positive rate across `59,466` intermittent rows).
 - **Backorder Carryover Deduction**: Deducted `108,200` carryover units across `4,139` post-shortage rows to prevent double-counting catch-up shipments (`2.90%` total estimation share; `37,945` anomaly events and `160` behavioral shifts logged).
 - **Intermittency & Macro Stability (`src/features.py`)**: Profiled `3,083` series (`2,205` Smooth, `743` Intermittent, `94` Erratic, `41` Lumpy) and `392` family-indicator-lag pairs (`13` Stable, `17` Lag-Shifted, `26` Regime/Sign-Flip), capturing EV growth vs. ICE decline.
+- **Diverse Multi-Origin Ensemble & Bias Calibration (`src/forecasting.py`)**: Trains 6 diverse models per fold (`LightGBM L1`, `LightGBM Tweedie`, `LightGBM Poisson`, 2-stage `LightGBM Hurdle` classifier + regressor, `CatBoost`, and `XGBoost`), learns regime-specific convex blend weights (`Smooth/Erratic` vs. `Intermittent/Lumpy`) via SLSQP directly minimizing WAPE on the chronological inner validation split, and applies shrunk `Horizon_Bucket × Product_Family` (`H1–6`, `H7–12`, `H13–19`) bias calibration.
 - **Cold-Start, Events & Reconciliation (`src/forecasting.py`)**: Learned empirical replacement ramp (`0.185 -> 0.544 -> 0.925 -> 1.010 -> 1.010 -> 1.050`) across 6 historical pairs and transferred to `PMP-020`, `PTC-029`, `THM-012`; applied `0.294` multiplier from `EV-038` to `EV-062` Orion Driveline North America shutdown (`2027-07..2027-08`); enforced strict `0` outside `[Launch_Date, EOL_Date]`.
-- **Explainability & Submission ([outputs/submission.csv](outputs/submission.csv))**: `2,817,671` P50 units (`$2,525.64M`), calibrated aggregate `P10–P90` range `2,763,992 – 2,945,396` units, SKU-level procurement buffer sum `1,643,399 – 4,116,214` units, portfolio correlation `ρ = 0.104`, per-SKU TreeSHAP driver attributions in [outputs/forecast_drivers.csv](outputs/forecast_drivers.csv), and hierarchy reconciliation max diff `= 0`.
+- **Explainability & Submission ([outputs/submission.csv](outputs/submission.csv))**: `2,823,242` P50 units (`$2,528.76M`), calibrated aggregate `P10–P90` range `2,785,010 – 2,962,150` units, SKU-level procurement buffer sum `1,656,023 – 4,133,303` units, portfolio correlation `ρ = 0.0986`, per-SKU TreeSHAP driver attributions in [outputs/forecast_drivers.csv](outputs/forecast_drivers.csv), and hierarchy reconciliation max diff `= 0`.
 
 </details>
 
@@ -175,7 +176,7 @@ Reads precomputed `outputs/` via `@st.cache_resource` with column-pruned CSV loa
 2. **Data Health & Audit**: Before-vs-after cleaning scorecard and 15-category issue breakdown.
 3. **Demand Explorer**: Seasonality index heatmap, Syntetos-Boylan intermittency scatter (`ADI` vs `CV2`), and SKU-Region drilldown.
 4. **Anomaly Monitor**: Flagged anomaly timeline, category breakdown, and Anomaly Register + Behavioral Shifts.
-5. **Forecast & Accuracy**: 6-model backtest table, horizon `1–19` WAPE decay, hierarchy accuracy ladder, provenance breakdown, Top 15 LightGBM drivers, and **Per-SKU TreeSHAP Driver Waterfall (`pred_contrib`)** with correlated `ρ=0.104` P10–P90 bands.
+5. **Forecast & Accuracy**: 6-model backtest table, horizon `1–19` WAPE decay, hierarchy accuracy ladder, provenance breakdown, Top 15 LightGBM drivers, and **Per-SKU TreeSHAP Driver Waterfall (`pred_contrib`)** with correlated `ρ=0.099` P10–P90 bands.
 6. **Macro Lead/Lag & EV Shift**: Optimal lead-time matrix (`0–6M`), split-half stability (`2019–22` vs `2023–26`), and EV vs. ICE transition.
 7. **What-If Scenario Simulator**: Live macro/pricing elasticity sliders with 4 one-click scenario presets.
 8. **Procurement Plan P90**: Base P50 vs. SKU-level P90 safety buffer schedule.
@@ -200,7 +201,7 @@ streamlit run app.py            # Launch 12-view Control Tower at http://localho
 | Layer | Technology | Role |
 |---|---|---|
 | **Core Runtime** | ![Python](https://img.shields.io/badge/Python_3.13-3776AB?style=flat-square&logo=python&logoColor=white) | End-to-end deterministic pipeline orchestration |
-| **Forecasting** | ![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square) | Multi-origin `L1 + Tweedie + Poisson` & quantile models |
+| **Forecasting** | ![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square) ![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square) | Multi-origin `LGBM (L1/Tw/Poi) + Hurdle + CatBoost + XGBoost` WAPE-optimal ensemble & quantile models |
 | **Data & Numerics** | ![Pandas](https://img.shields.io/badge/Pandas_NumPy-150458?style=flat-square&logo=pandas&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) | Ledger reconciliation, Ridge reconciliation, conformal calibration |
 | **Control Tower** | ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) | 12-view dark-slate executive planning dashboard |
 | **Verification** | ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) | Schema, invariant, and output integrity test suite |
@@ -226,7 +227,7 @@ Celeris-Demand-Tower/
 │   ├── cleaning.py                     # Workstream 1: Quality gate & cycle-aware imputation
 │   ├── anomalies.py                    # Workstream 2: Stockout reconstruction & carryover
 │   ├── features.py                     # Workstream 3: ADI/CV2, macro lead-lag & EV shift
-│   ├── forecasting.py                  # Workstream 4: Backtesting, LGBM ensemble & TreeSHAP
+│   ├── forecasting.py                  # Workstream 4: Backtesting, 6-model WAPE ensemble & TreeSHAP
 │   └── postprocess.py                  # Cold-start ramps, Ridge targets & integer recon
 ├── tests/
 │   ├── test_pipeline.py                # Unit, invariant, and output verification suite

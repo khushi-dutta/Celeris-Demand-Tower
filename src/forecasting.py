@@ -3,12 +3,16 @@
 from __future__ import annotations
 
 import json
+import warnings
 from pathlib import Path
 from typing import Any
 
 import lightgbm as lgb
 import numpy as np
 import pandas as pd
+import xgboost as xgb
+from catboost import CatBoostRegressor
+from scipy.optimize import minimize
 from sklearn.linear_model import Ridge
 
 from .anomalies import reconstruct_demand_frame
@@ -495,6 +499,35 @@ def _build_multi_origin_dataset(
     )
 
 
+def _horizon_bucket(h: np.ndarray) -> np.ndarray:
+    return np.where(h <= 6, "H1_6", np.where(h <= 12, "H7_12", "H13_19"))
+
+
+def _fit_blend_weights(preds_mat: np.ndarray, y_true: np.ndarray) -> np.ndarray:
+    """Learn non-negative convex blend weights minimizing WAPE on chronological eval_idx."""
+    k = preds_mat.shape[1]
+    w0 = np.full(k, 1.0 / k, dtype=float)
+    denom = float(np.sum(np.abs(y_true)))
+    if denom <= 0 or len(y_true) < 50:
+        return w0
+
+    def _loss(w: np.ndarray) -> float:
+        p = preds_mat @ w
+        return float(np.sum(np.abs(y_true - p)) / denom)
+
+    res = minimize(
+        _loss,
+        w0,
+        bounds=[(0.0, 1.0)] * k,
+        constraints={"type": "eq", "fun": lambda w: float(np.sum(w) - 1.0)},
+        method="SLSQP",
+    )
+    if res.success and np.all(np.isfinite(res.x)):
+        w = np.maximum(0.0, res.x)
+        return w / max(float(np.sum(w)), 1e-9)
+    return w0
+
+
 def _train_lgbm_models(
     train_X: pd.DataFrame,
     train_y: np.ndarray,
@@ -504,13 +537,12 @@ def _train_lgbm_models(
     sample_weight: np.ndarray | None = None,
     train_quantiles: bool = False,
 ) -> dict[str, Any]:
-    """Chronological inner validation (no overlapping target months) -> select tree count -> refit on full set."""
+    """Chronological inner validation -> LGBM (L1/Tweedie/Poisson) + CatBoost + XGBoost + Hurdle -> WAPE-optimal blend."""
     max_t = int(np.max(target_t_idx))
     val_start_t = max_t - 4
     train_idx = np.where(target_t_idx < val_start_t)[0]
     eval_idx = np.where((target_t_idx >= val_start_t) & (origin_t_idx < val_start_t))[0]
 
-    # Fallback if training window is too short
     if len(train_idx) < 200 or len(eval_idx) < 100:
         val_start_t = max_t - 2
         train_idx = np.where(target_t_idx < val_start_t)[0]
@@ -527,149 +559,174 @@ def _train_lgbm_models(
     sw_tr = sw_scaled[train_idx]
     es_callbacks = [lgb.early_stopping(60, verbose=False), lgb.log_evaluation(0)]
 
-    def _fit_and_refit(params: dict[str, Any], y_arr: np.ndarray) -> lgb.LGBMRegressor:
-        print(f"        -> probe {params['objective']} (tr={len(train_idx):,}, ev={len(eval_idx):,})...", flush=True)
-        probe = lgb.LGBMRegressor(**params)
-        probe.fit(
-            train_X.iloc[train_idx],
-            y_arr[train_idx],
-            eval_set=[(train_X.iloc[eval_idx], y_arr[eval_idx])],
-            callbacks=es_callbacks,
-            categorical_feature=cat_cols,
-            sample_weight=sw_tr,
-        )
-        best_n = max(50, int(getattr(probe, "best_iteration_", 0) or params["n_estimators"]))
-        print(f"        -> refit {params['objective']} (best_n={best_n})...", flush=True)
-        final_params = {**params, "n_estimators": best_n}
-        final_model = lgb.LGBMRegressor(**final_params)
-        final_model.fit(
-            train_X,
-            y_arr,
-            categorical_feature=cat_cols,
-            sample_weight=sample_weight,
-        )
-        return final_model
-
     l1_params = dict(
-        objective="regression_l1",
-        n_estimators=500,
-        learning_rate=0.05,
-        num_leaves=79,
-        max_bin=127,
-        min_child_samples=30,
-        subsample=0.80,
-        subsample_freq=1,
-        colsample_bytree=0.75,
-        reg_alpha=0.5,
-        reg_lambda=2.0,
-        random_state=11,
-        n_jobs=4,
-        verbose=-1,
+        objective="regression_l1", n_estimators=500, learning_rate=0.05, num_leaves=79,
+        max_bin=127, min_child_samples=30, subsample=0.80, subsample_freq=1,
+        colsample_bytree=0.75, reg_alpha=0.5, reg_lambda=2.0, random_state=11, n_jobs=4, verbose=-1,
     )
     tw_params = dict(
-        objective="tweedie",
-        tweedie_variance_power=1.40,
-        n_estimators=500,
-        learning_rate=0.05,
-        num_leaves=79,
-        max_bin=127,
-        min_child_samples=30,
-        subsample=0.80,
-        subsample_freq=1,
-        colsample_bytree=0.75,
-        reg_alpha=0.5,
-        reg_lambda=2.0,
-        random_state=42,
-        n_jobs=4,
-        verbose=-1,
+        objective="tweedie", tweedie_variance_power=1.40, n_estimators=500, learning_rate=0.05,
+        num_leaves=79, max_bin=127, min_child_samples=30, subsample=0.80, subsample_freq=1,
+        colsample_bytree=0.75, reg_alpha=0.5, reg_lambda=2.0, random_state=42, n_jobs=4, verbose=-1,
     )
     poi_params = dict(
-        objective="poisson",
-        n_estimators=500,
-        learning_rate=0.05,
-        num_leaves=79,
-        max_bin=127,
-        min_child_samples=30,
-        subsample=0.80,
-        subsample_freq=1,
-        colsample_bytree=0.75,
-        reg_alpha=0.5,
-        reg_lambda=2.0,
-        random_state=77,
-        n_jobs=4,
-        verbose=-1,
+        objective="poisson", n_estimators=500, learning_rate=0.05, num_leaves=79,
+        max_bin=127, min_child_samples=30, subsample=0.80, subsample_freq=1,
+        colsample_bytree=0.75, reg_alpha=0.5, reg_lambda=2.0, random_state=77, n_jobs=4, verbose=-1,
     )
 
     def _fit_probe_and_refit(params: dict[str, Any], y_arr: np.ndarray) -> tuple[lgb.LGBMRegressor, lgb.LGBMRegressor]:
-        print(f"        -> probe {params['objective']} (tr={len(train_idx):,}, ev={len(eval_idx):,})...", flush=True)
+        print(f"        -> probe lgbm-{params['objective']} (tr={len(train_idx):,}, ev={len(eval_idx):,})...", flush=True)
         probe = lgb.LGBMRegressor(**params)
         probe.fit(
-            train_X.iloc[train_idx],
-            y_arr[train_idx],
+            train_X.iloc[train_idx], y_arr[train_idx],
             eval_set=[(train_X.iloc[eval_idx], y_arr[eval_idx])],
-            callbacks=es_callbacks,
-            categorical_feature=cat_cols,
-            sample_weight=sw_tr,
+            callbacks=es_callbacks, categorical_feature=cat_cols, sample_weight=sw_tr,
         )
         best_n = max(50, int(getattr(probe, "best_iteration_", 0) or params["n_estimators"]))
-        print(f"        -> refit {params['objective']} (best_n={best_n})...", flush=True)
+        print(f"        -> refit lgbm-{params['objective']} (best_n={best_n})...", flush=True)
         final_model = lgb.LGBMRegressor(**{**params, "n_estimators": best_n})
-        final_model.fit(
-            train_X,
-            y_arr,
-            categorical_feature=cat_cols,
-            sample_weight=sw_scaled,
-        )
+        final_model.fit(train_X, y_arr, categorical_feature=cat_cols, sample_weight=sw_scaled)
         return probe, final_model
 
     p_l1, m_l1 = _fit_probe_and_refit(l1_params, y_norm)
     p_tw, m_tw = _fit_probe_and_refit(tw_params, np.maximum(0.0, y_norm))
     p_poi, m_poi = _fit_probe_and_refit(poi_params, np.maximum(0.0, y_norm))
 
-    # Learn per-Product_Family bias calibration strictly from chronological inner eval_idx
+    # Two-stage Hurdle model: P(y > 0) * E[y_norm | y > 0]
+    y_nz_bin = (train_y > 0).astype(int)
+    print(f"        -> probe & refit lgbm-hurdle...", flush=True)
+    h_cls_probe = lgb.LGBMClassifier(
+        n_estimators=350, learning_rate=0.05, num_leaves=63, max_bin=127, min_child_samples=30,
+        subsample=0.80, subsample_freq=1, colsample_bytree=0.75, random_state=23, n_jobs=4, verbose=-1,
+    )
+    h_cls_probe.fit(
+        train_X.iloc[train_idx], y_nz_bin[train_idx],
+        eval_set=[(train_X.iloc[eval_idx], y_nz_bin[eval_idx])],
+        callbacks=es_callbacks, categorical_feature=cat_cols, sample_weight=sw_base[train_idx],
+    )
+    best_hc = max(50, int(getattr(h_cls_probe, "best_iteration_", 0) or 350))
+    h_cls_final = lgb.LGBMClassifier(
+        n_estimators=best_hc, learning_rate=0.05, num_leaves=63, max_bin=127, min_child_samples=30,
+        subsample=0.80, subsample_freq=1, colsample_bytree=0.75, random_state=23, n_jobs=4, verbose=-1,
+    )
+    h_cls_final.fit(train_X, y_nz_bin, categorical_feature=cat_cols, sample_weight=sw_base)
+
+    pos_tr = train_idx[train_y[train_idx] > 0]
+    pos_ev = eval_idx[train_y[eval_idx] > 0]
+    pos_all = np.where(train_y > 0)[0]
+    h_reg_probe = lgb.LGBMRegressor(**{**l1_params, "n_estimators": 400, "random_state": 29})
+    h_reg_probe.fit(
+        train_X.iloc[pos_tr], y_norm[pos_tr],
+        eval_set=[(train_X.iloc[pos_ev], y_norm[pos_ev])],
+        callbacks=es_callbacks, categorical_feature=cat_cols, sample_weight=sw_scaled[pos_tr],
+    )
+    best_hr = max(50, int(getattr(h_reg_probe, "best_iteration_", 0) or 400))
+    h_reg_final = lgb.LGBMRegressor(**{**l1_params, "n_estimators": best_hr, "random_state": 29})
+    h_reg_final.fit(train_X.iloc[pos_all], y_norm[pos_all], categorical_feature=cat_cols, sample_weight=sw_scaled[pos_all])
+
+    # CatBoost (symmetric oblivious trees)
+    print(f"        -> probe & refit catboost-MAE...", flush=True)
+    cat_X_tr = train_X.iloc[train_idx].copy()
+    cat_X_ev = train_X.iloc[eval_idx].copy()
+    cat_X_all = train_X.copy()
+    for c in cat_cols:
+        cat_X_tr[c] = cat_X_tr[c].astype(str)
+        cat_X_ev[c] = cat_X_ev[c].astype(str)
+        cat_X_all[c] = cat_X_all[c].astype(str)
+
+    cb_probe = CatBoostRegressor(
+        loss_function="RMSE", iterations=350, learning_rate=0.07, depth=6,
+        max_ctr_complexity=1, l2_leaf_reg=3.0, random_seed=42, thread_count=4, verbose=0,
+    )
+    cb_probe.fit(
+        cat_X_tr, y_norm[train_idx], cat_features=cat_cols, sample_weight=sw_tr,
+        eval_set=(cat_X_ev, y_norm[eval_idx]), early_stopping_rounds=40, verbose=False,
+    )
+    best_cb = max(50, int(cb_probe.get_best_iteration() or 250))
+    cb_final = CatBoostRegressor(
+        loss_function="RMSE", iterations=best_cb, learning_rate=0.07, depth=6,
+        max_ctr_complexity=1, l2_leaf_reg=3.0, random_seed=42, thread_count=4, verbose=0,
+    )
+    cb_final.fit(cat_X_all, y_norm, cat_features=cat_cols, sample_weight=sw_scaled, verbose=False)
+
+    # XGBoost (depth-wise histogram trees)
+    print(f"        -> probe & refit xgboost-MAE...", flush=True)
+    xgb_probe = xgb.XGBRegressor(
+        objective="reg:absoluteerror", n_estimators=350, learning_rate=0.06, max_depth=6,
+        subsample=0.80, colsample_bytree=0.75, reg_alpha=0.5, reg_lambda=2.0,
+        tree_method="hist", enable_categorical=True, early_stopping_rounds=40,
+        random_state=42, n_jobs=4, verbosity=0,
+    )
+    xgb_probe.fit(
+        train_X.iloc[train_idx], y_norm[train_idx],
+        eval_set=[(train_X.iloc[eval_idx], y_norm[eval_idx])],
+        sample_weight=sw_tr, verbose=False,
+    )
+    best_xgb = max(50, int(getattr(xgb_probe, "best_iteration", 0) or 250))
+    xgb_final = xgb.XGBRegressor(
+        objective="reg:absoluteerror", n_estimators=best_xgb, learning_rate=0.06, max_depth=6,
+        subsample=0.80, colsample_bytree=0.75, reg_alpha=0.5, reg_lambda=2.0,
+        tree_method="hist", enable_categorical=True,
+        random_state=42, n_jobs=4, verbosity=0,
+    )
+    xgb_final.fit(train_X, y_norm, sample_weight=sw_scaled, verbose=False)
+
+    # Learn WAPE-optimal blend weights strictly on chronological eval_idx (separate for Smooth/Erratic vs Intermittent/Lumpy)
     ev_X = train_X.iloc[eval_idx]
     ev_y = train_y[eval_idx]
     ev_scale = scale_arr[eval_idx]
-    ev_pred = (
-        0.45 * np.maximum(0.0, p_l1.predict(ev_X)) * ev_scale
-        + 0.30 * np.maximum(0.0, p_tw.predict(ev_X)) * ev_scale
-        + 0.25 * np.maximum(0.0, p_poi.predict(ev_X)) * ev_scale
-    )
-    bias_cal: dict[str, float] = {}
-    if "Product_Family" in ev_X.columns:
-        ev_df = pd.DataFrame({"fam": ev_X["Product_Family"].astype(str).values, "y": ev_y, "p": ev_pred})
-        for fam, g in ev_df.groupby("fam"):
+
+    ev_l1 = np.maximum(0.0, p_l1.predict(ev_X)) * ev_scale
+    ev_tw = np.maximum(0.0, p_tw.predict(ev_X)) * ev_scale
+    ev_poi = np.maximum(0.0, p_poi.predict(ev_X)) * ev_scale
+    ev_hur = np.clip(h_cls_probe.predict_proba(ev_X)[:, 1], 0.0, 1.0) * np.maximum(0.0, h_reg_probe.predict(ev_X)) * ev_scale
+    ev_cb = np.maximum(0.0, cb_probe.predict(cat_X_ev)) * ev_scale
+    ev_xgb = np.maximum(0.0, xgb_probe.predict(ev_X)) * ev_scale
+
+    ev_mat = np.column_stack([ev_l1, ev_tw, ev_poi, ev_hur, ev_cb, ev_xgb])
+    is_int_ev = ev_X["Intermittency_Class"].astype(str).isin(["Intermittent", "Lumpy"]).values
+    w_smooth = _fit_blend_weights(ev_mat[~is_int_ev], ev_y[~is_int_ev]) if (~is_int_ev).sum() >= 50 else _fit_blend_weights(ev_mat, ev_y)
+    w_interm = _fit_blend_weights(ev_mat[is_int_ev], ev_y[is_int_ev]) if is_int_ev.sum() >= 50 else w_smooth
+    print(f"        -> learned blend weights smooth={np.round(w_smooth, 3).tolist()} interm={np.round(w_interm, 3).tolist()}", flush=True)
+
+    ev_pred = np.where(is_int_ev, ev_mat @ w_interm, ev_mat @ w_smooth)
+
+    # Horizon-Bucket x Product_Family bias calibration strictly from chronological eval_idx
+    bias_cal: dict[tuple[str, str], float] = {}
+    if "Product_Family" in ev_X.columns and "Horizon" in ev_X.columns:
+        ev_df = pd.DataFrame({
+            "fam": ev_X["Product_Family"].astype(str).values,
+            "hb": _horizon_bucket(ev_X["Horizon"].values),
+            "y": ev_y,
+            "p": ev_pred,
+        })
+        for (fam, hb), g in ev_df.groupby(["fam", "hb"]):
             s_p = float(g["p"].sum())
             s_y = float(g["y"].sum())
-            if s_p > 0 and s_y > 0:
+            if s_p > 0 and s_y > 0 and len(g) >= 20:
                 ratio = s_y / s_p
-                # Shrink 50% toward 1.0 and clip conservatively
-                bias_cal[fam] = float(np.clip(0.5 + 0.5 * ratio, 0.92, 1.15))
+                bias_cal[(fam, hb)] = float(np.clip(0.5 + 0.5 * ratio, 0.92, 1.15))
 
     models: dict[str, Any] = {
         "l1": m_l1,
         "tweedie": m_tw,
         "poisson": m_poi,
+        "hurdle_cls": h_cls_final,
+        "hurdle_reg": h_reg_final,
+        "catboost": cb_final,
+        "xgboost": xgb_final,
+        "w_smooth": w_smooth,
+        "w_interm": w_interm,
         "bias_cal": bias_cal,
     }
     if train_quantiles:
         for q_name, alpha in [("q10", 0.10), ("q90", 0.90)]:
             q_params = dict(
-                objective="quantile",
-                alpha=alpha,
-                n_estimators=350,
-                learning_rate=0.06,
-                num_leaves=63,
-                max_bin=127,
-                min_child_samples=35,
-                subsample=0.80,
-                subsample_freq=1,
-                colsample_bytree=0.75,
-                reg_alpha=0.3,
-                reg_lambda=1.0,
-                random_state=42,
-                n_jobs=4,
-                verbose=-1,
+                objective="quantile", alpha=alpha, n_estimators=350, learning_rate=0.06,
+                num_leaves=63, max_bin=127, min_child_samples=35, subsample=0.80,
+                subsample_freq=1, colsample_bytree=0.75, reg_alpha=0.3, reg_lambda=1.0,
+                random_state=42, n_jobs=4, verbose=-1,
             )
             _, models[q_name] = _fit_probe_and_refit(q_params, y_norm)
     return models
@@ -681,7 +738,7 @@ def _predict_direct_horizon(
     X: pd.DataFrame,
     predict_quantiles: bool = False,
 ) -> pd.DataFrame:
-    """Predict horizon using trained L1 + Tweedie + Poisson ensemble with chronological bias calibration."""
+    """Predict horizon using LGBM + Hurdle + CatBoost + XGBoost WAPE-optimal ensemble."""
     out = sub.copy()
     scale_arr = (
         np.maximum(X["anc_m12"].values.astype(float), 1.0)
@@ -690,12 +747,31 @@ def _predict_direct_horizon(
     )
     p_l1 = np.maximum(0.0, models["l1"].predict(X)) * scale_arr
     p_tw = np.maximum(0.0, models["tweedie"].predict(X)) * scale_arr
-    p_poi = (np.maximum(0.0, models["poisson"].predict(X)) * scale_arr) if "poisson" in models else p_tw
-    p_ml = 0.45 * p_l1 + 0.30 * p_tw + 0.25 * p_poi
+    p_poi = np.maximum(0.0, models["poisson"].predict(X)) * scale_arr
+
+    if "catboost" in models:
+        p_hur = (
+            np.clip(models["hurdle_cls"].predict_proba(X)[:, 1], 0.0, 1.0)
+            * np.maximum(0.0, models["hurdle_reg"].predict(X))
+            * scale_arr
+        )
+        cat_X = X.copy()
+        for c in cat_X.select_dtypes(include=["category", "object", "str"]).columns:
+            cat_X[c] = cat_X[c].astype(str)
+        p_cb = np.maximum(0.0, models["catboost"].predict(cat_X)) * scale_arr
+        p_xgb = np.maximum(0.0, models["xgboost"].predict(X)) * scale_arr
+
+        p_mat = np.column_stack([p_l1, p_tw, p_poi, p_hur, p_cb, p_xgb])
+        is_int = out["Intermittency_Class"].astype(str).isin(["Intermittent", "Lumpy"]).values
+        p_ml = np.where(is_int, p_mat @ models["w_interm"], p_mat @ models["w_smooth"])
+    else:
+        p_ml = 0.45 * p_l1 + 0.30 * p_tw + 0.25 * p_poi
 
     bias_cal = models.get("bias_cal", {})
     if bias_cal and "Product_Family" in out.columns:
-        cal_mult = out["Product_Family"].astype(str).map(lambda f: bias_cal.get(f, 1.0)).values.astype(float)
+        hbs = _horizon_bucket(X["Horizon"].values)
+        fams = out["Product_Family"].astype(str).values
+        cal_mult = np.array([bias_cal.get((f, hb), 1.0) for f, hb in zip(fams, hbs)], dtype=float)
         p_ml = p_ml * cal_mult
 
     active_mask = (out["Is_Post_EOL"].values == 0) & (out["Is_Pre_Launch"].values == 0)

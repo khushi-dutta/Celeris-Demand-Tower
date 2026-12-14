@@ -11,18 +11,18 @@ Fold,Cutoff,Model,Target_Scope,WAPE_Pct,Bias_Pct
 1,2023-09,SBA Intermittent,Observed,49.344,-14.665
 1,2023-09,SBA Intermittent,Known_Stockout,53.379,-14.333
 1,2023-09,SBA Intermittent,Reconstructed,26.648,-15.558
-1,2023-09,Global LightGBM (Raw),All,29.153,-10.686
-1,2023-09,Global LightGBM (Raw),Observed,29.19,-10.301
-1,2023-09,Global LightGBM (Raw),Known_Stockout,29.542,-12.066
-1,2023-09,Global LightGBM (Raw),Reconstructed,28.202,-19.879
-1,2023-09,Hybrid (LGBM + SBA),All,31.119,-10.81
-1,2023-09,Hybrid (LGBM + SBA),Observed,31.227,-10.434
-1,2023-09,Hybrid (LGBM + SBA),Known_Stockout,32.437,-11.805
-1,2023-09,Hybrid (LGBM + SBA),Reconstructed,28.311,-19.832
-1,2023-09,Final Pipeline (Reconciled),All,28.858,-9.486
-1,2023-09,Final Pipeline (Reconciled),Observed,28.911,-9.107
-1,2023-09,Final Pipeline (Reconciled),Known_Stockout,29.312,-10.809
-1,2023-09,Final Pipeline (Reconciled),Reconstructed,27.52,-18.545
+1,2023-09,Global LightGBM (Raw),All,29.07,-11.228
+1,2023-09,Global LightGBM (Raw),Observed,29.101,-10.83
+1,2023-09,Global LightGBM (Raw),Known_Stockout,29.223,-12.462
+1,2023-09,Global LightGBM (Raw),Reconstructed,28.282,-20.755
+1,2023-09,Hybrid (LGBM + SBA),All,31.022,-11.383
+1,2023-09,Hybrid (LGBM + SBA),Observed,31.124,-10.995
+1,2023-09,Hybrid (LGBM + SBA),Known_Stockout,32.219,-12.232
+1,2023-09,Hybrid (LGBM + SBA),Reconstructed,28.382,-20.713
+1,2023-09,Final Pipeline (Reconciled),All,28.762,-9.892
+1,2023-09,Final Pipeline (Reconciled),Observed,28.812,-9.501
+1,2023-09,Final Pipeline (Reconciled),Known_Stockout,29.009,-11.113
+1,2023-09,Final Pipeline (Reconciled),Reconstructed,27.51,-19.261
 2,2025-03,Seasonal Naive,All,37.295,4.369
 2,2025-03,Seasonal Naive,Observed,37.289,4.937
 2,2025-03,Seasonal Naive,Known_Stockout,37.604,3.675
@@ -35,15 +35,15 @@ Fold,Cutoff,Model,Target_Scope,WAPE_Pct,Bias_Pct
 2,2025-03,SBA Intermittent,Observed,48.474,-5.898
 2,2025-03,SBA Intermittent,Known_Stockout,44.125,-5.474
 2,2025-03,SBA Intermittent,Reconstructed,23.31,-8.363
-2,2025-03,Global LightGBM (Raw),All,32.236,12.966
-2,2025-03,Global LightGBM (Raw),Observed,32.446,13.398
-2,2025-03,Global LightGBM (Raw),Known_Stockout,34.332,14.916
-2,2025-03,Global LightGBM (Raw),Reconstructed,26.564,1.727
-2,2025-03,Hybrid (LGBM + SBA),All,33.298,12.192
-2,2025-03,Hybrid (LGBM + SBA),Observed,33.555,12.6
-2,2025-03,Hybrid (LGBM + SBA),Known_Stockout,34.563,14.047
-2,2025-03,Hybrid (LGBM + SBA),Reconstructed,26.6,1.579
-2,2025-03,Final Pipeline (Reconciled),All,30.822,8.766
-2,2025-03,Final Pipeline (Reconciled),Observed,31.005,9.179
-2,2025-03,Final Pipeline (Reconciled),Known_Stockout,32.864,10.764
-2,2025-03,Final Pipeline (Reconciled),Reconstructed,25.84,-1.989
+2,2025-03,Global LightGBM (Raw),All,31.911,12.088
+2,2025-03,Global LightGBM (Raw),Observed,32.109,12.548
+2,2025-03,Global LightGBM (Raw),Known_Stockout,33.818,13.846
+2,2025-03,Global LightGBM (Raw),Reconstructed,26.585,0.159
+2,2025-03,Hybrid (LGBM + SBA),All,33.001,11.328
+2,2025-03,Hybrid (LGBM + SBA),Observed,33.245,11.765
+2,2025-03,Hybrid (LGBM + SBA),Known_Stockout,34.087,12.996
+2,2025-03,Hybrid (LGBM + SBA),Reconstructed,26.659,0.015
+2,2025-03,Final Pipeline (Reconciled),All,30.644,8.107
+2,2025-03,Final Pipeline (Reconciled),Observed,30.813,8.546
+2,2025-03,Final Pipeline (Reconciled),Known_Stockout,32.381,9.983
+2,2025-03,Final Pipeline (Reconciled),Reconstructed,26.057,-3.293
