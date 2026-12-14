@@ -366,7 +366,10 @@ def render_view_7(ctx: dict) -> None:
         m1, m2, m3 = st.columns(3)
         m1.metric("Baseline 19M Units (P50)", f"{base_u:,}")
         m2.metric("Scenario 19M Units", f"{scen_u:,}", f"{scen_u - base_u:+,} ({(scen_u/max(base_u,1)-1)*100:+.2f}%)")
-        m3.metric("Scenario 19M Revenue", f"${scen_r/1e6:,.2f}M", f"${(scen_r-base_r)/1e6:+.2f}M")
+        # The sign must come first: st.metric only shows a red down arrow when the delta text starts with "-".
+        rev_delta_m = round((scen_r - base_r) / 1e6, 2)
+        rev_sign = "-" if rev_delta_m < 0 else "+"
+        m3.metric("Scenario 19M Revenue", f"${scen_r/1e6:,.2f}M", f"{rev_sign}${abs(rev_delta_m):,.2f}M")
 
         comp_m = sim_df.groupby("Date", as_index=False)[["P50_Forecast", "Scenario_Units"]].sum()
         fam_sim = sim_df.groupby("Product_Family", as_index=False)[["P50_Forecast", "Scenario_Units"]].sum()

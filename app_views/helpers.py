@@ -149,13 +149,15 @@ def build_shipments_vs_reconstructed_chart(
 
     fig.update_layout(
         title=(
-            f"<b>{sku_id} ({region})</b> — Shipments ({int(shipped):,}) vs. "
-            f"Reconstructed ({int(reconstructed):,}) · +{int(unmet):,}u (+{uplift_pct:.1f}%)"
+            f"<b>{sku_id} ({region})</b><br>"
+            f"<span style='font-size:12px'>Shipments ({int(shipped):,}) vs. "
+            f"Reconstructed ({int(reconstructed):,}) · +{int(unmet):,}u (+{uplift_pct:.1f}%)</span>"
         ),
-        legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1),
+        legend=dict(orientation="h", yanchor="top", y=-0.12, xanchor="left", x=0),
     )
     fig.update_yaxes(title_text="Monthly Units")
-    return style_plotly(fig, height=420, hovermode="x unified")
+    # Legend sits below the plot so it never covers the two-line title.
+    return style_plotly(fig, height=470, hovermode="x unified").update_layout(margin_t=68)
 
 
 def _aggregate_correlated_intervals(
